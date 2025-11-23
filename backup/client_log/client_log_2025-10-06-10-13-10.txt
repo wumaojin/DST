@@ -1,0 +1,2095 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 51%
+	Available Physical Memory: 7908m/16235m
+	Available Page File: 7262m/17259m
+	Available Virtual Memory: 134213453m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 36m
+	Working Set Size: 36m
+	Quota Peak Page Pool Usage: 259k
+	Quota Page Pool Usage: 257k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 692777
+[00:00:00]: Current time: Fri Oct 03 09:48:56 2025
+
+[00:00:00]: Don't Starve Together: 692777 WIN32_STEAM
+[00:00:00]: Build Date: 3667
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 20230285
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1221916075/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (1128)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.37
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: THREAD - started 'IC' (19936)
+[00:00:00]: Texture Streaming: ENABLED
+[00:00:00]: Small Textures: DISABLED
+[00:00:00]: Threaded Renderer: ENABLED
+[00:00:00]: THREAD - started 'SimUpdateThread' (22848)
+[00:00:00]: THREAD - started 'RenderThread' (16984)
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: [Warning] Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is not setup in the firewall.
+[00:00:00]: [Warning] Add failed: 0x80070005
+[00:00:00]: THREAD - started 'StreamInput' (23388)
+[00:00:00]: loaded ping_cache
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: Cached userid loaded:
+[00:00:00]: SteamID: 76561199182181803
+[00:00:00]: Checked cloud IDs - success: TRUE - 0
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (19020)
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (21680)
+[00:00:00]: WindowManager::Initialize
+[00:00:00]: CreateWindow: Requesting 1920,991 - 5/6/5 - -1/-1/-1 - 0
+[00:00:01]: CreateEGLContext: 12 configs found
+[00:00:01]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:01]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:01]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:01]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:01]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:01]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:01]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:01]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:01]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:01]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:01]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:01]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:01]: RestoreWindowPosition
+[00:00:01]:    Saved Client Pos (0 x 29)
+[00:00:01]:    Adjusted Window Pos (-9 x -9)
+[00:00:01]: EnsureWindowOnScreen
+[00:00:01]:    All good.
+[00:00:01]: GLInfo
+[00:00:01]: ~~~~~~
+[00:00:01]: GL_VENDOR: Google Inc.
+[00:00:01]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+[00:00:01]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:01]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:01]: OpenGL extensions (19, 19):
+[00:00:01]: GL_ANGLE_depth_texture
+[00:00:01]: GL_ANGLE_framebuffer_blit
+[00:00:01]: GL_ANGLE_framebuffer_multisample
+[00:00:01]: GL_ANGLE_instanced_arrays
+[00:00:01]: GL_ANGLE_pack_reverse_row_order
+[00:00:01]: GL_ANGLE_texture_compression_dxt3
+[00:00:01]: GL_ANGLE_texture_compression_dxt5
+[00:00:01]: GL_ANGLE_texture_usage
+[00:00:01]: GL_ANGLE_translated_shader_source
+[00:00:01]: GL_EXT_read_format_bgra
+[00:00:01]: GL_EXT_robustness
+[00:00:01]: GL_EXT_texture_compression_dxt1
+[00:00:01]: GL_EXT_texture_format_BGRA8888
+[00:00:01]: GL_EXT_texture_storage
+[00:00:01]: GL_OES_get_program_binary
+[00:00:01]: GL_OES_packed_depth_stencil
+[00:00:01]: GL_OES_rgb8_rgba8
+[00:00:01]: GL_OES_standard_derivatives
+[00:00:01]: GL_OES_texture_npot
+[00:00:01]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:01]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:01]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:01]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:01]: GL_MAX_VARYING_VECTORS = 10
+[00:00:01]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:01]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:01]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:01]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:01]: THREAD - started 'WindowsInputManager' (17620)
+[00:00:01]: 4 compressed texture formats
+[00:00:01]: texture format 0x83f0
+[00:00:01]: texture format 0x83f1
+[00:00:01]: texture format 0x83f2
+[00:00:01]: texture format 0x83f3
+[00:00:02]: Renderer initialize: Okay
+[00:00:02]: AnimManager initialize: Okay
+[00:00:02]: Buffers initialize: Okay
+[00:00:02]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:02]: GameSpecific initialize: Okay
+[00:00:02]: cGame::StartPlaying
+[00:00:02]: AppVersion::GetArchitecture() x64
+[00:00:02]: LOADING LUA
+[00:00:02]: DoLuaFile scripts/main.lua
+[00:00:02]: DoLuaFile loading buffer scripts/main.lua
+[00:00:02]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:04]:   taskgrouplist:	default	联机版	
+[00:00:04]:   taskgrouplist:	classic	经典	
+[00:00:04]:   taskgrouplist:	cave_default	地下	
+[00:00:04]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:04]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:04]: Running main.lua
+	
+[00:00:04]: loaded modindex	
+[00:00:04]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:04]: ModIndex: Beginning normal load sequence.
+	
+[00:00:04]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:07]: LOADING LUA SUCCESS
+[00:00:07]: PlayerDeaths loaded morgue	6749	
+[00:00:07]: PlayerHistory loaded player_history (v2) len:230	
+[00:00:07]: ServerPreferences loaded server_preferences	2	
+[00:00:07]: ConsoleScreenSettings loaded consolescreen	948	
+[00:00:07]: bloom_enabled	true	
+[00:00:07]: EnableShadeRenderer: 	true	
+[00:00:07]: loaded shardsaveindex	
+[00:00:07]: OnFilesLoaded()	
+[00:00:07]: OnUpdatePurchaseStateComplete	
+[00:00:07]: Klump load on boot started.	
+[00:00:07]: Klump files loaded: 	0	
+[00:00:09]: 	Load FE	
+[00:00:10]: 	Load FE: done	
+[00:00:10]: THREAD - started 'FilesExistAsyncThread' (16408)
+[00:00:10]: FilesExistAsyncThread started (27768 files)...
+[00:00:10]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:10]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:10]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:10]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=692777	
+[00:00:10]: Check for write access: TRUE
+[00:00:10]: Check for read access: TRUE
+[00:00:10]: Available disk space for save files: 9744 MB
+[00:00:10]: ModIndex: Load sequence finished successfully.	
+[00:00:10]: Reset() returning
+[00:00:10]: Do AutoLogin	
+[00:00:10]: [Steam] Auth Session Ticket requested...
+[00:00:10]: [Steam] Got Auth Session Ticket
+[00:00:10]: [MOTD] Done Loading.	
+[00:00:12]: ... FilesExistAsyncThread complete
+[00:00:12]: [200] Account Communication Success (3)
+[00:00:12]: Logging in as KU_66iaM7Lu
+[00:00:14]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/pricing_cache
+[00:00:14]: There is no active event to get the status of.
+[00:00:14]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:1:1, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:1:1, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:1:1, 981702:0
+[00:00:15]: could not load pending_keyvalues_prod
+[00:00:16]: loaded inventory_cache_prod
+[00:00:16]: using inventory state token from cached file
+[00:00:20]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:00:20]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:00:20]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:20]: [Workshop] ModQuery got 49 results
+[00:00:20]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:20]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:20]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:20]: [Workshop] ItemQuery finished downloading everything
+[00:00:24]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_66iaM7Lu","Modified":1759456163.4567947,"ItemID":109745597058151737}
+
+[00:00:26]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:26]: [Workshop] ModQuery got 49 results
+[00:00:26]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:26]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:26]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:26]: [Workshop] ItemQuery finished downloading everything
+[00:00:30]: Getting top mod details...
+[00:00:30]: Frontend-Unloading mod 'all'.	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:30]: FrontendLoadMod	workshop-2287303119	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:30]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:00:30]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:00:30]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:00:30]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:30]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:30]: FrontendLoadMod	workshop-3044756151	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:30]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:00:30]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:00:30]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:00:30]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:30]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:30]: FrontendLoadMod	workshop-2512988342	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:30]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:30]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:00:30]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:00:30]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:30]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:30]: FrontendLoadMod	workshop-2764346098	
+[00:00:30]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:30]: Fontend-Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:30]: Mod: workshop-2764346098 (BUFF计时器)	Loading modservercreationmain.lua	
+[00:00:30]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:00:30]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:30]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:30]: FrontendLoadMod	workshop-2510473186	
+[00:00:30]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:30]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:30]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:00:30]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:00:30]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:30]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:31]: GOT top mod details...50
+[00:00:31]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:31]: [Workshop] ModQuery got 49 results
+[00:00:31]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:31]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:31]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:31]: [Workshop] ItemQuery finished downloading everything
+[00:00:31]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:31]: [Workshop] ModQuery got 49 results
+[00:00:31]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:31]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:31]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:31]: [Workshop] ItemQuery finished downloading everything
+[00:01:03]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:01:03]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:01:03]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:01:03]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:01:03]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:01:03]: [IPC] Signal 'DST_Master_Starting' created  #0000000000000E7C
+[00:01:03]: [IPC] Clearing pending signals #0000000000000E7C...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000E7C
+[00:01:03]: [IPC] Handle #0000000000000E7C added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Master_WorldGen' created  #0000000000000F20
+[00:01:03]: [IPC] Clearing pending signals #0000000000000F20...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000F20
+[00:01:03]: [IPC] Handle #0000000000000F20 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Master_Ready' created  #0000000000000F48
+[00:01:03]: [IPC] Clearing pending signals #0000000000000F48...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000F48
+[00:01:03]: [IPC] Handle #0000000000000F48 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Master_ErrPort' created  #000000000000069C
+[00:01:03]: [IPC] Clearing pending signals #000000000000069C...
+[00:01:03]: [IPC] Registering handler for signal #000000000000069C
+[00:01:03]: [IPC] Handle #000000000000069C added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Master_ErrStartup' created  #00000000000006A0
+[00:01:03]: [IPC] Clearing pending signals #00000000000006A0...
+[00:01:03]: [IPC] Registering handler for signal #00000000000006A0
+[00:01:03]: [IPC] Handle #00000000000006A0 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Master_Kill' created  #0000000000000FEC
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FEC...
+[00:01:03]: [IPC] Signal 'DST_Master_ShutdownNoSave' created  #0000000000000FDC
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FDC...
+[00:01:03]: [IPC] Signal 'DST_Secondary_Starting' created  #0000000000000FF4
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FF4...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000FF4
+[00:01:03]: [IPC] Handle #0000000000000FF4 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Secondary_WorldGen' created  #0000000000000FC8
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FC8...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000FC8
+[00:01:03]: [IPC] Handle #0000000000000FC8 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Secondary_Ready' created  #0000000000000FFC
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FFC...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000FFC
+[00:01:03]: [IPC] Handle #0000000000000FFC added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Secondary_ErrPort' created  #0000000000000D4C
+[00:01:03]: [IPC] Clearing pending signals #0000000000000D4C...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000D4C
+[00:01:03]: [IPC] Handle #0000000000000D4C added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Secondary_ErrStartup' created  #0000000000000FA4
+[00:01:03]: [IPC] Clearing pending signals #0000000000000FA4...
+[00:01:03]: [IPC] Registering handler for signal #0000000000000FA4
+[00:01:03]: [IPC] Handle #0000000000000FA4 added to the Eventhandles
+[00:01:03]: [IPC] Signal 'DST_Secondary_Kill' created  #0000000000000A8C
+[00:01:03]: [IPC] Clearing pending signals #0000000000000A8C...
+[00:01:03]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' created  #0000000000000D94
+[00:01:03]: [IPC] Clearing pending signals #0000000000000D94...
+[00:01:31]: [IPC] Received DST_Secondary Starting signal !
+[00:01:37]: [IPC] Received DST_Master Starting signal !
+[00:02:13]: [IPC] Received error signal
+[00:02:13]: [IPC] Sending signal... #0000000000000FEC
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000E7C
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000F20
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000F48
+[00:02:39]: [IPC] Unregistering handler for signal #000000000000069C
+[00:02:39]: [IPC] Unregistering handler for signal #00000000000006A0
+[00:02:39]: [IPC] Sending signal... #0000000000000A8C
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000FF4
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000FC8
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000FFC
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000D4C
+[00:02:39]: [IPC] Unregistering handler for signal #0000000000000FA4
+[00:02:39]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:39]: [Workshop] ModQuery got 49 results
+[00:02:39]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:39]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:39]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:39]: [Workshop] ItemQuery finished downloading everything
+[00:02:39]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:39]: [Workshop] ModQuery got 49 results
+[00:02:39]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:39]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:39]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:39]: [Workshop] ItemQuery finished downloading everything
+[00:02:48]: [Workshop] CancelDownloads for all pending downloads
+[00:02:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:48]: [Workshop] ModQuery got 49 results
+[00:02:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:48]: [Workshop] ItemQuery finished downloading everything
+[00:02:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:48]: [Workshop] ModQuery got 49 results
+[00:02:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:48]: [Workshop] ItemQuery finished downloading everything
+[00:02:55]: Frontend-Unloading mod 'all'.	
+[00:02:56]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:56]: [Workshop] ModQuery got 49 results
+[00:02:56]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:56]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:56]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:56]: [Workshop] ItemQuery finished downloading everything
+[00:03:00]: Getting top mod details...
+[00:03:00]: Frontend-Unloading mod 'all'.	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:03:00]: FrontendLoadMod	workshop-2287303119	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:03:00]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:03:00]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:03:00]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:03:00]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:03:00]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:00]: FrontendLoadMod	workshop-2510473186	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:03:00]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:03:00]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:03:00]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:03:00]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:03:00]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:00]: FrontendLoadMod	workshop-3044756151	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:03:00]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:03:00]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:03:00]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:03:00]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:03:00]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:00]: FrontendLoadMod	workshop-2764346098	
+[00:03:00]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:03:00]: Fontend-Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:03:00]: Mod: workshop-2764346098 (BUFF计时器)	Loading modservercreationmain.lua	
+[00:03:00]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:03:00]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:03:00]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:00]: FrontendLoadMod	workshop-2512988342	
+[00:03:00]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:03:00]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:03:00]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:03:00]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:03:00]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:03:00]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:01]: GOT top mod details...50
+[00:03:01]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:03:01]: [Workshop] ModQuery got 49 results
+[00:03:01]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:03:01]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:03:01]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:01]: [Workshop] ItemQuery finished downloading everything
+[00:03:01]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:03:01]: [Workshop] ModQuery got 49 results
+[00:03:01]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:03:01]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:03:01]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:01]: [Workshop] ItemQuery finished downloading everything
+[00:03:02]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:03:02]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:03:02]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:03:02]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:03:02]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:03:02]: [IPC] Clearing pending signals #0000000000000E7C...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000E7C
+[00:03:02]: [IPC] Handle #0000000000000E7C added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000F20...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000F20
+[00:03:02]: [IPC] Handle #0000000000000F20 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000F48...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000F48
+[00:03:02]: [IPC] Handle #0000000000000F48 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #000000000000069C...
+[00:03:02]: [IPC] Registering handler for signal #000000000000069C
+[00:03:02]: [IPC] Handle #000000000000069C added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #00000000000006A0...
+[00:03:02]: [IPC] Registering handler for signal #00000000000006A0
+[00:03:02]: [IPC] Handle #00000000000006A0 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FEC...
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FDC...
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FF4...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000FF4
+[00:03:02]: [IPC] Handle #0000000000000FF4 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FC8...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000FC8
+[00:03:02]: [IPC] Handle #0000000000000FC8 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FFC...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000FFC
+[00:03:02]: [IPC] Handle #0000000000000FFC added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000D4C...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000D4C
+[00:03:02]: [IPC] Handle #0000000000000D4C added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000FA4...
+[00:03:02]: [IPC] Registering handler for signal #0000000000000FA4
+[00:03:02]: [IPC] Handle #0000000000000FA4 added to the Eventhandles
+[00:03:02]: [IPC] Clearing pending signals #0000000000000A8C...
+[00:03:02]: [IPC] Clearing pending signals #0000000000000D94...
+[00:03:36]: [IPC] Received DST_Master Starting signal !
+[00:03:36]: [IPC] Received DST_Secondary Starting signal !
+[00:04:38]: [IPC] Received DST_Master Ready signal !
+[00:04:43]: [IPC] Received DST_Secondary Ready signal !
+[00:04:43]: [Connect] Init client connection to 127.0.0.1|10999
+[00:04:43]: [Connect] PendingConnection::Reset(true)
+[00:04:43]: [Workshop] CancelDownloads for all pending downloads
+[00:04:43]: [Connect] InternalInitClient <5305326856972264094>
+[00:04:43]: [Shard] Starting shard mode as player
+[00:04:43]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:04:43]: [Connect] Sending ping(s)...
+[00:04:43]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[00:04:43]: [Connect] Ping response from 127.0.0.1|10999
+[00:04:43]: [Connect] Joining server from ping response...
+[00:04:43]: Friends are currently playing in 0 games(s)!
+[00:04:43]: You belong to 0 clan(s)!
+[00:04:43]: [Connect] Got join server response from lua
+[00:04:43]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:43]: [Workshop] ModQuery got 49 results
+[00:04:43]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:43]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:43]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:43]: [Workshop] ItemQuery finished downloading everything
+[00:04:44]: [200] Account Communication Success (13)
+[00:04:44]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[00:04:44]: [Connect] DirectConnect to 127.0.0.1|10999
+[00:04:44]: Connection accepted to 127.0.0.1|10999 <9034571869359844902>
+[00:04:44]: Network external address discovered: 127.0.0.1|56743
+[00:04:44]: SendClientHandShakePacket to <9034571869359844902>
+[00:04:45]: DeserializeHandShakeServerListing
+[00:04:45]: Network tick rate: U=10(3), D=15
+[00:04:45]: Platform: 1
+[00:04:45]: Version: 692777
+[00:04:45]: [Steam] Game Connection initiated
+[00:04:45]: SendClientInventoryHandShakePacket to <9034571869359844902>
+[00:04:46]: [Shard] Starting LAN migration...
+[00:04:46]: [Connect] SetMigrationInfo 127.0.0.1|10998 []
+[00:04:46]: Received ID_DST_SHARD_SILENT_DISCONNECT
+[00:04:46]: Collecting garbage...
+[00:04:47]: lua_gc took 0.10 seconds
+[00:04:47]: ~ShardLuaProxy()
+[00:04:47]: ~cEventLeaderboardProxy()
+[00:04:47]: ~ItemServerLuaProxy()
+[00:04:47]: ~InventoryLuaProxy()
+[00:04:47]: ~NetworkLuaProxy()
+[00:04:47]: ~SimLuaProxy()
+[00:04:47]: Cancelling LuaQueryCallback handle [5]
+[00:04:47]: [Workshop] CancelDownloads for all pending downloads
+[00:04:47]: lua_close took 0.11 seconds
+[00:04:47]: ReleaseAll
+[00:04:47]: ReleaseAll Finished
+[00:04:47]: cGame::StartPlaying
+[00:04:47]: AppVersion::GetArchitecture() x64
+[00:04:47]: LOADING LUA
+[00:04:47]: DoLuaFile scripts/main.lua
+[00:04:47]: DoLuaFile loading buffer scripts/main.lua
+[00:04:47]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:04:48]:   taskgrouplist:	default	联机版	
+[00:04:48]:   taskgrouplist:	classic	经典	
+[00:04:48]:   taskgrouplist:	cave_default	地下	
+[00:04:48]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:04:48]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:04:48]: Running main.lua
+	
+[00:04:48]: loaded modindex	
+[00:04:48]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:04:48]: ModIndex: Beginning normal load sequence.
+	
+[00:04:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:04:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:04:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:04:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:04:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:04:48]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:04:48]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:04:48]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:04:48]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:04:48]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:04:48]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:04:48]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:04:48]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:04:48]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:04:48]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:04:48]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:04:48]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:48]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:04:48]: ShowMe version:	0.59.9.7	
+[00:04:48]: show_food_units	-1	-1	-1	
+[00:04:48]: show_uses	-1	-1	-1	
+[00:04:48]: Detected language for ShowMe: 	auto	zh	
+[00:04:49]: modimport: ../mods/workshop-2287303119/scripts/showme_range_indicators.lua	
+[00:04:49]: modimport: ../mods/workshop-2287303119/scripts/showme_naughtiness.lua	
+[00:04:49]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:04:49]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:49]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:04:49]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:04:49]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:04:49]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:04:49]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:04:49]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:04:49]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:04:49]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:49]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:04:49]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:04:49]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:49]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:04:49]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:04:49]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:49]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:04:49]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:04:49]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:04:49]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:04:49]: LOADING LUA SUCCESS
+[00:04:49]: Registering Server mod namespace "showmeshint"
+[00:04:49]: Registering Server mod namespace "buffmanager"
+[00:04:49]: Registering Server mod namespace "showme"
+[00:04:49]: PlayerDeaths loaded morgue	6749	
+[00:04:49]: PlayerHistory loaded player_history (v2) len:230	
+[00:04:49]: ServerPreferences loaded server_preferences	2	
+[00:04:49]: ConsoleScreenSettings loaded consolescreen	948	
+[00:04:49]: bloom_enabled	true	
+[00:04:49]: EnableShadeRenderer: 	true	
+[00:04:49]: OnFilesLoaded()	
+[00:04:49]: OnUpdatePurchaseStateComplete	
+[00:04:49]: [Connect] Init client connection to 127.0.0.1|10998
+[00:04:49]: [Connect] PendingConnection::Reset(true)
+[00:04:49]: [Steam] Game Connection terminated (2130706433|10999)
+[00:04:49]: [Shard] Stopping shard mode
+[00:04:49]: [Workshop] CancelDownloads for all pending downloads
+[00:04:49]: [Connect] InternalInitClient <437759127241342842>
+[00:04:49]: [Shard] Starting shard mode as player
+[00:04:49]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:04:49]: [Connect] Sending ping(s)...
+[00:04:49]: [Connect] DirectConnect Ping 127.0.0.1|10998
+[00:04:49]: Check for write access: TRUE
+[00:04:49]: Check for read access: TRUE
+[00:04:49]: Available disk space for save files: 9914 MB
+[00:04:49]: ModIndex: Load sequence finished successfully.	
+[00:04:49]: Reset() returning
+[00:04:49]: [Connect] Ping response from 127.0.0.1|10998
+[00:04:49]: [Connect] Joining server from ping response...
+[00:04:49]: [Connect] Got join server response from lua
+[00:04:50]: [200] Account Communication Success (13)
+[00:04:50]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10998
+[00:04:50]: [Connect] DirectConnect to 127.0.0.1|10998
+[00:04:50]: Connection accepted to 127.0.0.1|10998 <9034571871319185186>
+[00:04:50]: Network external address discovered: 127.0.0.1|56744
+[00:04:50]: SendClientHandShakePacket to <9034571871319185186>
+[00:04:50]: DeserializeHandShakeServerListing
+[00:04:50]: Network tick rate: U=10(3), D=15
+[00:04:50]: Platform: 1
+[00:04:50]: Version: 692777
+[00:04:50]: [Steam] Game Connection initiated
+[00:04:50]: SendClientInventoryHandShakePacket to <9034571871319185186>
+[00:04:52]: Begin Session: 041D21DB363CE267
+[00:04:52]: Done Downloading Client Object Data
+[00:04:52]: DownloadMods and temp disable	
+[00:04:52]: We now have the required mods, enable them for server	
+[00:04:52]: Temp Enabling workshop-2287303119	
+[00:04:52]: Temp Enabling workshop-3044756151	
+[00:04:52]: Temp Enabling workshop-2510473186	
+[00:04:52]: Temp Enabling workshop-2764346098	
+[00:04:52]: Temp Enabling workshop-2512988342	
+[00:04:52]: ModIndex:SetTempModConfigData	
+[00:04:52]: Setting temp mod config for mod 	workshop-2287303119	
+[00:04:52]: Setting temp mod config for mod 	workshop-2512988342	
+[00:04:52]: Setting temp mod config for mod 	workshop-2510473186	
+[00:04:52]: Setting temp mod config for mod 	workshop-2764346098	
+[00:04:52]: Setting temp mod config for mod 	workshop-3044756151	
+[00:04:52]: Mods are setup for server, save the mod index and proceed.	
+[00:04:52]: Downloading [0] From: server_temp
+[00:04:52]: 0 (40%) 1/1 server_temp/server_save 114000b / 284467b
+[00:04:52]: 0 (80%) 1/1 server_temp/server_save 228000b / 284467b
+[00:04:52]: 0 (100%) 1/1 server_temp/server_save 284467b / 284467b
+[00:04:52]: Download complete[0] Files: 1 Size: 284467
+[00:04:53]: Collecting garbage...
+[00:04:53]: lua_gc took 0.05 seconds
+[00:04:53]: ~ShardLuaProxy()
+[00:04:53]: ~cEventLeaderboardProxy()
+[00:04:53]: ~ItemServerLuaProxy()
+[00:04:53]: ~InventoryLuaProxy()
+[00:04:53]: ~NetworkLuaProxy()
+[00:04:53]: ~SimLuaProxy()
+[00:04:53]: Cancelling LuaQueryCallback handle [6]
+[00:04:53]: [Workshop] CancelDownloads for all pending downloads
+[00:04:53]: lua_close took 0.05 seconds
+[00:04:53]: ReleaseAll
+[00:04:53]: ReleaseAll Finished
+[00:04:53]: cGame::StartPlaying
+[00:04:53]: AppVersion::GetArchitecture() x64
+[00:04:53]: LOADING LUA
+[00:04:53]: DoLuaFile scripts/main.lua
+[00:04:53]: DoLuaFile loading buffer scripts/main.lua
+[00:04:53]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:04:54]:   taskgrouplist:	default	联机版	
+[00:04:54]:   taskgrouplist:	classic	经典	
+[00:04:54]:   taskgrouplist:	cave_default	地下	
+[00:04:54]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:04:54]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:04:54]: Running main.lua
+	
+[00:04:54]: loaded modindex	
+[00:04:54]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:04:54]: ModIndex: Beginning normal load sequence.
+	
+[00:04:54]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:04:54]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:04:54]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:04:54]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:04:54]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:04:54]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:04:54]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:04:54]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:04:54]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:04:54]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:04:54]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:04:54]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:04:54]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:04:54]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:04:54]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:04:54]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:04:54]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:54]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:04:54]: ShowMe version:	0.59.9.7	
+[00:04:54]: show_food_units	-1	-1	-1	
+[00:04:54]: show_uses	-1	-1	-1	
+[00:04:54]: Detected language for ShowMe: 	auto	zh	
+[00:04:55]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:04:55]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:55]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:04:55]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:04:55]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:04:55]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:04:55]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:04:55]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:04:55]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:04:55]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:55]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:04:55]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:04:55]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:55]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:04:55]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:04:55]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:55]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:04:55]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:04:55]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:04:55]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:04:55]: LOADING LUA SUCCESS
+[00:04:55]: Registering Server mod namespace "showmeshint"
+[00:04:55]: Registering Server mod namespace "buffmanager"
+[00:04:55]: Registering Server mod namespace "showme"
+[00:04:55]: PlayerDeaths loaded morgue	6749	
+[00:04:55]: PlayerHistory loaded player_history (v2) len:230	
+[00:04:55]: ServerPreferences loaded server_preferences	2	
+[00:04:55]: ConsoleScreenSettings loaded consolescreen	948	
+[00:04:55]: bloom_enabled	true	
+[00:04:55]: EnableShadeRenderer: 	true	
+[00:04:55]: OnFilesLoaded()	
+[00:04:55]: OnUpdatePurchaseStateComplete	
+[00:04:55]: Loading world: client_temp/server_save	
+[00:04:55]: Save file is at version 5.18	
+[00:04:55]: Klump load on boot started.	
+[00:04:55]: Klump files loaded: 	0	
+[00:04:55]: 	Unload FE	
+[00:04:55]: 	Unload FE done	
+[00:04:57]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:04:57]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:04:57]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:04:57]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:04:57]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:04:57]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:04:57]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:04:57]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:04:57]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:04:57]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:04:57]: 	LOAD BE	
+[00:05:07]: 	LOAD BE: done	
+[00:05:07]: Adding extra World Event: hallowed_nights	
+[00:05:07]: Adding extra World Event: crow_carnival	
+[00:05:07]: Adding extra World Event: year_of_the_snake	
+[00:05:07]: Adding extra World Event: year_of_the_carrat	
+[00:05:07]: Adding extra World Event: year_of_the_pig	
+[00:05:07]: Adding extra World Event: year_of_the_gobbler	
+[00:05:07]: Adding extra World Event: year_of_the_dragonfly	
+[00:05:07]: Adding extra World Event: year_of_the_beefalo	
+[00:05:07]: Adding extra World Event: year_of_the_varg	
+[00:05:07]: Adding extra World Event: winters_feast	
+[00:05:07]: Adding extra World Event: year_of_the_bunnyman	
+[00:05:07]: Adding extra World Event: year_of_the_catcoon	
+[00:05:07]: OVERRIDE: setting	healthpenalty	to	always	
+[00:05:07]: OVERRIDE: setting	acidrain_enabled	to	always	
+[00:05:07]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:05:07]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:05:07]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:05:07]: Loading 19 new character(s)	
+[00:05:08]: Total 19 character(s) loaded	
+[00:05:08]: World generated on build 639083 with save version: 5.151, using seed: 	
+[00:05:08]: OVERRIDE: setting	ghostenabled	to	always	
+[00:05:08]: OVERRIDE: setting	resettime	to	none	
+[00:05:08]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:05:08]: OVERRIDE: setting	portalresurection	to	always	
+[00:05:08]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:05:08]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:05:08]: Reconstructing topology	
+[00:05:08]: 	...Sorting points	
+[00:05:08]: 	...Sorting edges	
+[00:05:08]: 	...Connecting nodes	
+[00:05:08]: 	...Validating connections	
+[00:05:08]: 	...Housekeeping	
+[00:05:08]: 	...Done!	
+[00:05:08]: Check for write access: TRUE
+[00:05:08]: Check for read access: TRUE
+[00:05:08]: Available disk space for save files: 9914 MB
+[00:05:08]: ModIndex: Load sequence finished successfully.	
+[00:05:08]: Reset() returning
+[00:05:15]: Attempting to send resume request
+[00:05:16]: ReceiveResumeNotification
+[00:05:16]: Deserializing tile data (425 x 425)
+[00:05:16]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:06:41]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:06:41]: Attempting to send resume request
+[00:06:41]: [Shard] Starting LAN migration...
+[00:06:41]: [Connect] SetMigrationInfo 127.0.0.1|10999 []
+[00:06:41]: Received ID_DST_SHARD_SILENT_DISCONNECT
+[00:06:42]: Collecting garbage...
+[00:06:42]: lua_gc took 0.11 seconds
+[00:06:42]: ~ShardLuaProxy()
+[00:06:42]: ~cEventLeaderboardProxy()
+[00:06:42]: ~ItemServerLuaProxy()
+[00:06:42]: ~InventoryLuaProxy()
+[00:06:42]: ~NetworkLuaProxy()
+[00:06:42]: ~SimLuaProxy()
+[00:06:42]: [Workshop] CancelDownloads for all pending downloads
+[00:06:42]: lua_close took 0.09 seconds
+[00:06:42]: ReleaseAll
+[00:06:42]: ReleaseAll Finished
+[00:06:42]: cGame::StartPlaying
+[00:06:42]: AppVersion::GetArchitecture() x64
+[00:06:42]: LOADING LUA
+[00:06:42]: DoLuaFile scripts/main.lua
+[00:06:42]: DoLuaFile loading buffer scripts/main.lua
+[00:06:42]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:06:43]:   taskgrouplist:	default	联机版	
+[00:06:43]:   taskgrouplist:	classic	经典	
+[00:06:43]:   taskgrouplist:	cave_default	地下	
+[00:06:43]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:06:43]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:06:43]: Running main.lua
+	
+[00:06:44]: loaded modindex	
+[00:06:44]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:06:44]: ModIndex: Beginning normal load sequence.
+	
+[00:06:44]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:06:44]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:06:44]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:06:44]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:06:44]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:06:44]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:06:44]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:06:44]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:06:44]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:06:44]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:06:44]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:06:44]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:06:44]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:06:44]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:06:44]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:06:44]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:06:44]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:44]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:06:44]: ShowMe version:	0.59.9.7	
+[00:06:44]: show_food_units	-1	-1	-1	
+[00:06:44]: show_uses	-1	-1	-1	
+[00:06:44]: Detected language for ShowMe: 	auto	zh	
+[00:06:44]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:06:44]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:44]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:06:44]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:06:44]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:06:44]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:06:44]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:06:44]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:06:44]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:06:44]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:44]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:06:44]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:06:44]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:44]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:06:44]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:06:44]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:44]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:06:44]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:06:44]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:06:44]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:06:44]: LOADING LUA SUCCESS
+[00:06:44]: Registering Server mod namespace "showmeshint"
+[00:06:44]: Registering Server mod namespace "buffmanager"
+[00:06:44]: Registering Server mod namespace "showme"
+[00:06:44]: PlayerDeaths loaded morgue	6749	
+[00:06:44]: PlayerHistory loaded player_history (v2) len:230	
+[00:06:44]: ServerPreferences loaded server_preferences	2	
+[00:06:44]: ConsoleScreenSettings loaded consolescreen	948	
+[00:06:44]: bloom_enabled	true	
+[00:06:44]: EnableShadeRenderer: 	true	
+[00:06:44]: OnFilesLoaded()	
+[00:06:44]: OnUpdatePurchaseStateComplete	
+[00:06:44]: [Connect] Init client connection to 127.0.0.1|10999
+[00:06:44]: [Connect] PendingConnection::Reset(true)
+[00:06:44]: [Steam] Game Connection terminated (2130706433|10998)
+[00:06:44]: [Shard] Stopping shard mode
+[00:06:44]: [Workshop] CancelDownloads for all pending downloads
+[00:06:44]: [Connect] InternalInitClient <5647044700779280038>
+[00:06:44]: [Shard] Starting shard mode as player
+[00:06:44]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:06:44]: [Connect] Sending ping(s)...
+[00:06:44]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[00:06:44]: Check for write access: TRUE
+[00:06:44]: Check for read access: TRUE
+[00:06:44]: Available disk space for save files: 8484 MB
+[00:06:44]: ModIndex: Load sequence finished successfully.	
+[00:06:44]: Reset() returning
+[00:06:44]: [Connect] Ping response from 127.0.0.1|10999
+[00:06:44]: [Connect] Joining server from ping response...
+[00:06:44]: [Connect] Got join server response from lua
+[00:06:45]: [200] Account Communication Success (13)
+[00:06:45]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[00:06:45]: [Connect] DirectConnect to 127.0.0.1|10999
+[00:06:45]: Connection accepted to 127.0.0.1|10999 <9034571869359844902>
+[00:06:45]: Network external address discovered: 127.0.0.1|49914
+[00:06:45]: SendClientHandShakePacket to <9034571869359844902>
+[00:06:46]: DeserializeHandShakeServerListing
+[00:06:46]: Network tick rate: U=10(3), D=15
+[00:06:46]: Platform: 1
+[00:06:46]: Version: 692777
+[00:06:46]: [Steam] Game Connection initiated
+[00:06:46]: Begin Session: 56225840A109203A
+[00:06:46]: Done Downloading Client Object Data
+[00:06:46]: DownloadMods and temp disable	
+[00:06:46]: We now have the required mods, enable them for server	
+[00:06:46]: Temp Enabling workshop-2287303119	
+[00:06:46]: Temp Enabling workshop-3044756151	
+[00:06:46]: Temp Enabling workshop-2510473186	
+[00:06:46]: Temp Enabling workshop-2764346098	
+[00:06:46]: Temp Enabling workshop-2512988342	
+[00:06:46]: ModIndex:SetTempModConfigData	
+[00:06:46]: Setting temp mod config for mod 	workshop-2287303119	
+[00:06:46]: Setting temp mod config for mod 	workshop-2512988342	
+[00:06:46]: Setting temp mod config for mod 	workshop-2510473186	
+[00:06:46]: Setting temp mod config for mod 	workshop-2764346098	
+[00:06:46]: Setting temp mod config for mod 	workshop-3044756151	
+[00:06:46]: Mods are setup for server, save the mod index and proceed.	
+[00:06:46]: Downloading [1] From: server_temp
+[00:06:46]: 1 (39%) 1/1 server_temp/server_save 114000b / 285515b
+[00:06:46]: 1 (79%) 1/1 server_temp/server_save 228000b / 285515b
+[00:06:46]: 1 (100%) 1/1 server_temp/server_save 285515b / 285515b
+[00:06:46]: Download complete[1] Files: 1 Size: 285515
+[00:06:46]: Collecting garbage...
+[00:06:46]: lua_gc took 0.05 seconds
+[00:06:46]: ~ShardLuaProxy()
+[00:06:46]: ~cEventLeaderboardProxy()
+[00:06:46]: ~ItemServerLuaProxy()
+[00:06:46]: ~InventoryLuaProxy()
+[00:06:46]: ~NetworkLuaProxy()
+[00:06:46]: ~SimLuaProxy()
+[00:06:46]: Cancelling LuaQueryCallback handle [8]
+[00:06:46]: [Workshop] CancelDownloads for all pending downloads
+[00:06:46]: lua_close took 0.05 seconds
+[00:06:46]: ReleaseAll
+[00:06:46]: ReleaseAll Finished
+[00:06:46]: cGame::StartPlaying
+[00:06:46]: AppVersion::GetArchitecture() x64
+[00:06:46]: LOADING LUA
+[00:06:46]: DoLuaFile scripts/main.lua
+[00:06:46]: DoLuaFile loading buffer scripts/main.lua
+[00:06:47]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:06:48]:   taskgrouplist:	default	联机版	
+[00:06:48]:   taskgrouplist:	classic	经典	
+[00:06:48]:   taskgrouplist:	cave_default	地下	
+[00:06:48]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:06:48]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:06:48]: Running main.lua
+	
+[00:06:48]: loaded modindex	
+[00:06:48]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:06:48]: ModIndex: Beginning normal load sequence.
+	
+[00:06:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:06:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:06:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:06:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:06:48]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:06:48]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:06:48]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:06:48]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:06:48]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:06:48]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:06:48]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:06:48]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:06:48]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:06:48]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:06:48]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:06:48]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:06:48]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:48]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:06:48]: ShowMe version:	0.59.9.7	
+[00:06:48]: show_food_units	-1	-1	-1	
+[00:06:48]: show_uses	-1	-1	-1	
+[00:06:48]: Detected language for ShowMe: 	auto	zh	
+[00:06:48]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:06:48]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:48]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:06:48]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:06:48]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:06:48]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:06:48]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:06:48]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:06:48]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:06:48]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:48]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:06:48]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:06:48]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:48]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:06:48]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:06:48]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:48]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:06:48]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:06:48]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:06:49]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:06:49]: LOADING LUA SUCCESS
+[00:06:49]: Registering Server mod namespace "showmeshint"
+[00:06:49]: Registering Server mod namespace "buffmanager"
+[00:06:49]: Registering Server mod namespace "showme"
+[00:06:49]: PlayerDeaths loaded morgue	6749	
+[00:06:49]: PlayerHistory loaded player_history (v2) len:230	
+[00:06:49]: ServerPreferences loaded server_preferences	2	
+[00:06:49]: ConsoleScreenSettings loaded consolescreen	948	
+[00:06:49]: bloom_enabled	true	
+[00:06:49]: EnableShadeRenderer: 	true	
+[00:06:49]: OnFilesLoaded()	
+[00:06:49]: OnUpdatePurchaseStateComplete	
+[00:06:49]: Loading world: client_temp/server_save	
+[00:06:49]: Save file is at version 5.18	
+[00:06:49]: Klump load on boot started.	
+[00:06:49]: Klump files loaded: 	0	
+[00:06:49]: 	Unload characters	
+[00:06:49]: 	BE assets already loaded	
+[00:06:50]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:06:50]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:06:50]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:06:50]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:06:50]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:06:50]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:06:50]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:06:50]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:06:50]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:06:50]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:06:50]: Adding extra World Event: hallowed_nights	
+[00:06:50]: Adding extra World Event: crow_carnival	
+[00:06:50]: Adding extra World Event: year_of_the_snake	
+[00:06:50]: Adding extra World Event: year_of_the_carrat	
+[00:06:50]: Adding extra World Event: year_of_the_pig	
+[00:06:50]: Adding extra World Event: year_of_the_gobbler	
+[00:06:50]: Adding extra World Event: year_of_the_dragonfly	
+[00:06:50]: Adding extra World Event: year_of_the_beefalo	
+[00:06:50]: Adding extra World Event: year_of_the_varg	
+[00:06:50]: Adding extra World Event: winters_feast	
+[00:06:50]: Adding extra World Event: year_of_the_bunnyman	
+[00:06:50]: Adding extra World Event: year_of_the_catcoon	
+[00:06:50]: OVERRIDE: setting	healthpenalty	to	always	
+[00:06:50]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:06:50]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:06:50]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:06:50]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:06:50]: Loading 19 new character(s)	
+[00:06:50]: Total 19 character(s) loaded	
+[00:06:50]: World generated on build 639083 with save version: 5.151, using seed: 	
+[00:06:50]: OVERRIDE: setting	ghostenabled	to	always	
+[00:06:50]: OVERRIDE: setting	resettime	to	none	
+[00:06:50]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:06:50]: OVERRIDE: setting	portalresurection	to	always	
+[00:06:50]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:06:50]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:06:50]: Reconstructing topology	
+[00:06:50]: 	...Sorting points	
+[00:06:50]: 	...Sorting edges	
+[00:06:50]: 	...Connecting nodes	
+[00:06:50]: 	...Validating connections	
+[00:06:50]: 	...Housekeeping	
+[00:06:50]: 	...Done!	
+[00:06:50]: Check for write access: TRUE
+[00:06:50]: Check for read access: TRUE
+[00:06:50]: Available disk space for save files: 8478 MB
+[00:06:50]: ModIndex: Load sequence finished successfully.	
+[00:06:50]: Reset() returning
+[00:07:01]: Attempting to send resume request
+[00:07:01]: ReceiveResumeNotification
+[00:07:02]: Deserializing tile data (425 x 425)
+[00:07:02]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:07:15]: Server Autopaused	
+[00:07:15]: Server Unpaused	
+[00:07:16]: Server Autopaused	
+[00:07:18]: Server Unpaused	
+[00:07:39]: Server Autopaused	
+[00:07:41]: Server Unpaused	
+[00:07:52]: Server Autopaused	
+[00:07:52]: Server Unpaused	
+[00:07:53]: Server Autopaused	
+[00:07:55]: Server Unpaused	
+[00:08:06]: Server Autopaused	
+[00:08:06]: Server Unpaused	
+[00:11:53]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:19:54]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:27:54]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:30:01]: [200] Account Communication Success (6)
+[00:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:35:36]: KU_66iaM7Lu	running command:	rollback	false	
+[00:35:37]: Building a command without enough arguments!	
+[00:35:42]: LOADING_STATE_LOADING
+[00:35:54]: [IPC] Received DST_Master Ready signal !
+[00:35:54]: LOADING_STATE_DONE_LOADING
+[00:35:54]: Client received new session identifier: 56225840A109203A
+[00:35:54]: Begin Session: 56225840A109203A
+[00:35:54]: Stomping previously assigned session identifier, two loads issued.
+[00:35:54]: DownloadMods and temp disable	
+[00:35:54]: We now have the required mods, enable them for server	
+[00:35:54]: Temp Enabling workshop-2287303119	
+[00:35:54]: Temp Enabling workshop-3044756151	
+[00:35:54]: Temp Enabling workshop-2510473186	
+[00:35:54]: Temp Enabling workshop-2764346098	
+[00:35:54]: Temp Enabling workshop-2512988342	
+[00:35:54]: ModIndex:SetTempModConfigData	
+[00:35:54]: Setting temp mod config for mod 	workshop-2287303119	
+[00:35:54]: Setting temp mod config for mod 	workshop-2512988342	
+[00:35:54]: Setting temp mod config for mod 	workshop-2510473186	
+[00:35:54]: Setting temp mod config for mod 	workshop-2764346098	
+[00:35:54]: Setting temp mod config for mod 	workshop-3044756151	
+[00:35:54]: Mods are setup for server, save the mod index and proceed.	
+[00:35:54]: Downloading [2] From: server_temp
+[00:35:54]: 2 (39%) 1/1 server_temp/server_save 114000b / 285623b
+[00:35:54]: 2 (79%) 1/1 server_temp/server_save 228000b / 285623b
+[00:35:54]: 2 (100%) 1/1 server_temp/server_save 285623b / 285623b
+[00:35:54]: Download complete[2] Files: 1 Size: 285623
+[00:35:54]: Collecting garbage...
+[00:35:54]: lua_gc took 0.13 seconds
+[00:35:54]: ~ShardLuaProxy()
+[00:35:54]: ~cEventLeaderboardProxy()
+[00:35:54]: ~ItemServerLuaProxy()
+[00:35:54]: ~InventoryLuaProxy()
+[00:35:54]: ~NetworkLuaProxy()
+[00:35:54]: ~SimLuaProxy()
+[00:35:54]: [Workshop] CancelDownloads for all pending downloads
+[00:35:54]: lua_close took 0.12 seconds
+[00:35:54]: ReleaseAll
+[00:35:54]: ReleaseAll Finished
+[00:35:54]: cGame::StartPlaying
+[00:35:54]: AppVersion::GetArchitecture() x64
+[00:35:54]: LOADING LUA
+[00:35:54]: DoLuaFile scripts/main.lua
+[00:35:54]: DoLuaFile loading buffer scripts/main.lua
+[00:35:54]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:35:56]:   taskgrouplist:	default	联机版	
+[00:35:56]:   taskgrouplist:	classic	经典	
+[00:35:56]:   taskgrouplist:	cave_default	地下	
+[00:35:56]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:35:56]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:35:56]: Running main.lua
+	
+[00:35:56]: loaded modindex	
+[00:35:56]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:35:56]: ModIndex: Beginning normal load sequence.
+	
+[00:35:56]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:35:56]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:35:56]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:35:56]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:35:56]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:35:56]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:35:56]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:35:56]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:35:56]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:35:56]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:35:56]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:35:56]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:35:56]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:35:56]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:35:56]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:35:56]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:35:56]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:35:56]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:35:56]: ShowMe version:	0.59.9.7	
+[00:35:56]: show_food_units	-1	-1	-1	
+[00:35:56]: show_uses	-1	-1	-1	
+[00:35:56]: Detected language for ShowMe: 	auto	zh	
+[00:35:56]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:35:56]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:35:56]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:35:56]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:35:56]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:35:56]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:35:56]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:35:56]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:35:56]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:35:56]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:35:56]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:35:56]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:35:56]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:35:56]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:35:56]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:35:56]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:35:56]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:35:56]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:35:56]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:35:56]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:35:56]: LOADING LUA SUCCESS
+[00:35:56]: Registering Server mod namespace "showmeshint"
+[00:35:56]: Registering Server mod namespace "buffmanager"
+[00:35:56]: Registering Server mod namespace "showme"
+[00:35:56]: PlayerDeaths loaded morgue	6749	
+[00:35:56]: PlayerHistory loaded player_history (v2) len:236	
+[00:35:56]: ServerPreferences loaded server_preferences	2	
+[00:35:56]: ConsoleScreenSettings loaded consolescreen	948	
+[00:35:56]: bloom_enabled	true	
+[00:35:56]: EnableShadeRenderer: 	true	
+[00:35:56]: OnFilesLoaded()	
+[00:35:56]: OnUpdatePurchaseStateComplete	
+[00:35:56]: Loading world: client_temp/server_save	
+[00:35:56]: Save file is at version 5.18	
+[00:35:56]: Klump load on boot started.	
+[00:35:56]: Klump files loaded: 	0	
+[00:35:57]: 	Unload characters	
+[00:35:57]: 	BE assets already loaded	
+[00:35:57]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:35:57]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:35:57]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:35:57]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:35:57]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:35:57]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:35:57]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:35:57]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:35:57]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:35:57]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:35:57]: Adding extra World Event: hallowed_nights	
+[00:35:57]: Adding extra World Event: crow_carnival	
+[00:35:57]: Adding extra World Event: year_of_the_snake	
+[00:35:57]: Adding extra World Event: year_of_the_carrat	
+[00:35:57]: Adding extra World Event: year_of_the_pig	
+[00:35:57]: Adding extra World Event: year_of_the_gobbler	
+[00:35:57]: Adding extra World Event: year_of_the_dragonfly	
+[00:35:57]: Adding extra World Event: year_of_the_beefalo	
+[00:35:57]: Adding extra World Event: year_of_the_varg	
+[00:35:57]: Adding extra World Event: winters_feast	
+[00:35:57]: Adding extra World Event: year_of_the_bunnyman	
+[00:35:57]: Adding extra World Event: year_of_the_catcoon	
+[00:35:57]: OVERRIDE: setting	healthpenalty	to	always	
+[00:35:57]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:35:57]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:35:57]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:35:57]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:35:57]: Loading 19 new character(s)	
+[00:35:58]: Total 19 character(s) loaded	
+[00:35:58]: World generated on build 639083 with save version: 5.151, using seed: 	
+[00:35:58]: OVERRIDE: setting	ghostenabled	to	always	
+[00:35:58]: OVERRIDE: setting	resettime	to	none	
+[00:35:58]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:35:58]: OVERRIDE: setting	portalresurection	to	always	
+[00:35:58]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:35:58]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:35:58]: Reconstructing topology	
+[00:35:58]: 	...Sorting points	
+[00:35:58]: 	...Sorting edges	
+[00:35:58]: 	...Connecting nodes	
+[00:35:58]: 	...Validating connections	
+[00:35:58]: 	...Housekeeping	
+[00:35:58]: 	...Done!	
+[00:35:58]: Check for write access: TRUE
+[00:35:58]: Check for read access: TRUE
+[00:35:58]: Available disk space for save files: 7427 MB
+[00:35:58]: ModIndex: Load sequence finished successfully.	
+[00:35:58]: Reset() returning
+[00:36:09]: Attempting to send resume request
+[00:36:10]: ReceiveResumeNotification
+[00:36:10]: Deserializing tile data (425 x 425)
+[00:36:10]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:44:05]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:52:06]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:00:01]: [200] Account Communication Success (6)
+[01:00:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[01:00:06]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:01:39]: ERROR: Unsupported Storage Multi key BA4CCFD0
+[01:08:07]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:10:35]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:10:35]: [Shard] Starting LAN migration...
+[01:10:35]: [Connect] SetMigrationInfo 127.0.0.1|10998 []
+[01:10:35]: Received ID_DST_SHARD_SILENT_DISCONNECT
+[01:10:35]: Collecting garbage...
+[01:10:35]: lua_gc took 0.11 seconds
+[01:10:35]: ~ShardLuaProxy()
+[01:10:35]: ~cEventLeaderboardProxy()
+[01:10:35]: ~ItemServerLuaProxy()
+[01:10:35]: ~InventoryLuaProxy()
+[01:10:35]: ~NetworkLuaProxy()
+[01:10:35]: ~SimLuaProxy()
+[01:10:35]: [Workshop] CancelDownloads for all pending downloads
+[01:10:36]: lua_close took 0.10 seconds
+[01:10:36]: ReleaseAll
+[01:10:36]: ReleaseAll Finished
+[01:10:36]: cGame::StartPlaying
+[01:10:36]: AppVersion::GetArchitecture() x64
+[01:10:36]: LOADING LUA
+[01:10:36]: DoLuaFile scripts/main.lua
+[01:10:36]: DoLuaFile loading buffer scripts/main.lua
+[01:10:36]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:10:37]:   taskgrouplist:	default	联机版	
+[01:10:37]:   taskgrouplist:	classic	经典	
+[01:10:37]:   taskgrouplist:	cave_default	地下	
+[01:10:37]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:10:37]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:10:37]: Running main.lua
+	
+[01:10:37]: loaded modindex	
+[01:10:37]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:10:37]: ModIndex: Beginning normal load sequence.
+	
+[01:10:37]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[01:10:37]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[01:10:37]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[01:10:37]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[01:10:37]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[01:10:37]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[01:10:37]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[01:10:37]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[01:10:37]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[01:10:37]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[01:10:37]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[01:10:37]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[01:10:37]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[01:10:37]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[01:10:37]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[01:10:37]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[01:10:37]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:37]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[01:10:37]: ShowMe version:	0.59.9.7	
+[01:10:37]: show_food_units	-1	-1	-1	
+[01:10:37]: show_uses	-1	-1	-1	
+[01:10:37]: Detected language for ShowMe: 	auto	zh	
+[01:10:38]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[01:10:38]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:38]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[01:10:38]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[01:10:38]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[01:10:38]: import: ../mods/workshop-2510473186/main/strings.lua	
+[01:10:38]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[01:10:38]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[01:10:38]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[01:10:38]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:38]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[01:10:38]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[01:10:38]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:38]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[01:10:38]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[01:10:38]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:38]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[01:10:38]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[01:10:38]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[01:10:38]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:10:38]: LOADING LUA SUCCESS
+[01:10:38]: Registering Server mod namespace "showmeshint"
+[01:10:38]: Registering Server mod namespace "buffmanager"
+[01:10:38]: Registering Server mod namespace "showme"
+[01:10:38]: PlayerDeaths loaded morgue	6749	
+[01:10:38]: PlayerHistory loaded player_history (v2) len:236	
+[01:10:38]: ServerPreferences loaded server_preferences	2	
+[01:10:38]: ConsoleScreenSettings loaded consolescreen	948	
+[01:10:38]: bloom_enabled	true	
+[01:10:38]: EnableShadeRenderer: 	true	
+[01:10:38]: OnFilesLoaded()	
+[01:10:38]: OnUpdatePurchaseStateComplete	
+[01:10:38]: [Connect] Init client connection to 127.0.0.1|10998
+[01:10:38]: [Connect] PendingConnection::Reset(true)
+[01:10:38]: [Steam] Game Connection terminated (2130706433|10999)
+[01:10:38]: [Shard] Stopping shard mode
+[01:10:38]: [Workshop] CancelDownloads for all pending downloads
+[01:10:38]: [Connect] InternalInitClient <4101114909660560666>
+[01:10:38]: [Shard] Starting shard mode as player
+[01:10:38]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[01:10:38]: [Connect] Sending ping(s)...
+[01:10:38]: [Connect] DirectConnect Ping 127.0.0.1|10998
+[01:10:38]: Check for write access: TRUE
+[01:10:38]: Check for read access: TRUE
+[01:10:38]: Available disk space for save files: 7393 MB
+[01:10:38]: ModIndex: Load sequence finished successfully.	
+[01:10:38]: Reset() returning
+[01:10:38]: [Connect] Ping response from 127.0.0.1|10998
+[01:10:38]: [Connect] Joining server from ping response...
+[01:10:38]: [Connect] Got join server response from lua
+[01:10:39]: [200] Account Communication Success (13)
+[01:10:39]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10998
+[01:10:39]: [Connect] DirectConnect to 127.0.0.1|10998
+[01:10:39]: Connection accepted to 127.0.0.1|10998 <9034571871319185186>
+[01:10:39]: Network external address discovered: 127.0.0.1|52296
+[01:10:39]: SendClientHandShakePacket to <9034571871319185186>
+[01:10:40]: DeserializeHandShakeServerListing
+[01:10:40]: Network tick rate: U=10(3), D=15
+[01:10:40]: Platform: 1
+[01:10:40]: Version: 692777
+[01:10:40]: [Steam] Game Connection initiated
+[01:10:40]: Begin Session: 041D21DB363CE267
+[01:10:40]: Done Downloading Client Object Data
+[01:10:40]: DownloadMods and temp disable	
+[01:10:40]: We now have the required mods, enable them for server	
+[01:10:40]: Temp Enabling workshop-2287303119	
+[01:10:40]: Temp Enabling workshop-3044756151	
+[01:10:40]: Temp Enabling workshop-2510473186	
+[01:10:40]: Temp Enabling workshop-2764346098	
+[01:10:40]: Temp Enabling workshop-2512988342	
+[01:10:40]: ModIndex:SetTempModConfigData	
+[01:10:40]: Setting temp mod config for mod 	workshop-2287303119	
+[01:10:40]: Setting temp mod config for mod 	workshop-2512988342	
+[01:10:40]: Setting temp mod config for mod 	workshop-2510473186	
+[01:10:40]: Setting temp mod config for mod 	workshop-2764346098	
+[01:10:40]: Setting temp mod config for mod 	workshop-3044756151	
+[01:10:40]: Mods are setup for server, save the mod index and proceed.	
+[01:10:40]: Downloading [3] From: server_temp
+[01:10:40]: 3 (40%) 1/1 server_temp/server_save 114000b / 284503b
+[01:10:40]: 3 (80%) 1/1 server_temp/server_save 228000b / 284503b
+[01:10:40]: 3 (100%) 1/1 server_temp/server_save 284503b / 284503b
+[01:10:40]: Download complete[3] Files: 1 Size: 284503
+[01:10:40]: Collecting garbage...
+[01:10:40]: lua_gc took 0.04 seconds
+[01:10:40]: ~ShardLuaProxy()
+[01:10:40]: ~cEventLeaderboardProxy()
+[01:10:40]: ~ItemServerLuaProxy()
+[01:10:40]: ~InventoryLuaProxy()
+[01:10:40]: ~NetworkLuaProxy()
+[01:10:40]: ~SimLuaProxy()
+[01:10:40]: Cancelling LuaQueryCallback handle [13]
+[01:10:40]: [Workshop] CancelDownloads for all pending downloads
+[01:10:40]: lua_close took 0.05 seconds
+[01:10:40]: ReleaseAll
+[01:10:40]: ReleaseAll Finished
+[01:10:40]: cGame::StartPlaying
+[01:10:40]: AppVersion::GetArchitecture() x64
+[01:10:40]: LOADING LUA
+[01:10:40]: DoLuaFile scripts/main.lua
+[01:10:40]: DoLuaFile loading buffer scripts/main.lua
+[01:10:41]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:10:42]:   taskgrouplist:	default	联机版	
+[01:10:42]:   taskgrouplist:	classic	经典	
+[01:10:42]:   taskgrouplist:	cave_default	地下	
+[01:10:42]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:10:42]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:10:42]: Running main.lua
+	
+[01:10:42]: loaded modindex	
+[01:10:42]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:10:42]: ModIndex: Beginning normal load sequence.
+	
+[01:10:42]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[01:10:42]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[01:10:42]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[01:10:42]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[01:10:42]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[01:10:42]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[01:10:42]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[01:10:42]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[01:10:42]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[01:10:42]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[01:10:42]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[01:10:42]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[01:10:42]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[01:10:42]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[01:10:42]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[01:10:42]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[01:10:42]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:42]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[01:10:42]: ShowMe version:	0.59.9.7	
+[01:10:42]: show_food_units	-1	-1	-1	
+[01:10:42]: show_uses	-1	-1	-1	
+[01:10:42]: Detected language for ShowMe: 	auto	zh	
+[01:10:42]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[01:10:42]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:42]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[01:10:42]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[01:10:42]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[01:10:42]: import: ../mods/workshop-2510473186/main/strings.lua	
+[01:10:42]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[01:10:42]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[01:10:42]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[01:10:42]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:42]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[01:10:42]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[01:10:42]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:42]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[01:10:42]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[01:10:42]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:10:42]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[01:10:42]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[01:10:42]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[01:10:43]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:10:43]: LOADING LUA SUCCESS
+[01:10:43]: Registering Server mod namespace "showmeshint"
+[01:10:43]: Registering Server mod namespace "buffmanager"
+[01:10:43]: Registering Server mod namespace "showme"
+[01:10:43]: PlayerDeaths loaded morgue	6749	
+[01:10:43]: PlayerHistory loaded player_history (v2) len:236	
+[01:10:43]: ServerPreferences loaded server_preferences	2	
+[01:10:43]: ConsoleScreenSettings loaded consolescreen	948	
+[01:10:43]: bloom_enabled	true	
+[01:10:43]: EnableShadeRenderer: 	true	
+[01:10:43]: OnFilesLoaded()	
+[01:10:43]: OnUpdatePurchaseStateComplete	
+[01:10:43]: Loading world: client_temp/server_save	
+[01:10:43]: Save file is at version 5.18	
+[01:10:43]: Klump load on boot started.	
+[01:10:43]: Klump files loaded: 	0	
+[01:10:43]: 	Unload characters	
+[01:10:43]: 	BE assets already loaded	
+[01:10:44]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[01:10:44]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[01:10:44]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[01:10:44]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[01:10:44]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[01:10:44]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[01:10:44]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[01:10:44]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[01:10:44]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[01:10:44]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[01:10:44]: Adding extra World Event: hallowed_nights	
+[01:10:44]: Adding extra World Event: crow_carnival	
+[01:10:44]: Adding extra World Event: year_of_the_snake	
+[01:10:44]: Adding extra World Event: year_of_the_carrat	
+[01:10:44]: Adding extra World Event: year_of_the_pig	
+[01:10:44]: Adding extra World Event: year_of_the_gobbler	
+[01:10:44]: Adding extra World Event: year_of_the_dragonfly	
+[01:10:44]: Adding extra World Event: year_of_the_beefalo	
+[01:10:44]: Adding extra World Event: year_of_the_varg	
+[01:10:44]: Adding extra World Event: winters_feast	
+[01:10:44]: Adding extra World Event: year_of_the_bunnyman	
+[01:10:44]: Adding extra World Event: year_of_the_catcoon	
+[01:10:44]: OVERRIDE: setting	healthpenalty	to	always	
+[01:10:44]: OVERRIDE: setting	acidrain_enabled	to	always	
+[01:10:44]: OVERRIDE: setting	lessdamagetaken	to	none	
+[01:10:44]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[01:10:44]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[01:10:44]: Loading 19 new character(s)	
+[01:10:44]: Total 19 character(s) loaded	
+[01:10:44]: World generated on build 639083 with save version: 5.151, using seed: 	
+[01:10:44]: OVERRIDE: setting	ghostenabled	to	always	
+[01:10:44]: OVERRIDE: setting	resettime	to	none	
+[01:10:44]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[01:10:44]: OVERRIDE: setting	portalresurection	to	always	
+[01:10:44]: OVERRIDE: setting	spawnmode	to	fixed	
+[01:10:44]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[01:10:44]: Reconstructing topology	
+[01:10:44]: 	...Sorting points	
+[01:10:44]: 	...Sorting edges	
+[01:10:44]: 	...Connecting nodes	
+[01:10:44]: 	...Validating connections	
+[01:10:44]: 	...Housekeeping	
+[01:10:44]: 	...Done!	
+[01:10:44]: Check for write access: TRUE
+[01:10:44]: Check for read access: TRUE
+[01:10:44]: Available disk space for save files: 7393 MB
+[01:10:44]: ModIndex: Load sequence finished successfully.	
+[01:10:44]: Reset() returning
+[01:10:51]: Attempting to send resume request
+[01:10:52]: ReceiveResumeNotification
+[01:10:52]: Deserializing tile data (425 x 425)
+[01:10:52]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:13:30]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:13:30]: [Shard] Starting LAN migration...
+[01:13:30]: [Connect] SetMigrationInfo 127.0.0.1|10999 []
+[01:13:30]: Received ID_DST_SHARD_SILENT_DISCONNECT
+[01:13:30]: Collecting garbage...
+[01:13:30]: lua_gc took 0.12 seconds
+[01:13:30]: ~ShardLuaProxy()
+[01:13:30]: ~cEventLeaderboardProxy()
+[01:13:30]: ~ItemServerLuaProxy()
+[01:13:30]: ~InventoryLuaProxy()
+[01:13:30]: ~NetworkLuaProxy()
+[01:13:30]: ~SimLuaProxy()
+[01:13:30]: [Workshop] CancelDownloads for all pending downloads
+[01:13:30]: lua_close took 0.09 seconds
+[01:13:30]: ReleaseAll
+[01:13:30]: ReleaseAll Finished
+[01:13:30]: cGame::StartPlaying
+[01:13:30]: AppVersion::GetArchitecture() x64
+[01:13:30]: LOADING LUA
+[01:13:30]: DoLuaFile scripts/main.lua
+[01:13:30]: DoLuaFile loading buffer scripts/main.lua
+[01:13:30]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:13:32]:   taskgrouplist:	default	联机版	
+[01:13:32]:   taskgrouplist:	classic	经典	
+[01:13:32]:   taskgrouplist:	cave_default	地下	
+[01:13:32]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:13:32]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:13:32]: Running main.lua
+	
+[01:13:32]: loaded modindex	
+[01:13:32]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:13:32]: ModIndex: Beginning normal load sequence.
+	
+[01:13:32]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[01:13:32]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[01:13:32]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[01:13:32]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[01:13:32]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[01:13:32]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[01:13:32]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[01:13:32]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[01:13:32]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[01:13:32]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[01:13:32]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[01:13:32]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[01:13:32]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[01:13:32]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[01:13:32]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[01:13:32]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[01:13:32]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:32]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[01:13:32]: ShowMe version:	0.59.9.7	
+[01:13:32]: show_food_units	-1	-1	-1	
+[01:13:32]: show_uses	-1	-1	-1	
+[01:13:32]: Detected language for ShowMe: 	auto	zh	
+[01:13:32]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[01:13:32]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:32]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[01:13:32]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[01:13:32]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[01:13:32]: import: ../mods/workshop-2510473186/main/strings.lua	
+[01:13:32]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[01:13:32]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[01:13:32]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[01:13:32]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:32]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[01:13:32]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[01:13:32]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:32]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[01:13:32]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[01:13:32]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:32]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[01:13:32]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[01:13:32]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[01:13:32]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:13:32]: LOADING LUA SUCCESS
+[01:13:32]: Registering Server mod namespace "showmeshint"
+[01:13:32]: Registering Server mod namespace "buffmanager"
+[01:13:32]: Registering Server mod namespace "showme"
+[01:13:32]: PlayerDeaths loaded morgue	6749	
+[01:13:32]: PlayerHistory loaded player_history (v2) len:236	
+[01:13:32]: ServerPreferences loaded server_preferences	2	
+[01:13:32]: ConsoleScreenSettings loaded consolescreen	948	
+[01:13:32]: bloom_enabled	true	
+[01:13:32]: EnableShadeRenderer: 	true	
+[01:13:32]: OnFilesLoaded()	
+[01:13:32]: OnUpdatePurchaseStateComplete	
+[01:13:32]: [Connect] Init client connection to 127.0.0.1|10999
+[01:13:32]: [Connect] PendingConnection::Reset(true)
+[01:13:32]: [Steam] Game Connection terminated (2130706433|10998)
+[01:13:32]: [Shard] Stopping shard mode
+[01:13:33]: [Workshop] CancelDownloads for all pending downloads
+[01:13:33]: [Connect] InternalInitClient <1410830982253797441>
+[01:13:33]: [Shard] Starting shard mode as player
+[01:13:33]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[01:13:33]: [Connect] Sending ping(s)...
+[01:13:33]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[01:13:33]: Check for write access: TRUE
+[01:13:33]: Check for read access: TRUE
+[01:13:33]: Available disk space for save files: 7414 MB
+[01:13:33]: ModIndex: Load sequence finished successfully.	
+[01:13:33]: Reset() returning
+[01:13:33]: [Connect] Ping response from 127.0.0.1|10999
+[01:13:33]: [Connect] Joining server from ping response...
+[01:13:33]: [Connect] Got join server response from lua
+[01:13:33]: [200] Account Communication Success (13)
+[01:13:33]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[01:13:33]: [Connect] DirectConnect to 127.0.0.1|10999
+[01:13:33]: Connection accepted to 127.0.0.1|10999 <9034571869359844902>
+[01:13:33]: Network external address discovered: 127.0.0.1|61493
+[01:13:33]: SendClientHandShakePacket to <9034571869359844902>
+[01:13:34]: DeserializeHandShakeServerListing
+[01:13:34]: Network tick rate: U=10(3), D=15
+[01:13:34]: Platform: 1
+[01:13:34]: Version: 692777
+[01:13:34]: [Steam] Game Connection initiated
+[01:13:34]: Begin Session: 56225840A109203A
+[01:13:34]: Done Downloading Client Object Data
+[01:13:34]: DownloadMods and temp disable	
+[01:13:34]: We now have the required mods, enable them for server	
+[01:13:34]: Temp Enabling workshop-2287303119	
+[01:13:34]: Temp Enabling workshop-3044756151	
+[01:13:34]: Temp Enabling workshop-2510473186	
+[01:13:34]: Temp Enabling workshop-2764346098	
+[01:13:34]: Temp Enabling workshop-2512988342	
+[01:13:34]: ModIndex:SetTempModConfigData	
+[01:13:34]: Setting temp mod config for mod 	workshop-2287303119	
+[01:13:34]: Setting temp mod config for mod 	workshop-2512988342	
+[01:13:34]: Setting temp mod config for mod 	workshop-2510473186	
+[01:13:34]: Setting temp mod config for mod 	workshop-2764346098	
+[01:13:34]: Setting temp mod config for mod 	workshop-3044756151	
+[01:13:34]: Mods are setup for server, save the mod index and proceed.	
+[01:13:34]: Downloading [4] From: server_temp
+[01:13:34]: 4 (39%) 1/1 server_temp/server_save 114000b / 285623b
+[01:13:34]: 4 (79%) 1/1 server_temp/server_save 228000b / 285623b
+[01:13:34]: 4 (100%) 1/1 server_temp/server_save 285623b / 285623b
+[01:13:34]: Download complete[4] Files: 1 Size: 285623
+[01:13:35]: Collecting garbage...
+[01:13:35]: lua_gc took 0.04 seconds
+[01:13:35]: ~ShardLuaProxy()
+[01:13:35]: ~cEventLeaderboardProxy()
+[01:13:35]: ~ItemServerLuaProxy()
+[01:13:35]: ~InventoryLuaProxy()
+[01:13:35]: ~NetworkLuaProxy()
+[01:13:35]: ~SimLuaProxy()
+[01:13:35]: Cancelling LuaQueryCallback handle [15]
+[01:13:35]: [Workshop] CancelDownloads for all pending downloads
+[01:13:35]: lua_close took 0.04 seconds
+[01:13:35]: ReleaseAll
+[01:13:35]: ReleaseAll Finished
+[01:13:35]: cGame::StartPlaying
+[01:13:35]: AppVersion::GetArchitecture() x64
+[01:13:35]: LOADING LUA
+[01:13:35]: DoLuaFile scripts/main.lua
+[01:13:35]: DoLuaFile loading buffer scripts/main.lua
+[01:13:35]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:13:36]:   taskgrouplist:	default	联机版	
+[01:13:36]:   taskgrouplist:	classic	经典	
+[01:13:36]:   taskgrouplist:	cave_default	地下	
+[01:13:36]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:13:36]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:13:36]: Running main.lua
+	
+[01:13:36]: loaded modindex	
+[01:13:36]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:13:36]: ModIndex: Beginning normal load sequence.
+	
+[01:13:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[01:13:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[01:13:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[01:13:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[01:13:36]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[01:13:36]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[01:13:36]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[01:13:36]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[01:13:36]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[01:13:36]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[01:13:36]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[01:13:36]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[01:13:36]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[01:13:36]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[01:13:36]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[01:13:36]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[01:13:36]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:36]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[01:13:36]: ShowMe version:	0.59.9.7	
+[01:13:36]: show_food_units	-1	-1	-1	
+[01:13:36]: show_uses	-1	-1	-1	
+[01:13:36]: Detected language for ShowMe: 	auto	zh	
+[01:13:37]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[01:13:37]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:37]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[01:13:37]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[01:13:37]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[01:13:37]: import: ../mods/workshop-2510473186/main/strings.lua	
+[01:13:37]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[01:13:37]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[01:13:37]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[01:13:37]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:37]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[01:13:37]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[01:13:37]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:37]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[01:13:37]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[01:13:37]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:13:37]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[01:13:37]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[01:13:37]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[01:13:37]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:13:37]: LOADING LUA SUCCESS
+[01:13:37]: Registering Server mod namespace "showmeshint"
+[01:13:37]: Registering Server mod namespace "buffmanager"
+[01:13:37]: Registering Server mod namespace "showme"
+[01:13:37]: PlayerDeaths loaded morgue	6749	
+[01:13:37]: PlayerHistory loaded player_history (v2) len:236	
+[01:13:37]: ServerPreferences loaded server_preferences	2	
+[01:13:37]: ConsoleScreenSettings loaded consolescreen	948	
+[01:13:37]: bloom_enabled	true	
+[01:13:37]: EnableShadeRenderer: 	true	
+[01:13:37]: OnFilesLoaded()	
+[01:13:37]: OnUpdatePurchaseStateComplete	
+[01:13:37]: Loading world: client_temp/server_save	
+[01:13:37]: Save file is at version 5.18	
+[01:13:37]: Klump load on boot started.	
+[01:13:37]: Klump files loaded: 	0	
+[01:13:37]: 	Unload characters	
+[01:13:37]: 	BE assets already loaded	
+[01:13:38]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[01:13:38]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[01:13:38]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[01:13:38]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[01:13:38]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[01:13:38]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[01:13:38]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[01:13:38]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[01:13:38]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[01:13:38]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[01:13:38]: Adding extra World Event: hallowed_nights	
+[01:13:38]: Adding extra World Event: crow_carnival	
+[01:13:38]: Adding extra World Event: year_of_the_snake	
+[01:13:38]: Adding extra World Event: year_of_the_carrat	
+[01:13:38]: Adding extra World Event: year_of_the_pig	
+[01:13:38]: Adding extra World Event: year_of_the_gobbler	
+[01:13:38]: Adding extra World Event: year_of_the_dragonfly	
+[01:13:38]: Adding extra World Event: year_of_the_beefalo	
+[01:13:38]: Adding extra World Event: year_of_the_varg	
+[01:13:38]: Adding extra World Event: winters_feast	
+[01:13:38]: Adding extra World Event: year_of_the_bunnyman	
+[01:13:38]: Adding extra World Event: year_of_the_catcoon	
+[01:13:38]: OVERRIDE: setting	healthpenalty	to	always	
+[01:13:38]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[01:13:38]: OVERRIDE: setting	lessdamagetaken	to	none	
+[01:13:38]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[01:13:38]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[01:13:38]: Loading 19 new character(s)	
+[01:13:38]: Total 19 character(s) loaded	
+[01:13:38]: World generated on build 639083 with save version: 5.151, using seed: 	
+[01:13:38]: OVERRIDE: setting	ghostenabled	to	always	
+[01:13:38]: OVERRIDE: setting	resettime	to	none	
+[01:13:38]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[01:13:38]: OVERRIDE: setting	portalresurection	to	always	
+[01:13:38]: OVERRIDE: setting	spawnmode	to	fixed	
+[01:13:38]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[01:13:38]: Reconstructing topology	
+[01:13:38]: 	...Sorting points	
+[01:13:38]: 	...Sorting edges	
+[01:13:38]: 	...Connecting nodes	
+[01:13:38]: 	...Validating connections	
+[01:13:38]: 	...Housekeeping	
+[01:13:38]: 	...Done!	
+[01:13:38]: Check for write access: TRUE
+[01:13:38]: Check for read access: TRUE
+[01:13:38]: Available disk space for save files: 7414 MB
+[01:13:38]: ModIndex: Load sequence finished successfully.	
+[01:13:38]: Reset() returning
+[01:13:49]: Attempting to send resume request
+[01:13:49]: ReceiveResumeNotification
+[01:13:50]: Deserializing tile data (425 x 425)
+[01:13:50]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:16:07]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:24:08]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:26:40]: ERROR: Unsupported Storage Multi key BA4CCFD2
+[01:30:01]: [200] Account Communication Success (6)
+[01:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[01:32:08]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:40:09]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:48:09]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:56:10]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[01:59:04]: ERROR: Unsupported Storage Multi key 1694141F
+[01:59:04]: ERROR: Unsupported Storage Multi key 8B786CFF
+[01:59:04]: ERROR: Unsupported Storage Multi key D0CDF96F
+[01:59:04]: ERROR: Unsupported Storage Multi key ED27D4DF
+[02:00:01]: [200] Account Communication Success (6)
+[02:00:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[02:04:10]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[02:04:14]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_66iaM7Lu","Modified":1759463593.4921951,"ItemID":45050952967624865}
+
+[02:06:51]: CURL ERROR: (items.kleientertainment.com) [56]SSL read: error:00000000:lib(0):func(0):reason(0), errno 10054
+[02:06:51]: [FAILED to send item tick heart beat Failure:0] 
+[02:12:11]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[02:20:12]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[02:21:51]: ERROR: Unsupported Storage Multi key 3D119C16
+[02:21:51]: ERROR: Unsupported Storage Multi key 56241886
+[02:21:51]: ERROR: Unsupported Storage Multi key 6DF79C16
+[02:26:04]: Getting display mode: Querying display 1 [of 1]
+[02:26:04]: 	\: 1920, 1080, 165
+[02:26:09]: Server Paused	
+[02:30:01]: [200] Account Communication Success (6)
+[02:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[03:00:01]: [200] Account Communication Success (6)
+[03:00:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[03:30:01]: [200] Account Communication Success (6)
+[03:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[04:00:01]: [200] Account Communication Success (6)
+[04:00:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[04:30:01]: [200] Account Communication Success (6)
+[04:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[05:00:01]: [200] Account Communication Success (6)
+[05:00:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[05:30:01]: [200] Account Communication Success (6)
+[05:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[05:54:10]: DoRestart:	true	
+[05:54:11]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[05:54:11]: [Steam] Game Connection terminated (2130706433|10999)
+[05:54:11]: [Shard] Stopping shard mode
+[05:54:11]: [Workshop] CancelDownloads for all pending downloads
+[05:54:11]: [IPC] Sending signal... #0000000000000FEC
+[05:54:14]: [IPC] Unregistering handler for signal #0000000000000E7C
+[05:54:14]: [IPC] Unregistering handler for signal #0000000000000F20
+[05:54:14]: [IPC] Unregistering handler for signal #0000000000000F48
+[05:54:14]: [IPC] Unregistering handler for signal #000000000000069C
+[05:54:14]: [IPC] Unregistering handler for signal #00000000000006A0
+[05:54:14]: [IPC] Sending signal... #0000000000000A8C
+[05:54:15]: [IPC] Unregistering handler for signal #0000000000000FF4
+[05:54:15]: [IPC] Unregistering handler for signal #0000000000000FC8
+[05:54:15]: [IPC] Unregistering handler for signal #0000000000000FFC
+[05:54:15]: [IPC] Unregistering handler for signal #0000000000000D4C
+[05:54:15]: [IPC] Unregistering handler for signal #0000000000000FA4
+[05:54:15]: Collecting garbage...
+[05:54:16]: lua_gc took 0.10 seconds
+[05:54:16]: ~ShardLuaProxy()
+[05:54:16]: ~cEventLeaderboardProxy()
+[05:54:16]: ~ItemServerLuaProxy()
+[05:54:16]: ~InventoryLuaProxy()
+[05:54:16]: ~NetworkLuaProxy()
+[05:54:16]: ~SimLuaProxy()
+[05:54:16]: [Workshop] CancelDownloads for all pending downloads
+[05:54:16]: lua_close took 0.12 seconds
+[05:54:16]: ReleaseAll
+[05:54:16]: ReleaseAll Finished
+[05:54:16]: cGame::StartPlaying
+[05:54:16]: AppVersion::GetArchitecture() x64
+[05:54:16]: LOADING LUA
+[05:54:16]: DoLuaFile scripts/main.lua
+[05:54:16]: DoLuaFile loading buffer scripts/main.lua
+[05:54:16]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[05:54:18]:   taskgrouplist:	default	联机版	
+[05:54:18]:   taskgrouplist:	classic	经典	
+[05:54:18]:   taskgrouplist:	cave_default	地下	
+[05:54:18]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[05:54:18]:   taskgrouplist:	quagmire_taskset	暴食	
+[05:54:18]: Running main.lua
+	
+[05:54:18]: unloading prefabs for mod workshop-2287303119 (Show Me (中文))	
+[05:54:18]: unloading prefabs for mod workshop-2510473186 (Boss预测器)	
+[05:54:18]: unloading prefabs for mod workshop-2512988342 (Hounds attack predictor)	
+[05:54:18]: unloading prefabs for mod workshop-3044756151 (防卡两招_新)	
+[05:54:18]: unloading prefabs for mod workshop-2764346098 (BUFF计时器)	
+[05:54:18]: loaded modindex	
+[05:54:18]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[05:54:19]: ModIndex: Beginning normal load sequence.
+	
+[05:54:28]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[05:54:28]: LOADING LUA SUCCESS
+[05:54:28]: PlayerDeaths loaded morgue	6749	
+[05:54:28]: PlayerHistory loaded player_history (v2) len:236	
+[05:54:28]: ServerPreferences loaded server_preferences	2	
+[05:54:28]: ConsoleScreenSettings loaded consolescreen	948	
+[05:54:28]: bloom_enabled	true	
+[05:54:28]: EnableShadeRenderer: 	true	
+[05:54:28]: loaded shardsaveindex	
+[05:54:28]: OnFilesLoaded()	
+[05:54:28]: OnUpdatePurchaseStateComplete	
+[05:54:28]: Klump load on boot started.	
+[05:54:28]: Klump files loaded: 	0	
+[05:54:29]: 	Unload characters	
+[05:54:29]: 	Unload BE	
+[05:54:29]: 	Unload BE done	
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (itemmimic_revealed_shadow)
+[05:54:29]: Could not unload undefined prefab (evergreen)
+[05:54:29]: Could not unload undefined prefab (evergreen_normal)
+[05:54:29]: Could not unload undefined prefab (evergreen_sparse_normal)
+[05:54:29]: Could not unload undefined prefab (evergreen_sparse_short)
+[05:54:29]: Could not unload undefined prefab (evergreen_stump)
+[05:54:29]: Could not unload undefined prefab (sapling)
+[05:54:29]: Could not unload undefined prefab (berrybush2)
+[05:54:29]: Could not unload undefined prefab (rock_moon)
+[05:54:29]: Could not unload undefined prefab (firehound)
+[05:54:29]: Could not unload undefined prefab (krampus)
+[05:54:29]: Could not unload undefined prefab (pighouse)
+[05:54:29]: Could not unload undefined prefab (butterfly)
+[05:54:29]: Could not unload undefined prefab (fireflies)
+[05:54:29]: Could not unload undefined prefab (turf_forest)
+[05:54:29]: Could not unload undefined prefab (turf_savanna)
+[05:54:29]: Could not unload undefined prefab (turf_pebblebeach)
+[05:54:29]: Could not unload undefined prefab (turf_fungus)
+[05:54:29]: Could not unload undefined prefab (turf_underrock)
+[05:54:29]: Could not unload undefined prefab (turf_mud)
+[05:54:29]: Could not unload undefined prefab (insanityrock)
+[05:54:29]: Could not unload undefined prefab (houndmound)
+[05:54:29]: Could not unload undefined prefab (green_mushroom)
+[05:54:29]: Could not unload undefined prefab (mermhouse)
+[05:54:29]: Could not unload undefined prefab (flower_evil)
+[05:54:29]: Could not unload undefined prefab (spawn_fx_small_high)
+[05:54:29]: Could not unload undefined prefab (character_fire)
+[05:54:29]: Could not unload undefined prefab (writeable_classified)
+[05:54:29]: Could not unload undefined prefab (oceanfishingbobber_crow_tacklesketch)
+[05:54:29]: Could not unload undefined prefab (oceanfishingbobber_canary_tacklesketch)
+[05:54:29]: Could not unload undefined prefab (slow_farmplot)
+[05:54:29]: Could not unload undefined prefab (nutrients_overlay)
+[05:54:29]: Could not unload undefined prefab (lordfruitfly)
+[05:54:29]: Could not unload undefined prefab (kitcoon_marsh)
+[05:54:29]: Could not unload undefined prefab (kitcoon_deciduous)
+[05:54:29]: Could not unload undefined prefab (kitcoon_rocky)
+[05:54:29]: Could not unload undefined prefab (snowman)
+[05:54:29]: Could not unload undefined prefab (weed_ivy)
+[05:54:29]: Could not unload undefined prefab (rabbitkinghorn_container)
+[05:54:29]: Could not unload undefined prefab (splash_sink)
+[05:54:29]: Could not unload undefined prefab (cave)
+[05:54:29]: Could not unload undefined prefab (deerspawningground)
+[05:54:29]: Could not unload undefined prefab (cave_entrance)
+[05:54:29]: Could not unload undefined prefab (teleportato_box)
+[05:54:29]: Could not unload undefined prefab (teleportato_potato)
+[05:54:29]: Could not unload undefined prefab (mist)
+[05:54:29]: Could not unload undefined prefab (snow)
+[05:54:29]: Could not unload undefined prefab (statueharp)
+[05:54:29]: Could not unload undefined prefab (statuemaxwell)
+[05:54:29]: Could not unload undefined prefab (sculpture_bishop)
+[05:54:29]: Could not unload undefined prefab (purpleamulet)
+[05:54:29]: Could not unload undefined prefab (monkey)
+[05:54:29]: Could not unload undefined prefab (shadowmeteor)
+[05:54:29]: Could not unload undefined prefab (warglet)
+[05:54:29]: Could not unload undefined prefab (spat)
+[05:54:29]: Could not unload undefined prefab (crawlinghorror)
+[05:54:29]: Could not unload undefined prefab (shadowhand)
+[05:54:29]: Could not unload undefined prefab (moonbase)
+[05:54:29]: Could not unload undefined prefab (shadow_rook)
+[05:54:29]: Could not unload undefined prefab (klaus_sack)
+[05:54:29]: Could not unload undefined prefab (boat)
+[05:54:29]: Could not unload undefined prefab (crabking_spawner)
+[05:54:29]: Could not unload undefined prefab (gnarwail)
+[05:54:29]: Could not unload undefined prefab (seastack_spawner_rough)
+[05:54:29]: Could not unload undefined prefab (singingshell_octave3)
+[05:54:29]: Could not unload undefined prefab (singingshell_octave4)
+[05:54:29]: Could not unload undefined prefab (singingshell_octave5)
+[05:54:29]: Could not unload undefined prefab (splash_sink)
+[05:54:29]: Could not unload undefined prefab (wobster_den)
+[05:54:29]: Could not unload undefined prefab (wobster_den_spawner_shore)
+[05:54:29]: Could not unload undefined prefab (waveyjones)
+[05:54:29]: Could not unload undefined prefab (ocean_trawler)
+[05:54:29]: Could not unload undefined prefab (hotspring)
+[05:54:29]: Could not unload undefined prefab (trap_starfish)
+[05:54:29]: Could not unload undefined prefab (moon_altar_astral)
+[05:54:29]: Could not unload undefined prefab (moonstorm_lightning)
+[05:54:29]: Could not unload undefined prefab (monkeyisland_dockgen_safeareacenter)
+[05:54:29]: Could not unload undefined prefab (monkeyisland_portal)
+[05:54:29]: Could not unload undefined prefab (dock_tile_registrator)
+[05:54:29]: Could not unload undefined prefab (lightcrab)
+[05:54:29]: Could not unload undefined prefab (ice_crack_grid_fx)
+[05:54:29]: Could not unload undefined prefab (stageusher)
+[05:54:29]: Could not unload undefined prefab (domesticplantherd)
+[05:54:29]: Could not unload undefined prefab (charlie_npc)
+[05:54:29]: Could not unload undefined prefab (lunarfrog)
+[05:54:29]: Could not unload undefined prefab (scrapbook_page_special)
+[05:54:29]: Could not unload undefined prefab (sharkboi_ice_hazard)
+[05:54:29]: Could not unload undefined prefab (junk_pile_big)
+[05:54:29]: Could not unload undefined prefab (boat_otterden)
+[05:54:29]: Could not unload undefined prefab (spoiled_food)
+[05:54:29]: Could not unload undefined prefab (rabbitkinghorn)
+[05:54:29]: Could not unload undefined prefab (monstermeat_dried)
+[05:54:29]: Could not unload undefined prefab (spoiled_food)
+[05:54:29]: Could not unload undefined prefab (itemmimic_revealed)
+[05:54:29]: Could not unload undefined prefab (graveguard_ghost)
+[05:54:29]: Could not unload undefined prefab (shallow_grave_player)
+[05:54:29]: Could not unload undefined prefab (balatro_machine)
+[05:54:29]: Could not unload undefined prefab (wagboss_robot)
+[05:54:29]: Could not unload undefined prefab (wagpunk_floor_placerindicator)
+[05:54:29]: Could not unload undefined prefab (moonglass)
+[05:54:29]: Could not unload undefined prefab (oceanwhirlbigportal)
+[05:54:29]: Could not unload undefined prefab (houndwarning_lvl1)
+[05:54:29]: Could not unload undefined prefab (houndwarning_lvl2)
+[05:54:29]: Could not unload undefined prefab (houndwarning_lvl3)
+[05:54:29]: Could not unload undefined prefab (houndwarning_lvl4)
+[05:54:29]: Could not unload undefined prefab (deerclopswarning_lvl1)
+[05:54:29]: Could not unload undefined prefab (deerclopswarning_lvl2)
+[05:54:29]: Could not unload undefined prefab (deerclopswarning_lvl3)
+[05:54:29]: Could not unload undefined prefab (deerclopswarning_lvl4)
+[05:54:29]: Could not unload undefined prefab (beargerwarning_lvl1)
+[05:54:29]: Could not unload undefined prefab (beargerwarning_lvl2)
+[05:54:29]: Could not unload undefined prefab (beargerwarning_lvl3)
+[05:54:29]: Could not unload undefined prefab (beargerwarning_lvl4)
+[05:54:29]: Could not unload undefined prefab (shadowmeteor)
+[05:54:29]: Could not unload undefined prefab (moon_altar_link_contained)
+[05:54:29]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[05:54:29]: Could not unload undefined prefab (mining_moonglass_fx)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage1)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage2)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage3)
+[05:54:29]: Could not unload undefined prefab (moon_altar_break)
+[05:54:29]: Could not unload undefined prefab (moon_altar_crown_break)
+[05:54:29]: Could not unload undefined prefab (burntground)
+[05:54:29]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[05:54:29]: Could not unload undefined prefab (construction_container)
+[05:54:29]: Could not unload undefined prefab (moon_altar_link_contained)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage1)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage2)
+[05:54:29]: Could not unload undefined prefab (moon_device_break_stage3)
+[05:54:29]: Could not unload undefined prefab (moon_altar_break)
+[05:54:29]: Could not unload undefined prefab (moon_altar_crown_break)
+[05:54:29]: Could not unload undefined prefab (burntground)
+[05:54:29]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[05:54:29]: Could not unload undefined prefab (construction_container)
+[05:54:29]: Could not unload undefined prefab (ash)
+[05:54:29]: Could not unload undefined prefab (campfirefire)
+[05:54:29]: Could not unload undefined prefab (ash)
+[05:54:29]: Could not unload undefined prefab (campfirefire)
+[05:54:29]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (splash_ocean)
+[05:54:29]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med1)
+[05:54:29]: Could not unload undefined prefab (ocean_splash_med2)
+[05:54:29]: Could not unload undefined prefab (splash_ocean)

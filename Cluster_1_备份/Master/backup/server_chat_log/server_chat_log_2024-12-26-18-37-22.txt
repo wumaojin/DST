@@ -1,0 +1,5 @@
+[00:01:03]: [Join Announcement] 吴茂进
+[00:02:27]: [Join Announcement] 巴巴爸222
+[00:16:15]: [Death Announcement] 吴茂进 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:17:38]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:30:12]: [Death Announcement] 吴茂进 死于： 洞穴蠕虫。他变成了可怕的鬼魂！

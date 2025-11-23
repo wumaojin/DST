@@ -1,0 +1,9 @@
+[00:01:47]: [Join Announcement] 吴茂进
+[00:03:59]: [Join Announcement] 巴巴爸222
+[01:54:21]: [Death Announcement] 吴茂进 死于： 守护者暗影触手。他变成了可怕的鬼魂！
+[01:54:24]: [Death Announcement] 巴巴爸222 死于： 远古守护者。他变成了可怕的鬼魂！
+[01:55:13]: [Vote Announcement] rollback passed
+[03:03:17]: [Death Announcement] 吴茂进 死于： 恐怖尖喙。他变成了可怕的鬼魂！
+[03:04:02]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[03:18:26]: [Leave Announcement] 吴茂进
+[03:21:56]: [Leave Announcement] 巴巴爸222

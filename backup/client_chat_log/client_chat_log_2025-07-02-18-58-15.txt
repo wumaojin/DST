@@ -1,0 +1,3 @@
+[00:15:06]: [Join Announcement] 巴巴爸222
+[01:10:37]: [Death Announcement] 巴巴爸222 死于： 冻伤。他变成了可怕的鬼魂！
+[01:10:42]: [Vote Announcement] rollback passed

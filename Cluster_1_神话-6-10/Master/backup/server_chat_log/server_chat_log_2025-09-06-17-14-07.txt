@@ -1,0 +1,8 @@
+[00:04:50]: [Join Announcement] 巴巴爸222
+[00:04:54]: [Join Announcement] jmw
+[00:11:10]: [Skin Announcement] jmw hand_waxwell_formalp
+[01:00:32]: [Death Announcement] 巴巴爸222 死于： 冻伤。他变成了可怕的鬼魂！
+[01:00:37]: [Vote Announcement] rollback passed
+[01:12:09]: [Skin Announcement] jmw feet_buckle_shoe_tan_clay
+[01:13:55]: [Leave Announcement] jmw
+[01:14:47]: [Leave Announcement] 巴巴爸222

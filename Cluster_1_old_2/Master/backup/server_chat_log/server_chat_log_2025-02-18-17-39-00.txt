@@ -1,0 +1,126 @@
+[00:07:18]: [Join Announcement] 巴巴爸222
+[00:08:01]: [Skin Announcement] 巴巴爸222 legs_skirt_plaid_blue_cornflower
+[00:18:01]: [Join Announcement] jmw
+[01:05:16]: [Skin Announcement] jmw feet_wathgrithr_ancient
+[01:20:42]: [Death Announcement] 巴巴爸222 死于： 恐怖尖喙。他变成了可怕的鬼魂！
+[01:23:00]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:23:43]: [Death Announcement] 巴巴爸222 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[01:23:49]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:24:23]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:24:27]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:24:39]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:24:43]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:24:57]: [Death Announcement] 巴巴爸222 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[01:25:01]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:25:13]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:25:18]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:26:01]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:26:11]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:26:24]: [Death Announcement] 巴巴爸222 死于： 护士蜘蛛。他变成了可怕的鬼魂！
+[01:26:28]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:26:39]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:26:43]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:26:55]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:26:58]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:27:06]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:27:10]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:27:20]: [Death Announcement] 巴巴爸222 死于： 护士蜘蛛。他变成了可怕的鬼魂！
+[01:27:23]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:27:34]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:27:38]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:27:46]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:27:50]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:28:00]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:28:03]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:28:15]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:28:21]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:33:03]: [Skin Announcement] 巴巴爸222 body_trimmed_blouse_white_pure
+[01:34:15]: [Death Announcement] 巴巴爸222 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[01:34:19]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:36:57]: [Death Announcement] 巴巴爸222 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[01:37:01]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[02:06:50]: [Announcement] 本房间将于 5 秒后清理！
+[02:06:55]: [Announcement] 本房间将于 5 秒后清理！
+[02:06:55]: [Announcement] 清理中...
+[02:06:55]: [Announcement] 清理了   鹤嘴锄(pickaxe)   4   1   3
+[02:06:55]: [Announcement] 清理了   鸟粪(guano)   31   30   1
+[02:06:55]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   8   6   2
+[02:06:55]: [Announcement] 清理了   锤子(hammer)   4   1   3
+[02:06:55]: [Announcement] 清理了   石头(rocks)   65   15   50
+[02:06:55]: [Announcement] 清理了   MISSING NAME(flies)   43   33   10
+[02:06:55]: [Announcement] 清理了   燧石(flint)   77   27   50
+[02:06:55]: [Announcement] 清理了   多枝树(twiggytree)   160   10   150
+[02:06:55]: [Announcement] 清理了   石虾(rocky)   22   2   20
+[02:06:55]: [Announcement] 清理了   粪肥(poop)   11   6   5
+[02:07:00]: [Announcement] 清理中...
+[02:07:00]: [Announcement] 清理了   蜘蛛巢(spiderden)   41   1   40
+[02:07:00]: [Announcement] 清理了   蜘蛛(spider)   16   6   10
+[02:07:00]: [Announcement] 清理了   鹤嘴锄(pickaxe)   4   1   3
+[02:07:00]: [Announcement] 清理了   长矛(spear)   4   1   3
+[02:07:00]: [Announcement] 清理了   鸟粪(guano)   10   9   1
+[02:07:00]: [Announcement] 清理了   独眼巨鹿雕塑草图(sketch)   2   1   1
+[02:07:00]: [Announcement] 清理了   骷髅(skeleton_player)   21   1   20
+[02:07:00]: [Announcement] 清理了   锤子(hammer)   5   2   3
+[02:07:00]: [Announcement] 清理了   黑色羽毛(feather_crow)   4   2   2
+[02:07:00]: [Announcement] 清理了   MISSING NAME(flies)   29   19   10
+[02:07:00]: [Announcement] 清理了   皮弗娄牛(beefalo)   57   7   50
+[02:07:00]: [Announcement] 清理了   燧石(flint)   75   25   50
+[02:07:00]: [Announcement] 清理了   蜘蛛丝(silk)   13   3   10
+[02:07:00]: [Announcement] 清理了   种子(seeds)   13   10   3
+[02:07:00]: [Announcement] 清理了   蜘蛛腺(spidergland)   13   3   10
+[02:07:00]: [Announcement] 清理了   多枝树(twiggytree)   399   249   150
+[02:07:00]: [Announcement] 清理了   树枝(twigs)   132   82   50
+[02:07:00]: [Announcement] 清理了   火炬(torch)   5   2   3
+[02:07:00]: [Announcement] 清理了   粪肥(poop)   23   18   5
+[02:07:00]: [Announcement] 清理了   铲子(shovel)   4   1   3
+[02:07:00]: [Announcement] 清理了   MISSING NAME(burntground)   250   245   5
+[02:07:00]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   259   109   150
+[02:34:54]: [Skin Announcement] jmw body_flannel_blue_snowbird
+[02:37:26]: [Leave Announcement] 巴巴爸222
+[02:38:48]: [Leave Announcement] jmw
+[02:44:41]: [Join Announcement] 巴巴爸222
+[02:45:21]: [Join Announcement] jmw
+[02:57:04]: [Skin Announcement] 巴巴爸222 legs_pinstripe_pants_navy_crow
+[03:11:32]: [Leave Announcement] 巴巴爸222
+[03:11:37]: [Leave Announcement] jmw
+[03:18:56]: [Join Announcement] 巴巴爸222
+[03:18:57]: [Join Announcement] jmw
+[05:07:23]: [Announcement] 本房间将于 5 秒后清理！
+[05:07:28]: [Announcement] 清理中...
+[05:07:28]: [Announcement] 清理了   鸟粪(guano)   30   29   1
+[05:07:28]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   6   4   2
+[05:07:28]: [Announcement] 清理了   石头(rocks)   51   1   50
+[05:07:28]: [Announcement] 清理了   MISSING NAME(flies)   12   2   10
+[05:07:28]: [Announcement] 清理了   燧石(flint)   68   18   50
+[05:07:28]: [Announcement] 清理了   蜘蛛丝(silk)   11   1   10
+[05:07:28]: [Announcement] 清理了   多枝树(twiggytree)   160   10   150
+[05:07:28]: [Announcement] 清理了   石虾(rocky)   22   2   20
+[05:07:28]: [Announcement] 清理了   粪肥(poop)   10   5   5
+[05:07:31]: [Announcement] 本房间将于 5 秒后清理！
+[05:07:36]: [Announcement] 清理中...
+[05:07:36]: [Announcement] 清理了   鸟粪(guano)   7   6   1
+[05:07:36]: [Announcement] 清理了   采下的草(cutgrass)   56   6   50
+[05:07:36]: [Announcement] 清理了   黑色羽毛(feather_crow)   3   1   2
+[05:07:36]: [Announcement] 清理了   MISSING NAME(flies)   17   7   10
+[05:07:36]: [Announcement] 清理了   皮弗娄牛(beefalo)   58   8   50
+[05:07:36]: [Announcement] 清理了   燧石(flint)   69   19   50
+[05:07:36]: [Announcement] 清理了   蜘蛛丝(silk)   13   3   10
+[05:07:36]: [Announcement] 清理了   种子(seeds)   35   32   3
+[05:07:36]: [Announcement] 清理了   多枝树(twiggytree)   398   248   150
+[05:07:36]: [Announcement] 清理了   树枝(twigs)   88   38   50
+[05:07:36]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   13   3   10
+[05:07:36]: [Announcement] 清理了   火炬(torch)   5   2   3
+[05:07:36]: [Announcement] 清理了   粪肥(poop)   32   27   5
+[05:07:36]: [Announcement] 清理了   MISSING NAME(burntground)   143   138   5
+[05:07:36]: [Announcement] 清理了   斧头(axe)   4   1   3
+[05:07:36]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   245   95   150
+[05:43:22]: [Death Announcement] jmw 死于： 恐怖尖喙。他变成了可怕的鬼魂！
+[05:43:35]: [Vote Announcement] rollback passed
+[05:47:12]: [Death Announcement] jmw 死于： 恐怖尖喙。他变成了可怕的鬼魂！
+[05:47:18]: [Vote Announcement] rollback passed
+[05:47:57]: [Vote Announcement] rollback passed
+[05:54:56]: [Skin Announcement] 巴巴爸222 hand_longgloves_black_scribble
+[06:14:34]: [Death Announcement] jmw 死于： 黑暗。他变成了可怕的鬼魂！
+[06:16:42]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[06:23:58]: [Leave Announcement] jmw
+[06:31:02]: [Leave Announcement] 巴巴爸222

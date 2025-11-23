@@ -1,0 +1,7 @@
+[00:03:40]: [Death Announcement] jmw 死于： 恶作剧。他变成了可怕的鬼魂！
+[00:03:49]: [Vote Announcement] rollback passed
+[00:05:12]: [Death Announcement] jmw 死于： 恶作剧。他变成了可怕的鬼魂！
+[00:05:50]: [Join Announcement] 巴巴爸222
+[00:06:07]: [Vote Announcement] rollback passed
+[00:07:20]: [Death Announcement] jmw 死于： 恶作剧。他变成了可怕的鬼魂！
+[00:08:13]: [Leave Announcement] 巴巴爸222

@@ -1,0 +1,8 @@
+[00:04:32]: [Join Announcement] jmw
+[00:09:00]: [Join Announcement] 巴巴爸222
+[00:11:42]: [Death Announcement] 巴巴爸222 死于： 蜘蛛女王。他变成了可怕的鬼魂！
+[00:12:14]: [Vote Announcement] rollback passed
+[00:14:33]: [Leave Announcement] jmw
+[00:15:25]: [Join Announcement] jmw
+[00:22:39]: [Leave Announcement] jmw
+[00:23:10]: [Leave Announcement] 巴巴爸222

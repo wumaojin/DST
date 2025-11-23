@@ -1,0 +1,11 @@
+[00:03:21]: [Join Announcement] jmw
+[00:03:49]: [Leave Announcement] jmw
+[00:12:27]: [Join Announcement] 巴巴爸222
+[00:20:37]: [Join Announcement] jmw
+[01:12:33]: [Skin Announcement] jmw body_buttons_blue_sapphire
+[01:23:22]: [Join Announcement] 巴巴爸222
+[01:24:30]: [Skin Announcement] 巴巴爸222 body_trimmed_blouse_green_celadon
+[01:28:19]: [Leave Announcement] 巴巴爸222
+[01:29:21]: [Join Announcement] 巴巴爸222
+[02:14:13]: [Leave Announcement] jmw
+[02:15:21]: [Leave Announcement] 巴巴爸222

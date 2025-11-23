@@ -1,0 +1,4 @@
+[00:03:10]: [Join Announcement] 巴巴爸222
+[00:03:13]: [Vote Announcement] rollback passed
+[00:03:52]: [Join Announcement] 巴巴爸222
+[00:04:00]: [Vote Announcement] rollback passed

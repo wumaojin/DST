@@ -1,0 +1,13 @@
+[00:02:33]: [Join Announcement] 巴巴爸222
+[00:02:35]: [Join Announcement] jmw
+[00:13:23]: [Death Announcement] jmw 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[00:13:29]: [Vote Announcement] rollback passed
+[00:17:56]: [Vote Announcement] rollback passed
+[00:37:24]: [Skin Announcement] jmw hand_wilson_yule
+[00:41:36]: [Leave Announcement] jmw
+[00:42:20]: [Leave Announcement] 巴巴爸222
+[00:46:52]: [Join Announcement] 巴巴爸222
+[00:49:05]: [Join Announcement] jmw
+[00:59:46]: [Vote Announcement] rollback passed
+[01:06:22]: [Leave Announcement] jmw
+[01:06:22]: [Leave Announcement] 巴巴爸222

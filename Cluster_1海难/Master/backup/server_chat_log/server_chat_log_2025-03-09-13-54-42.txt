@@ -1,0 +1,61 @@
+[00:01:31]: [Join Announcement] jmw
+[00:01:36]: [Join Announcement] 梁志超的爷爷
+[00:02:19]: [Leave Announcement] jmw
+[00:03:09]: [Join Announcement] jmw
+[00:04:11]: [Join Announcement] 巴巴爸222
+[00:05:45]: [Skin Announcement] jmw legs_shorts_tan_khaki
+[00:19:50]: [Death Announcement] 梁志超的爷爷 死于： 蜘蛛。她变成了可怕的鬼魂！
+[00:23:07]: [Resurrect Announcement] 梁志超的爷爷 复活自： 绚丽之门.
+[00:24:00]: [Skin Announcement] 梁志超的爷爷 body_polo_pink_hibiscus
+[00:28:03]: [Death Announcement] 巴巴爸222 死于： 毒蜘蛛。他变成了可怕的鬼魂！
+[00:28:11]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:28:48]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:28:53]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:29:53]: [Death Announcement] 梁志超的爷爷 死于： 饥饿。她变成了可怕的鬼魂！
+[00:29:58]: [Resurrect Announcement] 梁志超的爷爷 复活自： 绚丽之门.
+[00:32:20]: [Leave Announcement] jmw
+[00:32:59]: [Join Announcement] jmw
+[00:40:42]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:41:05]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:41:43]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:41:49]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:42:57]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[00:43:58]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:11:32]: [Leave Announcement] jmw
+[01:16:02]: [Skin Announcement] 巴巴爸222 body_trimmed_blouse_red_higgsbury
+[01:36:42]: [Join Announcement] jmw
+[01:39:37]: [Death Announcement] jmw 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:39:58]: [Death Announcement] 梁志超的爷爷 死于： 饥饿。她变成了可怕的鬼魂！
+[01:41:48]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[01:47:25]: [Roll Announcement] (KU_Z1mWsIPK) 梁志超的爷爷 31 (1-100)
+[01:47:32]: [Roll Announcement] (KU_66iaM7Lu) jmw 56 (1-100)
+[01:55:24]: [Death Announcement] jmw 死于： 溺水。他变成了可怕的鬼魂！
+[01:58:04]: [Resurrect Announcement] 梁志超的爷爷 复活自： 绚丽之门.
+[02:00:04]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:01:35]: [Death Announcement] jmw 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[02:01:41]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:01:55]: [Announcement] 本房间将于 5 秒后清理！
+[02:02:00]: [Announcement] 清理中...
+[02:02:23]: [Announcement] 本房间将于 5 秒后清理！
+[02:02:28]: [Announcement] 清理中...
+[02:02:28]: [Announcement] 清理了   蜘蛛巢(spiderden)   41   1   40
+[02:02:28]: [Announcement] 清理了   骷髅(skeleton_player)   21   1   20
+[02:02:28]: [Announcement] 清理了   蜜蜂(bee)   17   7   10
+[02:02:28]: [Announcement] 清理了   石头(rocks)   119   69   50
+[02:02:28]: [Announcement] 清理了   黑色羽毛(feather_crow)   3   1   2
+[02:02:28]: [Announcement] 清理了   MISSING NAME(flies)   18   8   10
+[02:02:28]: [Announcement] 清理了   燧石(flint)   79   29   50
+[02:02:28]: [Announcement] 清理了   蜘蛛丝(silk)   13   3   10
+[02:02:28]: [Announcement] 清理了   种子(seeds)   51   48   3
+[02:02:28]: [Announcement] 清理了   变质的小鱼块(spoiled_fish_small)   17   15   2
+[02:02:28]: [Announcement] 清理了   火炬(torch)   10   7   3
+[02:02:28]: [Announcement] 清理了   粪肥(poop)   97   92   5
+[02:02:28]: [Announcement] 清理了   铲子(shovel)   4   1   3
+[02:02:28]: [Announcement] 清理了   斧头(axe)   4   1   3
+[02:03:05]: [Death Announcement] jmw 死于： 黑暗。他变成了可怕的鬼魂！
+[02:05:11]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:07:20]: [Death Announcement] jmw 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[02:12:30]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:20:43]: [Leave Announcement] 巴巴爸222
+[02:20:56]: [Leave Announcement] jmw
+[02:20:58]: [Leave Announcement] 梁志超的爷爷

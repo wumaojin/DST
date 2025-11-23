@@ -1,0 +1,1822 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 67%
+	Available Physical Memory: 5266m/16235m
+	Available Page File: 15265m/34667m
+	Available Virtual Memory: 134213476m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 227k
+	Quota Page Pool Usage: 224k
+	Quota Peak Non Paged Pool Usage:41k
+	Quota Non Paged Pool Usage: 14k
+	Page File Usage: 5m
+	Peak Page File Usage: 5m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/1221916075/Cluster_14/Caves/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 691071
+[00:00:00]: Current time: Thu Oct 02 11:04:20 2025
+
+[00:00:00]: Don't Starve Together: 691071 WIN32
+[00:00:00]: Build Date: 3591
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -monitor_parent_process 27872 -persistent_storage_root APP:Klei/ -conf_dir DoNotStarveTogether -cluster Cluster_14 -ownernetid 76561199182181803 -ownerdir 1221916075 -clouddir 1221916075 -backup_log_count 25 -backup_log_period 0 -ugc_directory D:\\Steam\\steamapps\\workshop -shard Caves -secondary_log_prefix caves -sigprefix DST_Secondary -token ************************************************************************************ 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (29128)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.43
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10998, 27017)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe is enabled in the firewall.
+[00:00:00]: WindowsFirewall - Application already authorized
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:00]: THREAD - started 'StreamInput' (13220)
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:00]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x64
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:02]:   taskgrouplist:	default	联机版	
+[00:00:02]:   taskgrouplist:	classic	经典	
+[00:00:02]:   taskgrouplist:	cave_default	地下	
+[00:00:02]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:02]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:02]: Running main.lua
+	
+[00:00:02]: Could not load modindex	
+[00:00:02]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:02]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:03]: [Workshop] Item query page 0, size: 7, total size: 7
+[00:00:03]: [Workshop] Item query queued IDs: 2287303119 1207269058 2510473186 2512988342 2764346098 3044756151 661253977
+[00:00:03]: [Workshop] Item query sent
+[00:00:04]: [Workshop] ItemQuery got this many results: 7, matching: 7
+[00:00:04]: [Workshop] ModQuery got 7 results
+[00:00:04]: [Workshop] ModQuery already have IDs: {0.59.9.7,2287303119} {2.16,1207269058} {2.3.12,2510473186} {1.1.0,2512988342} {1.4.1,2764346098} {1.18,3044756151} {11:15 2020-08-10,661253977}
+[00:00:04]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:04]: [Workshop] ItemQuery finished downloading everything
+[00:00:04]: SUCCESS: Loaded modoverrides.lua	
+[00:00:04]: Registering Mods:
+[00:00:04]: No mods registered
+[00:00:04]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:05]: LOADING LUA SUCCESS
+[00:00:05]: PlayerDeaths could not load morgue	
+[00:00:05]: PlayerHistory could not load player_history	
+[00:00:05]: ServerPreferences could not load server_preferences	
+[00:00:05]: ConsoleScreenSettings could not load consolescreen	
+[00:00:05]: bloom_enabled	true	
+[00:00:05]: OnFilesLoaded()	
+[00:00:05]: OnUpdatePurchaseStateComplete	
+[00:00:05]: Klump load on boot started.	
+[00:00:05]: Klump files loaded: 	0	
+[00:00:07]: 	Load FE	
+[00:00:07]: 	Load FE: done	
+[00:00:07]: THREAD - started 'FilesExistAsyncThread' (18736)
+[00:00:07]: FilesExistAsyncThread started (0 files)...
+[00:00:07]: ... FilesExistAsyncThread complete
+[00:00:07]: Check for write access: TRUE
+[00:00:07]: Check for read access: TRUE
+[00:00:07]: Available disk space for save files: 6797 MB
+[00:00:07]: ModIndex: Load sequence finished successfully.	
+[00:00:07]: Reset() returning
+[00:00:07]: [IPC] Signal 'DST_Secondary_Kill' opened  #0000000000000668
+[00:00:07]: [IPC] Registering handler for signal #0000000000000668
+[00:00:07]: [IPC] Handle #0000000000000668 added to the Eventhandles
+[00:00:07]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' opened  #0000000000000780
+[00:00:07]: [IPC] Registering handler for signal #0000000000000780
+[00:00:07]: [IPC] Handle #0000000000000780 added to the Eventhandles
+[00:00:07]: [IPC] Signal 'DST_Secondary_Starting' opened  #00000000000007EC
+[00:00:07]: [IPC] Sending signal... #00000000000007EC
+[00:00:08]: [200] Account Communication Success (6)
+[00:00:08]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/1221916075/Cluster_14/Caves/save/cached_userid
+[00:00:08]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:00:08]: Starting Dedicated Server Game	
+[00:00:08]: Network tick rate: U=15(2), D=0
+[00:00:08]: About to start a server with the following settings:
+[00:00:08]:   Dedicated: true
+[00:00:08]:   Online: true
+[00:00:08]:   Passworded: false
+[00:00:08]:   ServerPort: 10998
+[00:00:08]:   SteamAuthPort: 8767
+[00:00:08]:   SteamMasterServerPort: 27017
+[00:00:08]:   ClanID: false
+[00:00:08]:   ClanOnly: false
+[00:00:08]:   ClanAdmin: false
+[00:00:08]:   LanOnly: true
+[00:00:08]:   FriendsOnly: false
+[00:00:08]:   EnableAutosaver: true
+[00:00:08]:   EncodeUserPath: true
+[00:00:08]:   PVP: false
+[00:00:08]:   MaxPlayers: 6
+[00:00:08]:   GameMode: survival
+[00:00:08]:   OverridenDNS: 
+[00:00:08]:   PauseWhenEmpty: true
+[00:00:08]:   IdleTimeout: 1800s
+[00:00:08]:   VoteEnabled: false
+[00:00:08]:   InternetBroadcasting: true
+[00:00:08]: [Warning] Could not confirm port 10998 is open in the firewall. 
+[00:00:08]: [Shard] No shard id specified, generating a random one...
+[00:00:08]: Online Server Started on port: 10998
+[00:00:08]: SUCCESS: Loaded modoverrides.lua	
+[00:00:08]: Found a level data override file with these contents:	
+[00:00:08]: 	K: 	background_node_range	 V: 	table: 000000001A75A1D0	
+[00:00:08]: 		K: 	1	 V: 	0	
+[00:00:08]: 		K: 	2	 V: 	1	
+[00:00:08]: 	K: 	desc	 V: 	探查洞穴…… 一起！	
+[00:00:08]: 	K: 	hideminimap	 V: 	false	
+[00:00:08]: 	K: 	id	 V: 	DST_CAVE	
+[00:00:08]: 	K: 	location	 V: 	cave	
+[00:00:08]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:08]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:08]: 	K: 	name	 V: 	洞穴	
+[00:00:08]: 	K: 	numrandom_set_pieces	 V: 	0	
+[00:00:08]: 	K: 	override_level_string	 V: 	false	
+[00:00:08]: 	K: 	overrides	 V: 	table: 000000001A75A220	
+[00:00:08]: 		K: 	acidrain_enabled	 V: 	always	
+[00:00:08]: 		K: 	atriumgate	 V: 	default	
+[00:00:08]: 		K: 	banana	 V: 	default	
+[00:00:08]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:08]: 		K: 	bats	 V: 	default	
+[00:00:08]: 		K: 	bats_setting	 V: 	default	
+[00:00:08]: 		K: 	beefaloheat	 V: 	default	
+[00:00:08]: 		K: 	berrybush	 V: 	default	
+[00:00:08]: 		K: 	boons	 V: 	default	
+[00:00:08]: 		K: 	branching	 V: 	default	
+[00:00:08]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:08]: 		K: 	bunnymen	 V: 	default	
+[00:00:08]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:08]: 		K: 	cave_ponds	 V: 	default	
+[00:00:08]: 		K: 	cave_spiders	 V: 	default	
+[00:00:08]: 		K: 	cavelight	 V: 	default	
+[00:00:08]: 		K: 	chess	 V: 	default	
+[00:00:08]: 		K: 	chest_mimics	 V: 	default	
+[00:00:08]: 		K: 	crow_carnival	 V: 	default	
+[00:00:08]: 		K: 	darkness	 V: 	default	
+[00:00:08]: 		K: 	day	 V: 	default	
+[00:00:08]: 		K: 	daywalker	 V: 	default	
+[00:00:08]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:08]: 		K: 	dustmoths	 V: 	default	
+[00:00:08]: 		K: 	earthquakes	 V: 	default	
+[00:00:08]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:08]: 		K: 	fern	 V: 	default	
+[00:00:08]: 		K: 	fissure	 V: 	default	
+[00:00:08]: 		K: 	flint	 V: 	default	
+[00:00:08]: 		K: 	flower_cave	 V: 	default	
+[00:00:08]: 		K: 	flower_cave_regrowth	 V: 	default	
+[00:00:08]: 		K: 	fruitfly	 V: 	default	
+[00:00:08]: 		K: 	ghostenabled	 V: 	none	
+[00:00:08]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:08]: 		K: 	grass	 V: 	default	
+[00:00:08]: 		K: 	grassgekkos	 V: 	default	
+[00:00:08]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:08]: 		K: 	healthpenalty	 V: 	always	
+[00:00:08]: 		K: 	hunger	 V: 	default	
+[00:00:08]: 		K: 	itemmimics	 V: 	default	
+[00:00:08]: 		K: 	krampus	 V: 	default	
+[00:00:08]: 		K: 	layout_mode	 V: 	RestrictNodesByKey	
+[00:00:08]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:08]: 		K: 	lichen	 V: 	default	
+[00:00:08]: 		K: 	liefs	 V: 	default	
+[00:00:08]: 		K: 	lightflier_flower_regrowth	 V: 	default	
+[00:00:08]: 		K: 	lightfliers	 V: 	default	
+[00:00:08]: 		K: 	loop	 V: 	default	
+[00:00:08]: 		K: 	marshbush	 V: 	default	
+[00:00:08]: 		K: 	merms	 V: 	default	
+[00:00:08]: 		K: 	molebats	 V: 	default	
+[00:00:08]: 		K: 	moles_setting	 V: 	default	
+[00:00:08]: 		K: 	monkey	 V: 	default	
+[00:00:08]: 		K: 	monkey_setting	 V: 	default	
+[00:00:08]: 		K: 	mushgnome	 V: 	default	
+[00:00:08]: 		K: 	mushroom	 V: 	default	
+[00:00:08]: 		K: 	mushtree	 V: 	default	
+[00:00:08]: 		K: 	mushtree_moon_regrowth	 V: 	default	
+[00:00:08]: 		K: 	mushtree_regrowth	 V: 	default	
+[00:00:08]: 		K: 	nightmarecreatures	 V: 	default	
+[00:00:08]: 		K: 	pigs_setting	 V: 	default	
+[00:00:08]: 		K: 	portalresurection	 V: 	none	
+[00:00:08]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:08]: 		K: 	reeds	 V: 	default	
+[00:00:08]: 		K: 	regrowth	 V: 	default	
+[00:00:08]: 		K: 	resettime	 V: 	none	
+[00:00:08]: 		K: 	rifts_enabled_cave	 V: 	default	
+[00:00:08]: 		K: 	rifts_frequency_cave	 V: 	default	
+[00:00:08]: 		K: 	roads	 V: 	never	
+[00:00:08]: 		K: 	rock	 V: 	default	
+[00:00:08]: 		K: 	rocky	 V: 	default	
+[00:00:08]: 		K: 	rocky_setting	 V: 	default	
+[00:00:08]: 		K: 	sapling	 V: 	default	
+[00:00:08]: 		K: 	season_start	 V: 	default	
+[00:00:08]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:08]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:08]: 		K: 	slurper	 V: 	default	
+[00:00:08]: 		K: 	slurtles	 V: 	default	
+[00:00:08]: 		K: 	slurtles_setting	 V: 	default	
+[00:00:08]: 		K: 	snurtles	 V: 	default	
+[00:00:08]: 		K: 	spawnmode	 V: 	scatter	
+[00:00:08]: 		K: 	spawnprotection	 V: 	default	
+[00:00:08]: 		K: 	specialevent	 V: 	default	
+[00:00:08]: 		K: 	spider_dropper	 V: 	default	
+[00:00:08]: 		K: 	spider_hider	 V: 	default	
+[00:00:08]: 		K: 	spider_spitter	 V: 	default	
+[00:00:08]: 		K: 	spider_warriors	 V: 	default	
+[00:00:08]: 		K: 	spiderqueen	 V: 	default	
+[00:00:08]: 		K: 	spiders	 V: 	default	
+[00:00:08]: 		K: 	spiders_setting	 V: 	default	
+[00:00:08]: 		K: 	start_location	 V: 	caves	
+[00:00:08]: 		K: 	task_set	 V: 	cave_default	
+[00:00:08]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:08]: 		K: 	tentacles	 V: 	default	
+[00:00:08]: 		K: 	toadstool	 V: 	default	
+[00:00:08]: 		K: 	touchstone	 V: 	default	
+[00:00:08]: 		K: 	trees	 V: 	default	
+[00:00:08]: 		K: 	weather	 V: 	default	
+[00:00:08]: 		K: 	winters_feast	 V: 	default	
+[00:00:08]: 		K: 	world_size	 V: 	default	
+[00:00:08]: 		K: 	wormattacks	 V: 	default	
+[00:00:08]: 		K: 	wormattacks_boss	 V: 	default	
+[00:00:08]: 		K: 	wormhole_prefab	 V: 	tentacle_pillar	
+[00:00:08]: 		K: 	wormlights	 V: 	default	
+[00:00:08]: 		K: 	worms	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:08]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:08]: 	K: 	required_prefabs	 V: 	table: 000000001A759E60	
+[00:00:08]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:08]: 	K: 	settings_desc	 V: 	探查洞穴…… 一起！	
+[00:00:08]: 	K: 	settings_id	 V: 	DST_CAVE	
+[00:00:08]: 	K: 	settings_name	 V: 	洞穴	
+[00:00:08]: 	K: 	substitutes	 V: 	table: 000000001A759730	
+[00:00:08]: 	K: 	version	 V: 	4	
+[00:00:08]: 	K: 	worldgen_desc	 V: 	探查洞穴…… 一起！	
+[00:00:08]: 	K: 	worldgen_id	 V: 	DST_CAVE	
+[00:00:08]: 	K: 	worldgen_name	 V: 	洞穴	
+[00:00:08]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:08]: Overwriting savedata with level data file.	
+[00:00:08]: Not applying world gen overrides.	
+[00:00:08]: Collecting garbage...
+[00:00:09]: lua_gc took 0.06 seconds
+[00:00:09]: ~ShardLuaProxy()
+[00:00:09]: ~cEventLeaderboardProxy()
+[00:00:09]: ~ItemServerLuaProxy()
+[00:00:09]: ~InventoryLuaProxy()
+[00:00:09]: ~NetworkLuaProxy()
+[00:00:09]: ~SimLuaProxy()
+[00:00:09]: lua_close took 0.09 seconds
+[00:00:09]: ReleaseAll
+[00:00:09]: ReleaseAll Finished
+[00:00:09]: cGame::StartPlaying
+[00:00:09]: AppVersion::GetArchitecture() x64
+[00:00:09]: LOADING LUA
+[00:00:09]: DoLuaFile scripts/main.lua
+[00:00:09]: DoLuaFile loading buffer scripts/main.lua
+[00:00:09]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:10]:   taskgrouplist:	default	联机版	
+[00:00:10]:   taskgrouplist:	classic	经典	
+[00:00:10]:   taskgrouplist:	cave_default	地下	
+[00:00:10]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:10]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:10]: Running main.lua
+	
+[00:00:10]: loaded modindex	
+[00:00:10]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:10]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:10]: SUCCESS: Loaded modoverrides.lua	
+[00:00:10]: Registering Mods:
+[00:00:10]: No mods registered
+[00:00:11]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:11]: LOADING LUA SUCCESS
+[00:00:11]: PlayerDeaths could not load morgue	
+[00:00:11]: PlayerHistory could not load player_history	
+[00:00:11]: ServerPreferences could not load server_preferences	
+[00:00:11]: ConsoleScreenSettings could not load consolescreen	
+[00:00:11]: bloom_enabled	true	
+[00:00:11]: OnFilesLoaded()	
+[00:00:11]: OnUpdatePurchaseStateComplete	
+[00:00:11]: SUCCESS: Loaded modoverrides.lua	
+[00:00:11]: Found a level data override file with these contents:	
+[00:00:11]: 	K: 	background_node_range	 V: 	table: 000000000B805DE0	
+[00:00:11]: 		K: 	1	 V: 	0	
+[00:00:11]: 		K: 	2	 V: 	1	
+[00:00:11]: 	K: 	desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	hideminimap	 V: 	false	
+[00:00:11]: 	K: 	id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	location	 V: 	cave	
+[00:00:11]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:11]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:11]: 	K: 	name	 V: 	洞穴	
+[00:00:11]: 	K: 	numrandom_set_pieces	 V: 	0	
+[00:00:11]: 	K: 	override_level_string	 V: 	false	
+[00:00:11]: 	K: 	overrides	 V: 	table: 000000000B8065B0	
+[00:00:11]: 		K: 	acidrain_enabled	 V: 	always	
+[00:00:11]: 		K: 	atriumgate	 V: 	default	
+[00:00:11]: 		K: 	banana	 V: 	default	
+[00:00:11]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:11]: 		K: 	bats	 V: 	default	
+[00:00:11]: 		K: 	bats_setting	 V: 	default	
+[00:00:11]: 		K: 	beefaloheat	 V: 	default	
+[00:00:11]: 		K: 	berrybush	 V: 	default	
+[00:00:11]: 		K: 	boons	 V: 	default	
+[00:00:11]: 		K: 	branching	 V: 	default	
+[00:00:11]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:11]: 		K: 	bunnymen	 V: 	default	
+[00:00:11]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:11]: 		K: 	cave_ponds	 V: 	default	
+[00:00:11]: 		K: 	cave_spiders	 V: 	default	
+[00:00:11]: 		K: 	cavelight	 V: 	default	
+[00:00:11]: 		K: 	chess	 V: 	default	
+[00:00:11]: 		K: 	chest_mimics	 V: 	default	
+[00:00:11]: 		K: 	crow_carnival	 V: 	default	
+[00:00:11]: 		K: 	darkness	 V: 	default	
+[00:00:11]: 		K: 	day	 V: 	default	
+[00:00:11]: 		K: 	daywalker	 V: 	default	
+[00:00:11]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:11]: 		K: 	dustmoths	 V: 	default	
+[00:00:11]: 		K: 	earthquakes	 V: 	default	
+[00:00:11]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:11]: 		K: 	fern	 V: 	default	
+[00:00:11]: 		K: 	fissure	 V: 	default	
+[00:00:11]: 		K: 	flint	 V: 	default	
+[00:00:11]: 		K: 	flower_cave	 V: 	default	
+[00:00:11]: 		K: 	flower_cave_regrowth	 V: 	default	
+[00:00:11]: 		K: 	fruitfly	 V: 	default	
+[00:00:11]: 		K: 	ghostenabled	 V: 	none	
+[00:00:11]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:11]: 		K: 	grass	 V: 	default	
+[00:00:11]: 		K: 	grassgekkos	 V: 	default	
+[00:00:11]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:11]: 		K: 	healthpenalty	 V: 	always	
+[00:00:11]: 		K: 	hunger	 V: 	default	
+[00:00:11]: 		K: 	itemmimics	 V: 	default	
+[00:00:11]: 		K: 	krampus	 V: 	default	
+[00:00:11]: 		K: 	layout_mode	 V: 	RestrictNodesByKey	
+[00:00:11]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:11]: 		K: 	lichen	 V: 	default	
+[00:00:11]: 		K: 	liefs	 V: 	default	
+[00:00:11]: 		K: 	lightflier_flower_regrowth	 V: 	default	
+[00:00:11]: 		K: 	lightfliers	 V: 	default	
+[00:00:11]: 		K: 	loop	 V: 	default	
+[00:00:11]: 		K: 	marshbush	 V: 	default	
+[00:00:11]: 		K: 	merms	 V: 	default	
+[00:00:11]: 		K: 	molebats	 V: 	default	
+[00:00:11]: 		K: 	moles_setting	 V: 	default	
+[00:00:11]: 		K: 	monkey	 V: 	default	
+[00:00:11]: 		K: 	monkey_setting	 V: 	default	
+[00:00:11]: 		K: 	mushgnome	 V: 	default	
+[00:00:11]: 		K: 	mushroom	 V: 	default	
+[00:00:11]: 		K: 	mushtree	 V: 	default	
+[00:00:11]: 		K: 	mushtree_moon_regrowth	 V: 	default	
+[00:00:11]: 		K: 	mushtree_regrowth	 V: 	default	
+[00:00:11]: 		K: 	nightmarecreatures	 V: 	default	
+[00:00:11]: 		K: 	pigs_setting	 V: 	default	
+[00:00:11]: 		K: 	portalresurection	 V: 	none	
+[00:00:11]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:11]: 		K: 	reeds	 V: 	default	
+[00:00:11]: 		K: 	regrowth	 V: 	default	
+[00:00:11]: 		K: 	resettime	 V: 	none	
+[00:00:11]: 		K: 	rifts_enabled_cave	 V: 	default	
+[00:00:11]: 		K: 	rifts_frequency_cave	 V: 	default	
+[00:00:11]: 		K: 	roads	 V: 	never	
+[00:00:11]: 		K: 	rock	 V: 	default	
+[00:00:11]: 		K: 	rocky	 V: 	default	
+[00:00:11]: 		K: 	rocky_setting	 V: 	default	
+[00:00:11]: 		K: 	sapling	 V: 	default	
+[00:00:11]: 		K: 	season_start	 V: 	default	
+[00:00:11]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:11]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:11]: 		K: 	slurper	 V: 	default	
+[00:00:11]: 		K: 	slurtles	 V: 	default	
+[00:00:11]: 		K: 	slurtles_setting	 V: 	default	
+[00:00:11]: 		K: 	snurtles	 V: 	default	
+[00:00:11]: 		K: 	spawnmode	 V: 	scatter	
+[00:00:11]: 		K: 	spawnprotection	 V: 	default	
+[00:00:11]: 		K: 	specialevent	 V: 	default	
+[00:00:11]: 		K: 	spider_dropper	 V: 	default	
+[00:00:11]: 		K: 	spider_hider	 V: 	default	
+[00:00:11]: 		K: 	spider_spitter	 V: 	default	
+[00:00:11]: 		K: 	spider_warriors	 V: 	default	
+[00:00:11]: 		K: 	spiderqueen	 V: 	default	
+[00:00:11]: 		K: 	spiders	 V: 	default	
+[00:00:11]: 		K: 	spiders_setting	 V: 	default	
+[00:00:11]: 		K: 	start_location	 V: 	caves	
+[00:00:11]: 		K: 	task_set	 V: 	cave_default	
+[00:00:11]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:11]: 		K: 	tentacles	 V: 	default	
+[00:00:11]: 		K: 	toadstool	 V: 	default	
+[00:00:11]: 		K: 	touchstone	 V: 	default	
+[00:00:11]: 		K: 	trees	 V: 	default	
+[00:00:11]: 		K: 	weather	 V: 	default	
+[00:00:11]: 		K: 	winters_feast	 V: 	default	
+[00:00:11]: 		K: 	world_size	 V: 	default	
+[00:00:11]: 		K: 	wormattacks	 V: 	default	
+[00:00:11]: 		K: 	wormattacks_boss	 V: 	default	
+[00:00:11]: 		K: 	wormhole_prefab	 V: 	tentacle_pillar	
+[00:00:11]: 		K: 	wormlights	 V: 	default	
+[00:00:11]: 		K: 	worms	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:11]: 	K: 	required_prefabs	 V: 	table: 000000000B805FC0	
+[00:00:11]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:11]: 	K: 	settings_desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	settings_id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	settings_name	 V: 	洞穴	
+[00:00:11]: 	K: 	substitutes	 V: 	table: 000000000B8060B0	
+[00:00:11]: 	K: 	version	 V: 	4	
+[00:00:11]: 	K: 	worldgen_desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	worldgen_id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	worldgen_name	 V: 	洞穴	
+[00:00:11]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:11]: Overwriting savedata with level data file.	
+[00:00:11]: Not applying world gen overrides.	
+[00:00:11]: [IPC] Signal 'DST_Secondary_WorldGen' opened  #0000000000000854
+[00:00:11]: [IPC] Sending signal... #0000000000000854
+[00:00:11]: WorldSim::SimThread::SimThread()
+[00:00:11]: ABOUT TO INSTALL STACKTRACE
+[00:00:11]: DoLuaFile scripts/stacktrace.lua
+[00:00:11]: DoLuaFile loading buffer scripts/stacktrace.lua
+[00:00:11]: INSTALLED STACKTRACE
+[00:00:11]: Engine Seed: (1759374271 + 1610034679) & 0x7FFFFFFF = 1221925302
+[00:00:11]: WorldSim::SimThread::SimThread() complete
+[00:00:11]: THREAD - started 'WorldSim' (29152)
+[00:00:11]: WorldSim::SimThread::Main()
+[00:00:11]: DoLuaFile scripts/worldgen_main.lua
+[00:00:11]: DoLuaFile loading buffer scripts/worldgen_main.lua
+[00:00:11]: Check for write access: TRUE
+[00:00:11]: Check for read access: TRUE
+[00:00:11]: Available disk space for save files: 6797 MB
+[00:00:11]: ModIndex: Load sequence finished successfully.	
+[00:00:11]: Reset() returning
+[00:00:11]: DLC enabled : 	false	
+[00:00:11]:   taskgrouplist:	default	Together	
+[00:00:11]:   taskgrouplist:	classic	Classic	
+[00:00:11]:   taskgrouplist:	cave_default	Underground	
+[00:00:11]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:11]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:11]: running worldgen_main.lua
+	
+[00:00:11]: SEED = 	1221925302	
+[00:00:11]: Generating world with these parameters:	
+[00:00:11]: level_type	SURVIVAL	
+[00:00:11]: level_data:	
+[00:00:11]: 	K: 	background_node_range	 V: 	table: 000000000BB5D520	
+[00:00:11]: 		K: 	1	 V: 	0	
+[00:00:11]: 		K: 	2	 V: 	1	
+[00:00:11]: 	K: 	desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	hideminimap	 V: 	false	
+[00:00:11]: 	K: 	id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	location	 V: 	cave	
+[00:00:11]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:11]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:11]: 	K: 	name	 V: 	洞穴	
+[00:00:11]: 	K: 	numrandom_set_pieces	 V: 	0	
+[00:00:11]: 	K: 	override_level_string	 V: 	false	
+[00:00:11]: 	K: 	overrides	 V: 	table: 000000000BB5DC50	
+[00:00:11]: 		K: 	acidrain_enabled	 V: 	always	
+[00:00:11]: 		K: 	atriumgate	 V: 	default	
+[00:00:11]: 		K: 	banana	 V: 	default	
+[00:00:11]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:11]: 		K: 	bats	 V: 	default	
+[00:00:11]: 		K: 	bats_setting	 V: 	default	
+[00:00:11]: 		K: 	beefaloheat	 V: 	default	
+[00:00:11]: 		K: 	berrybush	 V: 	default	
+[00:00:11]: 		K: 	boons	 V: 	default	
+[00:00:11]: 		K: 	branching	 V: 	default	
+[00:00:11]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:11]: 		K: 	bunnymen	 V: 	default	
+[00:00:11]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:11]: 		K: 	cave_ponds	 V: 	default	
+[00:00:11]: 		K: 	cave_spiders	 V: 	default	
+[00:00:11]: 		K: 	cavelight	 V: 	default	
+[00:00:11]: 		K: 	chess	 V: 	default	
+[00:00:11]: 		K: 	chest_mimics	 V: 	default	
+[00:00:11]: 		K: 	crow_carnival	 V: 	default	
+[00:00:11]: 		K: 	darkness	 V: 	default	
+[00:00:11]: 		K: 	day	 V: 	default	
+[00:00:11]: 		K: 	daywalker	 V: 	default	
+[00:00:11]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:11]: 		K: 	dustmoths	 V: 	default	
+[00:00:11]: 		K: 	earthquakes	 V: 	default	
+[00:00:11]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:11]: 		K: 	fern	 V: 	default	
+[00:00:11]: 		K: 	fissure	 V: 	default	
+[00:00:11]: 		K: 	flint	 V: 	default	
+[00:00:11]: 		K: 	flower_cave	 V: 	default	
+[00:00:11]: 		K: 	flower_cave_regrowth	 V: 	default	
+[00:00:11]: 		K: 	fruitfly	 V: 	default	
+[00:00:11]: 		K: 	ghostenabled	 V: 	none	
+[00:00:11]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:11]: 		K: 	grass	 V: 	default	
+[00:00:11]: 		K: 	grassgekkos	 V: 	default	
+[00:00:11]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:11]: 		K: 	healthpenalty	 V: 	always	
+[00:00:11]: 		K: 	hunger	 V: 	default	
+[00:00:11]: 		K: 	itemmimics	 V: 	default	
+[00:00:11]: 		K: 	krampus	 V: 	default	
+[00:00:11]: 		K: 	layout_mode	 V: 	RestrictNodesByKey	
+[00:00:11]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:11]: 		K: 	lichen	 V: 	default	
+[00:00:11]: 		K: 	liefs	 V: 	default	
+[00:00:11]: 		K: 	lightflier_flower_regrowth	 V: 	default	
+[00:00:11]: 		K: 	lightfliers	 V: 	default	
+[00:00:11]: 		K: 	loop	 V: 	default	
+[00:00:11]: 		K: 	marshbush	 V: 	default	
+[00:00:11]: 		K: 	merms	 V: 	default	
+[00:00:11]: 		K: 	molebats	 V: 	default	
+[00:00:11]: 		K: 	moles_setting	 V: 	default	
+[00:00:11]: 		K: 	monkey	 V: 	default	
+[00:00:11]: 		K: 	monkey_setting	 V: 	default	
+[00:00:11]: 		K: 	mushgnome	 V: 	default	
+[00:00:11]: 		K: 	mushroom	 V: 	default	
+[00:00:11]: 		K: 	mushtree	 V: 	default	
+[00:00:11]: 		K: 	mushtree_moon_regrowth	 V: 	default	
+[00:00:11]: 		K: 	mushtree_regrowth	 V: 	default	
+[00:00:11]: 		K: 	nightmarecreatures	 V: 	default	
+[00:00:11]: 		K: 	pigs_setting	 V: 	default	
+[00:00:11]: 		K: 	portalresurection	 V: 	none	
+[00:00:11]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:11]: 		K: 	reeds	 V: 	default	
+[00:00:11]: 		K: 	regrowth	 V: 	default	
+[00:00:11]: 		K: 	resettime	 V: 	none	
+[00:00:11]: 		K: 	rifts_enabled_cave	 V: 	default	
+[00:00:11]: 		K: 	rifts_frequency_cave	 V: 	default	
+[00:00:11]: 		K: 	roads	 V: 	never	
+[00:00:11]: 		K: 	rock	 V: 	default	
+[00:00:11]: 		K: 	rocky	 V: 	default	
+[00:00:11]: 		K: 	rocky_setting	 V: 	default	
+[00:00:11]: 		K: 	sapling	 V: 	default	
+[00:00:11]: 		K: 	season_start	 V: 	default	
+[00:00:11]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:11]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:11]: 		K: 	slurper	 V: 	default	
+[00:00:11]: 		K: 	slurtles	 V: 	default	
+[00:00:11]: 		K: 	slurtles_setting	 V: 	default	
+[00:00:11]: 		K: 	snurtles	 V: 	default	
+[00:00:11]: 		K: 	spawnmode	 V: 	scatter	
+[00:00:11]: 		K: 	spawnprotection	 V: 	default	
+[00:00:11]: 		K: 	specialevent	 V: 	default	
+[00:00:11]: 		K: 	spider_dropper	 V: 	default	
+[00:00:11]: 		K: 	spider_hider	 V: 	default	
+[00:00:11]: 		K: 	spider_spitter	 V: 	default	
+[00:00:11]: 		K: 	spider_warriors	 V: 	default	
+[00:00:11]: 		K: 	spiderqueen	 V: 	default	
+[00:00:11]: 		K: 	spiders	 V: 	default	
+[00:00:11]: 		K: 	spiders_setting	 V: 	default	
+[00:00:11]: 		K: 	start_location	 V: 	caves	
+[00:00:11]: 		K: 	task_set	 V: 	cave_default	
+[00:00:11]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:11]: 		K: 	tentacles	 V: 	default	
+[00:00:11]: 		K: 	toadstool	 V: 	default	
+[00:00:11]: 		K: 	touchstone	 V: 	default	
+[00:00:11]: 		K: 	trees	 V: 	default	
+[00:00:11]: 		K: 	weather	 V: 	default	
+[00:00:11]: 		K: 	winters_feast	 V: 	default	
+[00:00:11]: 		K: 	world_size	 V: 	default	
+[00:00:11]: 		K: 	wormattacks	 V: 	default	
+[00:00:11]: 		K: 	wormattacks_boss	 V: 	default	
+[00:00:11]: 		K: 	wormhole_prefab	 V: 	tentacle_pillar	
+[00:00:11]: 		K: 	wormlights	 V: 	default	
+[00:00:11]: 		K: 	worms	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:11]: 	K: 	required_prefabs	 V: 	table: 000000000BB5D480	
+[00:00:11]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:11]: 	K: 	settings_desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	settings_id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	settings_name	 V: 	洞穴	
+[00:00:11]: 	K: 	substitutes	 V: 	table: 000000000BB5D6B0	
+[00:00:11]: 	K: 	version	 V: 	4	
+[00:00:11]: 	K: 	worldgen_desc	 V: 	探查洞穴…… 一起！	
+[00:00:11]: 	K: 	worldgen_id	 V: 	DST_CAVE	
+[00:00:11]: 	K: 	worldgen_name	 V: 	洞穴	
+[00:00:11]: 
+#######
+#
+# Generating SURVIVAL Mode Level
+#
+#######
+	
+[00:00:11]: Prefab Swap Selection: regular grass	
+[00:00:11]: Prefab Swap Selection: twiggy trees	
+[00:00:11]: Prefab Swap Selection: regular berries	
+[00:00:11]: New size:	425	default	
+[00:00:11]: Creating story...	
+[00:00:11]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:11]: [Story Gen] RestrictNodesByKey	
+[00:00:11]: Finding valid start task...	
+[00:00:11]:    ...picked 	CaveExitTask2	
+[00:00:11]: Has start node	GreenMushRabbits	
+[00:00:11]: Adding Background Nodes	
+[00:00:11]: [Story Gen] Adding Cove Nodes	
+[00:00:11]: Warning! Couldn't find a spot in ArchiveMaze for GrassBoon	
+[00:00:11]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:11]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:11]: GenerateVoronoiMap [100]:
+[00:00:13]: ...Done.
+[00:00:13]: ... story created	
+[00:00:13]: Baking map...	425	
+[00:00:13]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:13]: [WorldSimActual::ConvertToTileMap]
+[00:00:13]: [ConvertToTileMap]
+[00:00:13]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:13]: [WorldSimActual::SeparateIslands]
+[00:00:13]: [SeparateIslands]
+[00:00:13]: [WorldSimActual::SeparateIslands] complete
+[00:00:13]: Map Baked!	
+[00:00:13]: [WorldSimActual::ForceConnectivity]
+[00:00:13]: [GenerateLandmasses]
+[00:00:13]: [GenerateLandmasses] islands: 11
+[00:00:13]: [MergeConnectedLandmasses] true
+[00:00:13]: [WorldSimActual::ForceConnectivity] complete
+[00:00:13]: Encoding...	
+[00:00:13]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:13]: Encoding... DONE	
+[00:00:13]: Checking Tags	
+[00:00:13]: Tag: Labyrinth	
+[00:00:13]: Tag: Maze	
+[00:00:14]: Populating voronoi...	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:14]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:14]: Warning! Could not find a spot for CornerWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:0:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for RabbitTown in node CaveExitTask10:1:GreenMushRabbits	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:14]: Warning! Could not find a spot for GrassySinkhole in node PleasantSinkhole:4:GrasslandSinkhole	
+[00:00:14]: Warning! Could not find a spot for CornerWall in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:14]: Warning! Could not find a spot for RabbitCity in node RabbitCity:5:RabbitCity	
+[00:00:14]: Warning! Could not find a spot for RabbitTown in node RabbitCity:0:RabbitTown	
+[00:00:14]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:14]: Warning! Could not find a spot for GrassySinkhole in node PleasantSinkhole:5:GrasslandSinkhole	
+[00:00:14]: Warning! Could not find a spot for PondSinkhole in node PleasantSinkhole:0:SinkholeOasis	
+[00:00:14]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:14]: [ReplaceSingleNonLandTiles] Replaced 31 tiles.
+[00:00:14]: DetectDisconnect	
+[00:00:14]: disconnected tiles...	1848	
+[00:00:14]: MilitaryPits:0:Barracks Cant process points	
+[00:00:14]: MilitaryPits:2:Barracks Cant process points	
+[00:00:14]: MilitaryPits:1:Barracks Cant process points	
+[00:00:14]: TheLabyrinth:7:LabyrinthEntrance Cant process points	
+[00:00:14]: TheLabyrinth:6:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:0:RuinedGuarden Cant process points	
+[00:00:14]: TheLabyrinth:4:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:5:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:2:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:BG_79:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:BG_77:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:3:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:1:Labyrinth Cant process points	
+[00:00:14]: TheLabyrinth:BG_78:Labyrinth Cant process points	
+[00:00:14]: Removing entity on IMPASSABLE	nightmarelight	276.9675	275.265	257.87, 0, 251.06	
+[00:00:14]: Removing entity on IMPASSABLE	nightmarelight	274.25	275.25	247, 0, 251	
+[00:00:14]: Removing entity on IMPASSABLE	nightmarelight	285.5	285.5	292, 0, 292	
+[00:00:14]: Removing entity on IMPASSABLE	nightmarelight	281.5	285.5	276, 0, 292	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	309.17	341.4475	386.68, 0, 515.79	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	305.425	338.2675	371.7, 0, 503.07	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	310.9125	343.095	393.65, 0, 522.38	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	310.835	338.7675	393.34, 0, 505.07	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	308.42	338.695	383.68, 0, 504.78	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave	305.375	341.88	371.5, 0, 517.52	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	309.9375	303.93, 0, 389.75	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	309.4375	303.93, 0, 387.75	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	309.6875	303.93, 0, 388.75	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	310.1875	303.93, 0, 390.75	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	313.4675	303.93, 0, 403.87	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	288.4825	313.7175	303.93, 0, 404.87	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	284.4675	314.515	287.87, 0, 408.06	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	284.2175	314.515	286.87, 0, 408.06	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	283.9675	314.515	285.87, 0, 408.06	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	283.7175	314.515	284.87, 0, 408.06	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	310.0625	271.93, 0, 390.25	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	310.5625	271.93, 0, 392.25	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	310.3125	271.93, 0, 391.25	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	309.8125	271.93, 0, 389.25	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	306.53	271.93, 0, 376.12	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	280.4825	306.28	271.93, 0, 375.12	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	274.0625	300.4825	246.25, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	274.5625	300.4825	248.25, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	274.3125	300.4825	247.25, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	273.8125	300.4825	245.25, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	270.53	300.4825	232.12, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	270.28	300.4825	231.12, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	305.75	335.5	373, 0, 492	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	305.5	335.5	372, 0, 492	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	305	335.5	370, 0, 492	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	303.5	339	364, 0, 506	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	303.5	338.5	364, 0, 504	
+[00:00:14]: Removing entity on IMPASSABLE	brokenwall_ruins	303.5	338.25	364, 0, 503	
+[00:00:14]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	283.25	309.75	283, 0, 389	
+[00:00:14]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	275.25	310.25	251, 0, 391	
+[00:00:14]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	274.25	295.25	247, 0, 331	
+[00:00:14]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	291.92	293.7325	317.68, 0, 324.93	
+[00:00:14]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	277	285.75	258, 0, 293	
+[00:00:14]: Removing entity on IMPASSABLE	minotaur_spawner	307.5	339.5	380, 0, 508	
+[00:00:14]: Removing entity on IMPASSABLE	ancient_altar_broken_spawner	275.5	284.75	252, 0, 289	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave_double	304.3	338.4375	367.2, 0, 503.75	
+[00:00:14]: Removing entity on IMPASSABLE	lichen	310.7	339.5625	392.8, 0, 508.25	
+[00:00:14]: Removing entity on IMPASSABLE	lichen	307.6	336.25	380.4, 0, 495	
+[00:00:14]: Removing entity on IMPASSABLE	lichen	308.4975	341.3175	383.99, 0, 515.27	
+[00:00:14]: Removing entity on IMPASSABLE	lichen	308.535	340.665	384.14, 0, 512.66	
+[00:00:14]: Removing entity on IMPASSABLE	pillar_ruins	304.4825	336.4825	367.93, 0, 495.93	
+[00:00:14]: Removing entity on IMPASSABLE	pillar_ruins	304.4825	342.4825	367.93, 0, 519.93	
+[00:00:14]: Removing entity on IMPASSABLE	pillar_ruins	310.5	342.4825	392, 0, 519.93	
+[00:00:14]: Removing entity on IMPASSABLE	pillar_ruins	310.4825	336.4825	391.93, 0, 495.93	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	288.4825	314.2175	303.93, 0, 406.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	288.4825	313.9675	303.93, 0, 405.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	286.9675	308.53	297.87, 0, 384.12	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	280.4825	306.03	271.93, 0, 374.12	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4825	311.4525	251.93, 0, 395.81	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.2325	311.4525	250.93, 0, 395.81	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	279.4675	311.4675	267.87, 0, 395.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	279.2175	311.4675	266.87, 0, 395.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	278.9675	311.4675	265.87, 0, 395.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	270.03	300.4825	230.12, 0, 351.93	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4525	295.4825	251.81, 0, 331.93	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4525	295.2325	251.81, 0, 330.93	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4675	299.4675	251.87, 0, 347.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4675	299.2175	251.87, 0, 346.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	275.4675	298.9675	251.87, 0, 345.87	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	303.5	337.75	364, 0, 501	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	304.75	335.5	369, 0, 492	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	304	335.5	366, 0, 492	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	303.5	337	364, 0, 498	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	303.5	336.25	364, 0, 495	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	303.5	336	364, 0, 494	
+[00:00:14]: Removing entity on IMPASSABLE	wall_ruins	303.5	335.75	364, 0, 493	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave_triple	305.8775	337.145	373.51, 0, 498.58	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave_triple	310.585	336.875	392.34, 0, 497.5	
+[00:00:14]: Removing entity on IMPASSABLE	flower_cave_triple	308.105	340.28	382.42, 0, 511.12	
+[00:00:14]: Removing entity on IMPASSABLE	ruins_statue_head_spawner	290.25	293.5	311, 0, 324	
+[00:00:14]: Removing entity on IMPASSABLE	ruins_statue_head_spawner	273.5	287.5	244, 0, 300	
+[00:00:14]: Removing entity on IMPASSABLE	knight_nightmare_spawner	284	294	286, 0, 326	
+[00:00:14]: Removing entity on IMPASSABLE	knight_nightmare_spawner	274.25	285.75	247, 0, 293	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	288	312.25	302, 0, 399	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	285	311	290, 0, 394	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	286.5	310.5	296, 0, 392	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	287	314	298, 0, 406	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	286.75	312	297, 0, 398	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	283.5	312.5	284, 0, 400	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	280	307.75	270, 0, 381	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	277	309	258, 0, 386	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	278.5	309.5	264, 0, 388	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	279	306	266, 0, 374	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	278.75	308	265, 0, 382	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	275.5	307.5	252, 0, 380	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	271.75	300	237, 0, 350	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	273	297	242, 0, 338	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	273.5	298.5	244, 0, 344	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	270	299	230, 0, 346	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	272	298.75	238, 0, 345	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	271.5	295.5	236, 0, 332	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	273.5	279	244, 0, 266	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	293	294	322, 0, 326	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	290.655	292.17	312.62, 0, 318.68	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	284.015	287.17	286.06, 0, 298.68	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	285.2325	284.7025	290.93, 0, 288.81	
+[00:00:14]: Removing entity on IMPASSABLE	chessjunk_spawner	278	286.5	262, 0, 296	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	286.25	309	295, 0, 386	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	285.25	313.25	291, 0, 403	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	278.25	311	263, 0, 394	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	277.25	306.75	259, 0, 377	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	275	298.25	250, 0, 343	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	270.75	297.25	233, 0, 339	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	275.25	279.75	251, 0, 269	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	283.7325	277.7175	284.93, 0, 260.87	
+[00:00:14]: Removing entity on IMPASSABLE	rook_nightmare_spawner	284.9675	287.7325	289.87, 0, 300.93	
+[00:00:14]: Removing entity on IMPASSABLE	wall_stone_2	199.3275	56.0775	-52.69, 0, -625.69	
+[00:00:14]: Removing entity on IMPASSABLE	cave_fern	305.8575	340.925	373.43, 0, 513.7	
+[00:00:14]: Removing entity on IMPASSABLE	cave_fern	305.04	340.74	370.16, 0, 512.96	
+[00:00:14]: Checking Required Prefab atrium_gate has at least 1 instances (1 found).	
+[00:00:14]: Checking Required Prefab minotaur_spawner has at least 1 instances (0 found).	
+[00:00:14]: PANIC: missing required prefab [minotaur_spawner]! Expected 1, got 0	
+[00:00:14]: An error occured during world gen we will retry! [was 	1	 of 	5	]	
+[00:00:14]: New size:	425	default	
+[00:00:14]: Creating story...	
+[00:00:14]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:14]: [Story Gen] RestrictNodesByKey	
+[00:00:14]: Finding valid start task...	
+[00:00:14]:    ...picked 	CaveExitTask2	
+[00:00:14]: Has start node	SinkholeForest	
+[00:00:14]: Adding Background Nodes	
+[00:00:14]: [Story Gen] Adding Cove Nodes	
+[00:00:14]: Warning! Couldn't find a spot in ArchiveMaze for GrassBoon	
+[00:00:14]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:14]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:14]: GenerateVoronoiMap [100]:
+[00:00:16]: ...Done.
+[00:00:16]: ... story created	
+[00:00:16]: Baking map...	425	
+[00:00:16]: [BoostMap::CheckForValidCells] fail for MudPit:2:PitRoom: 0
+[00:00:16]: [WorldSimActual::WorldGen_Commit] woldgen failed!
+[00:00:16]: An error occured during world gen we will retry! [was 	2	 of 	5	]	
+[00:00:16]: New size:	425	default	
+[00:00:16]: Creating story...	
+[00:00:16]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:16]: [Story Gen] RestrictNodesByKey	
+[00:00:16]: Finding valid start task...	
+[00:00:16]:    ...picked 	CaveExitTask5	
+[00:00:16]: Has start node	SinkholeCopses	
+[00:00:16]: Adding Background Nodes	
+[00:00:16]: [Story Gen] Adding Cove Nodes	
+[00:00:16]: Warning! Couldn't find a spot in ArchiveMaze for GrassBoon	
+[00:00:16]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:16]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:16]: GenerateVoronoiMap [100]:
+[00:00:18]: ...Done.
+[00:00:18]: ... story created	
+[00:00:18]: Baking map...	425	
+[00:00:18]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:18]: [WorldSimActual::ConvertToTileMap]
+[00:00:18]: [ConvertToTileMap]
+[00:00:18]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:18]: [WorldSimActual::SeparateIslands]
+[00:00:18]: [SeparateIslands]
+[00:00:18]: [WorldSimActual::SeparateIslands] complete
+[00:00:18]: Map Baked!	
+[00:00:18]: [WorldSimActual::ForceConnectivity]
+[00:00:18]: [GenerateLandmasses]
+[00:00:18]: [GenerateLandmasses] islands: 11
+[00:00:18]: [MergeConnectedLandmasses] true
+[00:00:18]: [WorldSimActual::ForceConnectivity] complete
+[00:00:18]: Encoding...	
+[00:00:18]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:18]: Encoding... DONE	
+[00:00:18]: Checking Tags	
+[00:00:18]: Tag: Labyrinth	
+[00:00:18]: Tag: Maze	
+[00:00:18]: Couldn't generate any points for maze. Aborting.
+[00:00:18]: Populating voronoi...	
+[00:00:18]: Warning! Could not find a spot for RabbitTown in node RabbitCity:1:RabbitTown	
+[00:00:18]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask9:1:GreenMushSinkhole	
+[00:00:18]: Warning! Could not find a spot for PondSinkhole in node CaveExitTask7:0:SinkholeOasis	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:4:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:18]: Warning! Could not find a spot for RabbitTown in node RabbitCity:0:RabbitTown	
+[00:00:18]: Warning! Could not find a spot for GrassySinkhole in node PleasantSinkhole:3:GrasslandSinkhole	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:18]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:18]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:18]: Warning! Could not find a spot for PondSinkhole in node PleasantSinkhole:0:SinkholeOasis	
+[00:00:18]: Warning! Could not find a spot for TentaclePillarToAtrium in node CentipedeCaveTask:3:CentipedeNest	
+[00:00:18]: Warning! Could not find a spot for TentaclePillar in node SpiderLand:0:SpiderIncursion	
+[00:00:18]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:18]: [ReplaceSingleNonLandTiles] Replaced 27 tiles.
+[00:00:18]: DetectDisconnect	
+[00:00:18]: disconnected tiles...	938	
+[00:00:18]: TheLabyrinth:0:RuinedGuarden Didnt get enough points for all prefabs, got 10 need 19	
+[00:00:18]: Removing entity on IMPASSABLE	ancient_altar_broken_spawner	344.5	84.25	502, 0, -539	
+[00:00:18]: Removing entity on IMPASSABLE	sanityrock	340.5	185	486, 0, -136	
+[00:00:18]: Removing entity on IMPASSABLE	pandoraschest	327.5	21.5	434, 0, -790	
+[00:00:18]: Removing entity on IMPASSABLE	wall_ruins	319.5	104.265	402, 0, -458.94	
+[00:00:18]: Removing entity on IMPASSABLE	wall_ruins	326.5	93.265	430, 0, -502.94	
+[00:00:18]: Removing entity on IMPASSABLE	ruins_statue_mage_spawner	337.5	100.5	474, 0, -474	
+[00:00:18]: Removing entity on IMPASSABLE	ruins_statue_mage_spawner	345.5	92.5	506, 0, -506	
+[00:00:18]: Removing entity on IMPASSABLE	ruins_statue_mage_spawner	327.5	98.5	434, 0, -482	
+[00:00:18]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	335.75	98.25	467, 0, -483	
+[00:00:18]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	343.75	90.25	499, 0, -515	
+[00:00:18]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	329.25	100.75	441, 0, -473	
+[00:00:18]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	343	83.25	496, 0, -543	
+[00:00:18]: Removing entity on IMPASSABLE	ruins_statue_head_spawner	335.75	90.75	467, 0, -513	
+[00:00:18]: Removing entity on IMPASSABLE	ruins_statue_head_spawner	346.5	81.5	510, 0, -550	
+[00:00:18]: Removing entity on IMPASSABLE	knight_nightmare_spawner	336.25	92	469, 0, -508	
+[00:00:18]: Removing entity on IMPASSABLE	knight_nightmare_spawner	345.75	83.25	507, 0, -543	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	338.14	97.375	476.56, 0, -486.5	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	346.14	89.375	508.56, 0, -518.5	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	326.8575	101.625	431.43, 0, -469.5	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	337.765	93.155	475.06, 0, -503.38	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	334.28	93.4825	461.12, 0, -502.07	
+[00:00:18]: Removing entity on IMPASSABLE	chessjunk_spawner	342	82.5	492, 0, -546	
+[00:00:18]: Removing entity on IMPASSABLE	rook_nightmare_spawner	328.7325	107.7175	438.93, 0, -445.13	
+[00:00:18]: Removing entity on IMPASSABLE	wall_stone_2	172.6075	372.6075	-185.57, 0, 614.43	
+[00:00:18]: Checking Required Prefab atrium_gate has at least 1 instances (1 found).	
+[00:00:18]: Checking Required Prefab minotaur_spawner has at least 1 instances (1 found).	
+[00:00:18]: Checking Required Prefab sacred_chest has at least 1 instances (1 found).	
+[00:00:18]: Checking Required Prefab tentacle_pillar_atrium has at least 2 instances (1 found).	
+[00:00:18]: PANIC: missing required prefab [tentacle_pillar_atrium]! Expected 2, got 1	
+[00:00:18]: An error occured during world gen we will retry! [was 	3	 of 	5	]	
+[00:00:18]: New size:	425	default	
+[00:00:18]: Creating story...	
+[00:00:18]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:18]: [Story Gen] RestrictNodesByKey	
+[00:00:18]: Finding valid start task...	
+[00:00:18]:    ...picked 	CaveExitTask10	
+[00:00:18]: Has start node	SpiderIncursion	
+[00:00:18]: Adding Background Nodes	
+[00:00:18]: [Story Gen] Adding Cove Nodes	
+[00:00:18]: Warning! Couldn't find a spot in ArchiveMaze for GrassBoon	
+[00:00:18]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:18]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:18]: GenerateVoronoiMap [100]:
+[00:00:20]: ...Done.
+[00:00:20]: ... story created	
+[00:00:20]: Baking map...	425	
+[00:00:20]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:20]: [WorldSimActual::ConvertToTileMap]
+[00:00:20]: [ConvertToTileMap]
+[00:00:20]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:20]: [WorldSimActual::SeparateIslands]
+[00:00:20]: [SeparateIslands]
+[00:00:20]: [WorldSimActual::SeparateIslands] complete
+[00:00:20]: Map Baked!	
+[00:00:20]: [WorldSimActual::ForceConnectivity]
+[00:00:20]: [GenerateLandmasses]
+[00:00:20]: [GenerateLandmasses] islands: 10
+[00:00:20]: [MergeConnectedLandmasses] true
+[00:00:20]: [WorldSimActual::ForceConnectivity] complete
+[00:00:20]: Encoding...	
+[00:00:20]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:20]: Encoding... DONE	
+[00:00:20]: Checking Tags	
+[00:00:20]: Tag: Labyrinth	
+[00:00:20]: Tag: Maze	
+[00:00:20]: Populating voronoi...	
+[00:00:20]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:20]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:20]: Warning! Could not find a spot for StraightWall in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:20]: Warning! Could not find a spot for PondSinkhole in node PleasantSinkhole:0:SinkholeOasis	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:20]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:20]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:20]: [ReplaceSingleNonLandTiles] Replaced 45 tiles.
+[00:00:20]: DetectDisconnect	
+[00:00:20]: disconnected tiles...	2144	
+[00:00:20]: MilitaryPits:0:Barracks Cant process points	
+[00:00:20]: MilitaryPits:2:Barracks Cant process points	
+[00:00:20]: MilitaryPits:1:Barracks Cant process points	
+[00:00:20]: TheLabyrinth:7:LabyrinthEntrance Cant process points	
+[00:00:20]: TheLabyrinth:6:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:0:RuinedGuarden Cant process points	
+[00:00:20]: TheLabyrinth:4:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:BG_76:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:BG_75:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:BG_77:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:2:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:3:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:1:Labyrinth Cant process points	
+[00:00:20]: TheLabyrinth:5:Labyrinth Cant process points	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave	121.8775	401.2575	-362.49, 0, 755.03	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave	123.915	400.8275	-354.34, 0, 753.31	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave	122.6275	405.0825	-359.49, 0, 770.33	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave	125.135	404.095	-349.46, 0, 766.38	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	151.515	317.8125	-243.94, 0, 421.25	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	157.5	314.9825	-220, 0, 409.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	157.5	314.7325	-220, 0, 408.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	157.5	314.4825	-220, 0, 407.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	157.5	314.2325	-220, 0, 406.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	155.53	313.4825	-227.88, 0, 403.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	155.78	313.4825	-226.88, 0, 403.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	147.515	330.8125	-259.94, 0, 473.25	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	153.5	327.9825	-236, 0, 461.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	153.5	327.7325	-236, 0, 460.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	153.5	327.4825	-236, 0, 459.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	153.5	327.2325	-236, 0, 458.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	151.53	326.4825	-243.88, 0, 455.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	151.78	326.4825	-242.88, 0, 455.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	158.9375	338.4825	-214.25, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	158.4375	338.4825	-216.25, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	158.6875	338.4825	-215.25, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	159.1875	338.4825	-213.25, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	162.4675	338.4825	-200.13, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	162.7175	338.4825	-199.13, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	163.515	334.4675	-195.94, 0, 487.87	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	163.515	334.2175	-195.94, 0, 486.87	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	163.515	333.9675	-195.94, 0, 485.87	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	163.515	333.7175	-195.94, 0, 484.87	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	126.5	402.75	-344, 0, 761	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	126.5	402.5	-344, 0, 760	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	126.5	402	-344, 0, 758	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	123	400.5	-358, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	123.5	400.5	-356, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	brokenwall_ruins	123.75	400.5	-355, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	minotaur_spawner	122.5	404.5	-360, 0, 768	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave_double	124.95	401.3675	-350.2, 0, 755.47	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave_double	125.59	406.4675	-347.64, 0, 775.87	
+[00:00:20]: Removing entity on IMPASSABLE	lichen	121.6375	404.285	-363.45, 0, 767.14	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	150.5	347.5	-248, 0, 540	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	154.5	351.5	-232, 0, 556	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	146.5	351.5	-264, 0, 556	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	144.5	355.5	-272, 0, 572	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	118.5	355.5	-376, 0, 572	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	130.5	357.5	-328, 0, 580	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	126.5	357.5	-344, 0, 580	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	164.5	359.5	-192, 0, 588	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	112.5	359.5	-400, 0, 588	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	156.5	363.5	-224, 0, 604	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	110.5	363.5	-408, 0, 604	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	120.5	367.5	-368, 0, 620	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	110.5	369.5	-408, 0, 628	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	132.5	375.5	-320, 0, 652	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	120.5	377.5	-368, 0, 660	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	114.5	377.5	-392, 0, 660	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	132.5	381.5	-320, 0, 676	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	150.5	387.5	-248, 0, 700	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	134.5	387.5	-312, 0, 700	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	136.5	391.5	-304, 0, 716	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	102.5	391.5	-440, 0, 716	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	122.5	393.5	-360, 0, 724	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	118.5	393.5	-376, 0, 724	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	100.5	395.5	-448, 0, 732	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	118.5	397.5	-376, 0, 740	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	100.5	399.5	-448, 0, 748	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	156.5	401.5	-224, 0, 756	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	148.5	401.5	-256, 0, 756	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	116.5	401.5	-384, 0, 756	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	100.5	403.5	-448, 0, 764	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	152.5	405.5	-240, 0, 772	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	138.5	405.5	-296, 0, 772	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	104.5	407.5	-432, 0, 780	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	150.5	409.5	-248, 0, 788	
+[00:00:20]: Removing entity on IMPASSABLE	pandoraschest	112.5	409.5	-400, 0, 788	
+[00:00:20]: Removing entity on IMPASSABLE	pillar_ruins	125.515	401.4825	-347.94, 0, 755.93	
+[00:00:20]: Removing entity on IMPASSABLE	pillar_ruins	119.515	401.4825	-371.94, 0, 755.93	
+[00:00:20]: Removing entity on IMPASSABLE	pillar_ruins	119.515	407.5	-371.94, 0, 780	
+[00:00:20]: Removing entity on IMPASSABLE	pillar_ruins	125.515	407.4825	-347.94, 0, 779.93	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	156.515	319.4525	-223.94, 0, 427.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	156.765	319.4525	-222.94, 0, 427.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	157.015	319.4525	-221.94, 0, 427.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	152.53	319.4675	-239.88, 0, 427.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	152.78	319.4675	-238.88, 0, 427.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	153.03	319.4675	-237.88, 0, 427.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	152.515	332.4525	-239.94, 0, 479.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	152.765	332.4525	-238.94, 0, 479.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	153.015	332.4525	-237.94, 0, 479.81	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	148.53	332.4675	-255.88, 0, 479.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	148.78	332.4675	-254.88, 0, 479.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	149.03	332.4675	-253.88, 0, 479.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	163.2175	338.4825	-197.13, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	162.9675	338.4825	-198.13, 0, 503.93	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	157.53	336.9675	-219.88, 0, 497.87	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	124.25	400.5	-353, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	126.5	401.75	-344, 0, 757	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	126.5	401	-344, 0, 754	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	125	400.5	-350, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	125.75	400.5	-347, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	126	400.5	-346, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	wall_ruins	126.25	400.5	-345, 0, 752	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave_triple	120.88	402.9525	-366.48, 0, 761.81	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave_triple	124.3875	401.96	-352.45, 0, 757.84	
+[00:00:20]: Removing entity on IMPASSABLE	flower_cave_triple	121.085	403.6075	-365.66, 0, 764.43	
+[00:00:20]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	156.75	318.25	-223, 0, 423	
+[00:00:20]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	152.75	331.25	-239, 0, 475	
+[00:00:20]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	158.75	333.25	-215, 0, 483	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	152	315.75	-242, 0, 413	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	155	317	-230, 0, 418	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	153.5	317.5	-236, 0, 420	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	153	314	-238, 0, 406	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	153.25	316	-237, 0, 414	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	156.5	315.5	-224, 0, 412	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	148	328.75	-258, 0, 465	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	151	330	-246, 0, 470	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	149.5	330.5	-252, 0, 472	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	149	327	-254, 0, 458	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	149.25	329	-253, 0, 466	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	152.5	328.5	-240, 0, 464	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	161.25	338	-205, 0, 502	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	160	335	-210, 0, 490	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	159.5	336.5	-212, 0, 496	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	163	337	-198, 0, 498	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	161	336.75	-206, 0, 497	
+[00:00:20]: Removing entity on IMPASSABLE	chessjunk_spawner	161.5	333.5	-204, 0, 484	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	153.75	319	-235, 0, 426	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	154.75	314.75	-231, 0, 409	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	149.75	332	-251, 0, 478	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	150.75	327.75	-247, 0, 461	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	158	336.25	-218, 0, 495	
+[00:00:20]: Removing entity on IMPASSABLE	rook_nightmare_spawner	162.25	335.25	-201, 0, 491	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	123.795	405.365	-354.82, 0, 771.46	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	124.22	401.2275	-353.12, 0, 754.91	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	122.6025	407.4625	-359.59, 0, 779.85	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	121.1725	401.9975	-365.31, 0, 757.99	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	122.9425	405.0025	-358.23, 0, 770.01	
+[00:00:20]: Removing entity on IMPASSABLE	cave_fern	125.355	401.885	-348.58, 0, 757.54	
+[00:00:20]: Checking Required Prefab atrium_gate has at least 1 instances (1 found).	
+[00:00:20]: Checking Required Prefab minotaur_spawner has at least 1 instances (0 found).	
+[00:00:20]: PANIC: missing required prefab [minotaur_spawner]! Expected 1, got 0	
+[00:00:20]: An error occured during world gen we will retry! [was 	4	 of 	5	]	
+[00:00:20]: New size:	425	default	
+[00:00:20]: Creating story...	
+[00:00:20]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:20]: [Story Gen] RestrictNodesByKey	
+[00:00:20]: Finding valid start task...	
+[00:00:20]:    ...picked 	CaveExitTask2	
+[00:00:20]: Has start node	GreenMushRabbits	
+[00:00:20]: Adding Background Nodes	
+[00:00:20]: [Story Gen] Adding Cove Nodes	
+[00:00:20]: Warning! Couldn't find a spot in ArchiveMaze for GrassBoon	
+[00:00:20]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:20]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:20]: GenerateVoronoiMap [100]:
+[00:00:22]: ...Done.
+[00:00:22]: ... story created	
+[00:00:22]: Baking map...	425	
+[00:00:22]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:22]: [WorldSimActual::ConvertToTileMap]
+[00:00:22]: [ConvertToTileMap]
+[00:00:22]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:22]: [WorldSimActual::SeparateIslands]
+[00:00:22]: [SeparateIslands]
+[00:00:22]: [WorldSimActual::SeparateIslands] complete
+[00:00:22]: Map Baked!	
+[00:00:22]: [WorldSimActual::ForceConnectivity]
+[00:00:22]: [GenerateLandmasses]
+[00:00:22]: [GenerateLandmasses] islands: 11
+[00:00:22]: [MergeConnectedLandmasses] true
+[00:00:22]: [WorldSimActual::ForceConnectivity] complete
+[00:00:22]: Encoding...	
+[00:00:22]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:22]: Encoding... DONE	
+[00:00:22]: Checking Tags	
+[00:00:22]: Tag: Labyrinth	
+[00:00:22]: Tag: Maze	
+[00:00:22]: Populating voronoi...	
+[00:00:22]: Warning! Could not find a spot for CornerWall in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:0:Vacant	
+[00:00:22]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask9:1:GreenMushSinkhole	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:22]: Warning! Could not find a spot for GrassySinkhole in node CaveExitTask8:0:GrasslandSinkhole	
+[00:00:22]: Warning! Could not find a spot for CornerWall in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential3:1:Vacant	
+[00:00:22]: Warning! Could not find a spot for RabbitTown in node GreenForest:1:GreenMushRabbits	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:22]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:22]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:22]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for StraightWall2 in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for CornerWall2 in node Residential:3:Vacant	
+[00:00:22]: Warning! Could not find a spot for PondSinkhole in node PleasantSinkhole:0:SinkholeOasis	
+[00:00:22]: Warning! Could not find a spot for TentaclePillar in node SpiderLand:0:SpiderIncursion	
+[00:00:22]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:22]: [ReplaceSingleNonLandTiles] Replaced 52 tiles.
+[00:00:22]: DetectDisconnect	
+[00:00:23]: disconnected tiles...	3491	
+[00:00:23]: MilitaryPits:0:Barracks Cant process points	
+[00:00:23]: MilitaryPits:2:Barracks Cant process points	
+[00:00:23]: MilitaryPits:1:Barracks Cant process points	
+[00:00:23]: TheLabyrinth:7:LabyrinthEntrance Cant process points	
+[00:00:23]: TheLabyrinth:5:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:BG_77:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:1:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:2:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:BG_81:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:4:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:3:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:BG_80:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:BG_78:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:6:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:BG_79:Labyrinth Cant process points	
+[00:00:23]: TheLabyrinth:0:RuinedGuarden Cant process points	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave	325.3525	334.17	451.41, 0, 486.68	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	276.515	300.8125	256.06, 0, 353.25	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	282.5	297.9825	280, 0, 341.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	282.5	297.7325	280, 0, 340.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	282.5	297.4825	280, 0, 339.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	282.5	297.2325	280, 0, 338.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	280.53	296.4825	272.12, 0, 335.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	280.78	296.4825	273.12, 0, 335.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	313.0625	291.93, 0, 402.25	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	313.5625	291.93, 0, 404.25	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	313.3125	291.93, 0, 403.25	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	312.8125	291.93, 0, 401.25	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	309.53	291.93, 0, 388.12	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	285.4825	309.28	291.93, 0, 387.12	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	289.9375	304.4825	309.75, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	289.4375	304.4825	307.75, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	289.6875	304.4825	308.75, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	290.1875	304.4825	310.75, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	293.4675	304.4825	323.87, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	293.7175	304.4825	324.87, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	294.515	300.4675	328.06, 0, 351.87	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	294.515	300.2175	328.06, 0, 350.87	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	294.515	299.9675	328.06, 0, 349.87	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	294.515	299.7175	328.06, 0, 348.87	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	331.5	331.75	476, 0, 477	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	331.5	331.5	476, 0, 476	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	331.5	331	476, 0, 474	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	328	329.5	462, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	328.5	329.5	464, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	brokenwall_ruins	328.75	329.5	465, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	minotaur_spawner	327.5	333.5	460, 0, 484	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_double	324.7925	332.965	449.17, 0, 481.86	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_double	330.805	336.47	473.22, 0, 495.88	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_double	331.0825	335.6425	474.33, 0, 492.57	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_double	327.0475	330.5725	458.19, 0, 472.29	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_double	325.0975	333.9075	450.39, 0, 485.63	
+[00:00:23]: Removing entity on IMPASSABLE	lichen	327.5125	329.7725	460.05, 0, 469.09	
+[00:00:23]: Removing entity on IMPASSABLE	lichen	328.8275	333.6925	465.31, 0, 484.77	
+[00:00:23]: Removing entity on IMPASSABLE	lichen	324.27	330.2325	447.08, 0, 470.93	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	351.5	290.5	556, 0, 312	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	349.5	294.5	548, 0, 328	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	347.5	298.5	540, 0, 344	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	351.5	300.5	556, 0, 352	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	333.5	302.5	484, 0, 360	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	329.5	302.5	468, 0, 360	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	367.5	304.5	620, 0, 368	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	375.5	308.5	652, 0, 384	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	361.5	308.5	596, 0, 384	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	379.5	312.5	668, 0, 400	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	347.5	312.5	540, 0, 400	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	317.5	314.5	420, 0, 408	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	383.5	316.5	684, 0, 416	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	375.5	320.5	652, 0, 432	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	343.5	322.5	524, 0, 440	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	311.5	322.5	396, 0, 440	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	383.5	324.5	684, 0, 448	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	373.5	324.5	644, 0, 448	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	321.5	324.5	436, 0, 448	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	307.5	324.5	380, 0, 448	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	383.5	328.5	684, 0, 464	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	369.5	328.5	628, 0, 464	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	361.5	328.5	596, 0, 464	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	343.5	330.5	524, 0, 472	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	381.5	332.5	676, 0, 480	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	339.5	332.5	508, 0, 480	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	377.5	336.5	660, 0, 496	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	367.5	340.5	620, 0, 512	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	359.5	340.5	588, 0, 512	
+[00:00:23]: Removing entity on IMPASSABLE	pandoraschest	363.5	342.5	604, 0, 520	
+[00:00:23]: Removing entity on IMPASSABLE	pillar_ruins	330.515	330.4825	472.06, 0, 471.93	
+[00:00:23]: Removing entity on IMPASSABLE	pillar_ruins	324.515	330.4825	448.06, 0, 471.93	
+[00:00:23]: Removing entity on IMPASSABLE	pillar_ruins	324.515	336.5	448.06, 0, 496	
+[00:00:23]: Removing entity on IMPASSABLE	pillar_ruins	330.515	336.4825	472.06, 0, 495.93	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	281.515	302.4525	276.06, 0, 359.81	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	281.765	302.4525	277.06, 0, 359.81	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	282.015	302.4525	278.06, 0, 359.81	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	277.53	302.4675	260.12, 0, 359.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	277.78	302.4675	261.12, 0, 359.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	278.03	302.4675	262.12, 0, 359.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	285.4825	309.03	291.93, 0, 386.12	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	280.4825	314.4525	271.93, 0, 407.81	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	280.2325	314.4525	270.93, 0, 407.81	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	284.4675	314.4675	287.87, 0, 407.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	284.2175	314.4675	286.87, 0, 407.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	283.9675	314.4675	285.87, 0, 407.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	294.2175	304.4825	326.87, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	293.9675	304.4825	325.87, 0, 367.93	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	288.53	302.9675	304.12, 0, 361.87	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	329.25	329.5	467, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	331.5	330.75	476, 0, 473	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	331.5	330	476, 0, 470	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	330	329.5	470, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	330.75	329.5	473, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	331	329.5	474, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	wall_ruins	331.25	329.5	475, 0, 468	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_triple	328.085	335.7075	462.34, 0, 492.83	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_triple	329.6475	335.955	468.59, 0, 493.82	
+[00:00:23]: Removing entity on IMPASSABLE	flower_cave_triple	326.275	336.155	455.1, 0, 494.62	
+[00:00:23]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	281.75	301.25	277, 0, 355	
+[00:00:23]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	280.25	313.25	271, 0, 403	
+[00:00:23]: Removing entity on IMPASSABLE	bishop_nightmare_spawner	289.75	299.25	309, 0, 347	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	277	298.75	258, 0, 345	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	280	300	270, 0, 350	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	278.5	300.5	264, 0, 352	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	278	297	262, 0, 338	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	278.25	299	263, 0, 346	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	281.5	298.5	276, 0, 344	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	285	310.75	290, 0, 393	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	282	312	278, 0, 398	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	283.5	312.5	284, 0, 400	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	284	309	286, 0, 386	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	283.75	311	285, 0, 394	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	280.5	310.5	272, 0, 392	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	292.25	304	319, 0, 366	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	291	301	314, 0, 354	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	290.5	302.5	312, 0, 360	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	294	303	326, 0, 362	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	292	302.75	318, 0, 361	
+[00:00:23]: Removing entity on IMPASSABLE	chessjunk_spawner	292.5	299.5	320, 0, 348	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	278.75	302	265, 0, 358	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	279.75	297.75	269, 0, 341	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	283.25	314	283, 0, 406	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	282.25	309.75	279, 0, 389	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	289	302.25	306, 0, 359	
+[00:00:23]: Removing entity on IMPASSABLE	rook_nightmare_spawner	293.25	301.25	323, 0, 355	
+[00:00:23]: Removing entity on IMPASSABLE	wall_stone_2	293.1075	80.3575	322.43, 0, -528.57	
+[00:00:23]: Removing entity on IMPASSABLE	wall_stone_2	293.125	83.655	322.5, 0, -515.38	
+[00:00:23]: Removing entity on IMPASSABLE	wall_stone_2	292.625	75.1075	320.5, 0, -549.57	
+[00:00:23]: Removing entity on IMPASSABLE	cave_fern	330.925	333.45	473.7, 0, 483.8	
+[00:00:23]: Removing entity on IMPASSABLE	cave_fern	330.4825	335.975	471.93, 0, 493.9	
+[00:00:23]: Removing entity on IMPASSABLE	cave_fern	323.8725	333.36	445.49, 0, 483.44	
+[00:00:23]: Removing entity on IMPASSABLE	cave_fern	330.3475	337.0975	471.39, 0, 498.39	
+[00:00:23]: Checking Required Prefab atrium_gate has at least 1 instances (1 found).	
+[00:00:23]: Checking Required Prefab minotaur_spawner has at least 1 instances (0 found).	
+[00:00:23]: PANIC: missing required prefab [minotaur_spawner]! Expected 1, got 0	
+[00:00:23]: An error occured during world and we give up! [was 	5	 of 	5	]	
+[00:00:23]: WorldSim::SimThread::Main() complete
+[00:00:23]: RESTARTING GENERATION	
+[00:00:23]: [IPC] Sending signal... #0000000000000854
+[00:00:23]: WorldSim::SimThread::SimThread()
+[00:00:23]: ABOUT TO INSTALL STACKTRACE
+[00:00:23]: DoLuaFile scripts/stacktrace.lua
+[00:00:23]: DoLuaFile loading buffer scripts/stacktrace.lua
+[00:00:23]: INSTALLED STACKTRACE
+[00:00:23]: Engine Seed: (1759374283 + 2458788183) & 0x7FFFFFFF = 2070678818
+[00:00:23]: WorldSim::SimThread::SimThread() complete
+[00:00:23]: THREAD - started 'WorldSim' (23048)
+[00:00:23]: WorldSim::SimThread::Main()
+[00:00:23]: DoLuaFile scripts/worldgen_main.lua
+[00:00:23]: DoLuaFile loading buffer scripts/worldgen_main.lua
+[00:00:23]: DLC enabled : 	false	
+[00:00:23]:   taskgrouplist:	default	Together	
+[00:00:23]:   taskgrouplist:	classic	Classic	
+[00:00:23]:   taskgrouplist:	cave_default	Underground	
+[00:00:23]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:23]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:23]: running worldgen_main.lua
+	
+[00:00:23]: SEED = 	2070678818	
+[00:00:23]: Generating world with these parameters:	
+[00:00:23]: level_type	SURVIVAL	
+[00:00:23]: level_data:	
+[00:00:23]: 	K: 	background_node_range	 V: 	table: 000000001867C3B0	
+[00:00:23]: 		K: 	1	 V: 	0	
+[00:00:23]: 		K: 	2	 V: 	1	
+[00:00:23]: 	K: 	desc	 V: 	探查洞穴…… 一起！	
+[00:00:23]: 	K: 	hideminimap	 V: 	false	
+[00:00:23]: 	K: 	id	 V: 	DST_CAVE	
+[00:00:23]: 	K: 	location	 V: 	cave	
+[00:00:23]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:23]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:23]: 	K: 	name	 V: 	洞穴	
+[00:00:23]: 	K: 	numrandom_set_pieces	 V: 	0	
+[00:00:23]: 	K: 	override_level_string	 V: 	false	
+[00:00:23]: 	K: 	overrides	 V: 	table: 000000001867C220	
+[00:00:23]: 		K: 	acidrain_enabled	 V: 	always	
+[00:00:23]: 		K: 	atriumgate	 V: 	default	
+[00:00:23]: 		K: 	banana	 V: 	default	
+[00:00:23]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:23]: 		K: 	bats	 V: 	default	
+[00:00:23]: 		K: 	bats_setting	 V: 	default	
+[00:00:23]: 		K: 	beefaloheat	 V: 	default	
+[00:00:23]: 		K: 	berrybush	 V: 	default	
+[00:00:23]: 		K: 	boons	 V: 	default	
+[00:00:23]: 		K: 	branching	 V: 	default	
+[00:00:23]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:23]: 		K: 	bunnymen	 V: 	default	
+[00:00:23]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:23]: 		K: 	cave_ponds	 V: 	default	
+[00:00:23]: 		K: 	cave_spiders	 V: 	default	
+[00:00:23]: 		K: 	cavelight	 V: 	default	
+[00:00:23]: 		K: 	chess	 V: 	default	
+[00:00:23]: 		K: 	chest_mimics	 V: 	default	
+[00:00:23]: 		K: 	crow_carnival	 V: 	default	
+[00:00:23]: 		K: 	darkness	 V: 	default	
+[00:00:23]: 		K: 	day	 V: 	default	
+[00:00:23]: 		K: 	daywalker	 V: 	default	
+[00:00:23]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:23]: 		K: 	dustmoths	 V: 	default	
+[00:00:23]: 		K: 	earthquakes	 V: 	default	
+[00:00:23]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:23]: 		K: 	fern	 V: 	default	
+[00:00:23]: 		K: 	fissure	 V: 	default	
+[00:00:23]: 		K: 	flint	 V: 	default	
+[00:00:23]: 		K: 	flower_cave	 V: 	default	
+[00:00:23]: 		K: 	flower_cave_regrowth	 V: 	default	
+[00:00:23]: 		K: 	fruitfly	 V: 	default	
+[00:00:23]: 		K: 	ghostenabled	 V: 	none	
+[00:00:23]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:23]: 		K: 	grass	 V: 	default	
+[00:00:23]: 		K: 	grassgekkos	 V: 	default	
+[00:00:23]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:23]: 		K: 	healthpenalty	 V: 	always	
+[00:00:23]: 		K: 	hunger	 V: 	default	
+[00:00:23]: 		K: 	itemmimics	 V: 	default	
+[00:00:23]: 		K: 	krampus	 V: 	default	
+[00:00:23]: 		K: 	layout_mode	 V: 	RestrictNodesByKey	
+[00:00:23]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:23]: 		K: 	lichen	 V: 	default	
+[00:00:23]: 		K: 	liefs	 V: 	default	
+[00:00:23]: 		K: 	lightflier_flower_regrowth	 V: 	default	
+[00:00:23]: 		K: 	lightfliers	 V: 	default	
+[00:00:23]: 		K: 	loop	 V: 	default	
+[00:00:23]: 		K: 	marshbush	 V: 	default	
+[00:00:23]: 		K: 	merms	 V: 	default	
+[00:00:23]: 		K: 	molebats	 V: 	default	
+[00:00:23]: 		K: 	moles_setting	 V: 	default	
+[00:00:23]: 		K: 	monkey	 V: 	default	
+[00:00:23]: 		K: 	monkey_setting	 V: 	default	
+[00:00:23]: 		K: 	mushgnome	 V: 	default	
+[00:00:23]: 		K: 	mushroom	 V: 	default	
+[00:00:23]: 		K: 	mushtree	 V: 	default	
+[00:00:23]: 		K: 	mushtree_moon_regrowth	 V: 	default	
+[00:00:23]: 		K: 	mushtree_regrowth	 V: 	default	
+[00:00:23]: 		K: 	nightmarecreatures	 V: 	default	
+[00:00:23]: 		K: 	pigs_setting	 V: 	default	
+[00:00:23]: 		K: 	portalresurection	 V: 	none	
+[00:00:23]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:23]: 		K: 	reeds	 V: 	default	
+[00:00:23]: 		K: 	regrowth	 V: 	default	
+[00:00:23]: 		K: 	resettime	 V: 	none	
+[00:00:23]: 		K: 	rifts_enabled_cave	 V: 	default	
+[00:00:23]: 		K: 	rifts_frequency_cave	 V: 	default	
+[00:00:23]: 		K: 	roads	 V: 	never	
+[00:00:23]: 		K: 	rock	 V: 	default	
+[00:00:23]: 		K: 	rocky	 V: 	default	
+[00:00:23]: 		K: 	rocky_setting	 V: 	default	
+[00:00:23]: 		K: 	sapling	 V: 	default	
+[00:00:23]: 		K: 	season_start	 V: 	default	
+[00:00:23]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:23]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:23]: 		K: 	slurper	 V: 	default	
+[00:00:23]: 		K: 	slurtles	 V: 	default	
+[00:00:23]: 		K: 	slurtles_setting	 V: 	default	
+[00:00:23]: 		K: 	snurtles	 V: 	default	
+[00:00:23]: 		K: 	spawnmode	 V: 	scatter	
+[00:00:23]: 		K: 	spawnprotection	 V: 	default	
+[00:00:23]: 		K: 	specialevent	 V: 	default	
+[00:00:23]: 		K: 	spider_dropper	 V: 	default	
+[00:00:23]: 		K: 	spider_hider	 V: 	default	
+[00:00:23]: 		K: 	spider_spitter	 V: 	default	
+[00:00:23]: 		K: 	spider_warriors	 V: 	default	
+[00:00:23]: 		K: 	spiderqueen	 V: 	default	
+[00:00:23]: 		K: 	spiders	 V: 	default	
+[00:00:23]: 		K: 	spiders_setting	 V: 	default	
+[00:00:23]: 		K: 	start_location	 V: 	caves	
+[00:00:23]: 		K: 	task_set	 V: 	cave_default	
+[00:00:23]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:23]: 		K: 	tentacles	 V: 	default	
+[00:00:23]: 		K: 	toadstool	 V: 	default	
+[00:00:23]: 		K: 	touchstone	 V: 	default	
+[00:00:23]: 		K: 	trees	 V: 	default	
+[00:00:23]: 		K: 	weather	 V: 	default	
+[00:00:23]: 		K: 	winters_feast	 V: 	default	
+[00:00:23]: 		K: 	world_size	 V: 	default	
+[00:00:23]: 		K: 	wormattacks	 V: 	default	
+[00:00:23]: 		K: 	wormattacks_boss	 V: 	default	
+[00:00:23]: 		K: 	wormhole_prefab	 V: 	tentacle_pillar	
+[00:00:23]: 		K: 	wormlights	 V: 	default	
+[00:00:23]: 		K: 	worms	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:23]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:23]: 	K: 	required_prefabs	 V: 	table: 000000001867B3C0	
+[00:00:23]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:23]: 	K: 	settings_desc	 V: 	探查洞穴…… 一起！	
+[00:00:23]: 	K: 	settings_id	 V: 	DST_CAVE	
+[00:00:23]: 	K: 	settings_name	 V: 	洞穴	
+[00:00:23]: 	K: 	substitutes	 V: 	table: 000000001867BFF0	
+[00:00:23]: 	K: 	version	 V: 	4	
+[00:00:23]: 	K: 	worldgen_desc	 V: 	探查洞穴…… 一起！	
+[00:00:23]: 	K: 	worldgen_id	 V: 	DST_CAVE	
+[00:00:23]: 	K: 	worldgen_name	 V: 	洞穴	
+[00:00:23]: 
+#######
+#
+# Generating SURVIVAL Mode Level
+#
+#######
+	
+[00:00:23]: Prefab Swap Selection: regular grass	
+[00:00:23]: Prefab Swap Selection: regular twigs	
+[00:00:23]: Prefab Swap Selection: regular berries	
+[00:00:23]: New size:	425	default	
+[00:00:23]: Creating story...	
+[00:00:23]: [Story Gen] Generate nodes. Starting at: 'MudWorld'	
+[00:00:23]: [Story Gen] RestrictNodesByKey	
+[00:00:23]: Finding valid start task...	
+[00:00:23]:    ...picked 	CaveExitTask7	
+[00:00:23]: Has start node	RabbitArea	
+[00:00:23]: Adding Background Nodes	
+[00:00:23]: [Story Gen] Adding Cove Nodes	
+[00:00:23]: Warning! Couldn't find a spot in AtriumMaze for Level2TwigsBoon	
+[00:00:23]: Warning! Couldn't find a spot in MoreAltars for MiscBoon	
+[00:00:23]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:23]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:23]: GenerateVoronoiMap [100]:
+[00:00:25]: ...Done.
+[00:00:25]: ... story created	
+[00:00:25]: Baking map...	425	
+[00:00:25]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:25]: [WorldSimActual::ConvertToTileMap]
+[00:00:25]: [ConvertToTileMap]
+[00:00:25]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:25]: [WorldSimActual::SeparateIslands]
+[00:00:25]: [SeparateIslands]
+[00:00:25]: [WorldSimActual::SeparateIslands] complete
+[00:00:25]: Map Baked!	
+[00:00:25]: [WorldSimActual::ForceConnectivity]
+[00:00:25]: [GenerateLandmasses]
+[00:00:25]: [GenerateLandmasses] islands: 9
+[00:00:25]: [MergeConnectedLandmasses] true
+[00:00:25]: [WorldSimActual::ForceConnectivity] complete
+[00:00:25]: Encoding...	
+[00:00:25]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:25]: Encoding... DONE	
+[00:00:25]: Checking Tags	
+[00:00:25]: Tag: Labyrinth	
+[00:00:25]: Tag: Maze	
+[00:00:25]: Populating voronoi...	
+[00:00:25]: Warning! Could not find a spot for Mudlights in node SwampySinkhole:3:TentacleMud	
+[00:00:25]: Warning! Could not find a spot for Mudlights in node SwampySinkhole:3:TentacleMud	
+[00:00:25]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask9:1:GreenMushSinkhole	
+[00:00:25]: Warning! Could not find a spot for PondSinkhole in node CaveExitTask7:0:SinkholeOasis	
+[00:00:25]: Warning! Could not find a spot for EvergreenSinkhole in node SwampySinkhole:4:TentaclesAndTrees	
+[00:00:25]: Warning! Could not find a spot for EvergreenSinkhole in node SwampySinkhole:4:TentaclesAndTrees	
+[00:00:25]: Warning! Could not find a spot for StraightWall2 in node Residential2:3:Vacant	
+[00:00:25]: Warning! Could not find a spot for StraightWall2 in node Residential2:3:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential2:3:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential2:3:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential2:3:Vacant	
+[00:00:25]: Warning! Could not find a spot for RabbitTown in node CaveExitTask10:1:GreenMushRabbits	
+[00:00:25]: Warning! Could not find a spot for GrassySinkhole in node CaveExitTask8:0:GrasslandSinkhole	
+[00:00:25]: Warning! Could not find a spot for CornerWall in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for StraightWall2 in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:2:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:25]: Warning! Could not find a spot for CornerWall2 in node Residential:4:Vacant	
+[00:00:25]: Warning! Could not find a spot for RabbitTown in node RabbitTown:0:RabbitTown	
+[00:00:25]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:25]: Warning! Could not find a spot for EvergreenSinkhole in node CaveExitTask6:1:SinkholeCopses	
+[00:00:25]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:25]: [ReplaceSingleNonLandTiles] Replaced 50 tiles.
+[00:00:25]: DetectDisconnect	
+[00:00:25]: disconnected tiles...	39	
+[00:00:25]: Removing entity on IMPASSABLE	wall_stone_2	361.3575	203.89	595.43, 0, -34.44	
+[00:00:25]: Removing entity on IMPASSABLE	wall_stone_2	352.405	219.89	559.62, 0, 29.56	
+[00:00:25]: Removing entity on IMPASSABLE	wall_stone_2	351.375	207.625	555.5, 0, -19.5	
+[00:00:25]: Checking Required Prefab atrium_gate has at least 1 instances (1 found).	
+[00:00:25]: Checking Required Prefab minotaur_spawner has at least 1 instances (1 found).	
+[00:00:25]: Checking Required Prefab sacred_chest has at least 1 instances (1 found).	
+[00:00:25]: Checking Required Prefab tentacle_pillar_atrium has at least 2 instances (2 found).	
+[00:00:25]: Checking Required Prefab archive_orchestrina_main has at least 1 instances (1 found).	
+[00:00:25]: Checking Required Prefab shadowthrall_centipede_spawner has at least 1 instances (1 found).	
+[00:00:25]: Checking Required Prefab archive_lockbox_dispencer has at least 3 instances (3 found).	
+[00:00:25]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:25]: [ReplaceSingleNonLandTiles] Replaced 0 tiles.
+[00:00:25]: Done cave map gen!	
+[00:00:25]: Checking map...	
+[00:00:25]: Generation complete, injecting world entities.	
+[00:00:25]: Injected world entities.	
+[00:00:25]: WorldSim::SimThread::Main() complete
+[00:00:25]: Serializing world: session/4F6758C1E0DE514E/0000000002
+[00:00:25]: Klump load on boot started.	
+[00:00:25]: Klump files loaded: 	0	
+[00:00:25]: 	Unload FE	
+[00:00:25]: 	Unload FE done	
+[00:00:27]: 	LOAD BE	
+[00:00:37]: 	LOAD BE: done	
+[00:00:37]: Begin Session: 4F6758C1E0DE514E
+[00:00:37]: saving to server_temp/server_save	
+[00:00:37]: OVERRIDE: setting	healthpenalty	to	always	
+[00:00:37]: OVERRIDE: setting	acidrain_enabled	to	always	
+[00:00:37]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:00:37]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:37]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:37]: Loading 19 new character(s)	
+[00:00:38]: Total 19 character(s) loaded	
+[00:00:41]: Loading Nav Grid	
+[00:00:41]: World generated on build 691071 with save version: 5.17, using seed: 2070678818	
+[00:00:41]: [Shard] Secondary shard is waiting for LUA...
+[00:00:41]: OVERRIDE: setting	ghostenabled	to	none	
+[00:00:41]: OVERRIDE: setting	resettime	to	none	
+[00:00:41]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:00:41]: OVERRIDE: setting	portalresurection	to	none	
+[00:00:41]: OVERRIDE: setting	spawnmode	to	scatter	
+[00:00:41]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:00:43]: Reconstructing topology	
+[00:00:43]: 	...Sorting points	
+[00:00:43]: 	...Sorting edges	
+[00:00:43]: 	...Connecting nodes	
+[00:00:43]: 	...Validating connections	
+[00:00:43]: 	...Housekeeping	
+[00:00:43]: 	...Done!	
+[00:00:43]: 1 uploads added to server. From server_temp
+[00:00:43]: About to start a shard with these settings:
+[00:00:43]:   ShardName: Caves
+[00:00:43]:   ShardID: 2348098700
+[00:00:43]:   ShardRole: SECONDARY
+[00:00:43]:   MasterHost: 127.0.0.1
+[00:00:43]:   MasterBind: (null)
+[00:00:43]:   MasterPort: 10888
+[00:00:43]: [Shard] Connecting to master...
+[00:00:43]: Telling Client our new session identifier: 4F6758C1E0DE514E
+[00:00:43]: [Shard] Sending secondary shard information to master...
+[00:00:43]: Skipping portal[1] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[2] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[3] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[4] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[5] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[6] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[7] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[8] (no available shard [Master] connected)	
+[00:00:43]: Validating portal[oceanwhirlbigportal] <-> <nil>[oceanwhirlbigportal] (inactive)	
+[00:00:43]: Skipping portal[9] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[10] (no available shard [Master] connected)	
+[00:00:43]: Skipping portal[oceanwhirlbigportal] (no available shard [Master] connected)	
+[00:00:43]: Received MasterInfoPacket row KU_66iaM7Lu region ap-east-1
+[00:00:43]: Obtaining secondary shard IP from ap-east-1 lobby
+[00:01:34]: CURL ERROR: (lobby-v2-ap-east-1.klei.com) [7]Failed to connect to lobby-v2-ap-east-1.klei.com port 443: Timed out
+[00:01:34]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[00:02:15]: [Shard] secondary shard is now ready!
+[00:02:15]: World 1(Master) is now connected	
+[00:02:15]: Validating portal[1] <-> 1[1] (active)	
+[00:02:15]: Validating portal[2] <-> 1[2] (active)	
+[00:02:15]: Validating portal[3] <-> 1[3] (active)	
+[00:02:15]: Validating portal[4] <-> 1[4] (active)	
+[00:02:15]: Validating portal[5] <-> 1[5] (active)	
+[00:02:15]: Validating portal[6] <-> 1[6] (active)	
+[00:02:15]: Validating portal[7] <-> 1[7] (active)	
+[00:02:15]: Validating portal[8] <-> 1[8] (active)	
+[00:02:15]: Validating portal[9] <-> 1[9] (active)	
+[00:02:15]: Validating portal[10] <-> 1[10] (active)	
+[00:02:15]: Validating portal[oceanwhirlbigportal] <-> 1[oceanwhirlbigportal] (disabled)	
+[00:02:15]: [SyncWorldSettings] recieved world settings from master shard.	true	
+[00:02:15]: [SyncWorldSettings] applying temperaturedamage = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying spawnmode = scatter from master shard.	
+[00:02:15]: [SyncWorldSettings] applying lessdamagetaken = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying ghostenabled = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying shadowcreatures = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying resettime = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying krampus = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying ghostsanitydrain = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying healthpenalty = always from master shard.	
+[00:02:15]: [SyncWorldSettings] applying dropeverythingondespawn = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying darkness = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying portalresurection = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying brightmarecreatures = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying hunger = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying basicresource_regrowth = always from master shard.	
+[00:02:15]: [SyncWorldSettings] recieved world settings from master shard.	true	
+[00:02:15]: [SyncWorldSettings] applying temperaturedamage = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying spawnmode = scatter from master shard.	
+[00:02:15]: [SyncWorldSettings] applying lessdamagetaken = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying ghostenabled = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying shadowcreatures = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying resettime = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying krampus = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying ghostsanitydrain = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying healthpenalty = always from master shard.	
+[00:02:15]: [SyncWorldSettings] applying dropeverythingondespawn = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying darkness = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying portalresurection = none from master shard.	
+[00:02:15]: [SyncWorldSettings] applying brightmarecreatures = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying hunger = default from master shard.	
+[00:02:15]: [SyncWorldSettings] applying basicresource_regrowth = always from master shard.	
+[00:02:16]: [Shard] secondary shard LUA is now ready!
+[00:02:16]: [IPC] Signal 'DST_Secondary_Ready' opened  #00000000000008F0
+[00:02:16]: [IPC] Sending signal... #00000000000008F0
+[00:02:16]: Sim paused

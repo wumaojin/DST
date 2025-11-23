@@ -1,0 +1,237 @@
+[00:40:30]: [Join Announcement] 巴巴爸222
+[00:43:08]: [Death Announcement] 巴巴爸222 死于： 蜘蛛女王。他变成了可怕的鬼魂！
+[00:43:45]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:46:38]: [Death Announcement] 巴巴爸222 死于： 兔人。他变成了可怕的鬼魂！
+[00:47:54]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:48:09]: [Join Announcement] 吴茂进
+[00:48:11]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[00:48:23]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:48:30]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[00:48:34]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:48:51]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[00:49:01]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:51:13]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:51:26]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:52:29]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:52:41]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:53:00]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:53:15]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:53:53]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:54:06]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:56:04]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:56:18]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:06:53]: [Death Announcement] 吴茂进 死于： 中暑。他变成了可怕的鬼魂！
+[01:08:22]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[01:35:25]: [Death Announcement] 吴茂进 死于： 猪人。他变成了可怕的鬼魂！
+[01:35:53]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[01:43:43]: [Leave Announcement] 吴茂进
+[01:48:21]: [Join Announcement] 吴茂进
+[01:57:26]: [Skin Announcement] 巴巴爸222 legs_wortox_nature
+[01:58:03]: [Death Announcement] 吴茂进 死于： 破碎蜘蛛。他变成了可怕的鬼魂！
+[02:01:22]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[02:40:04]: [Announcement] 本房间将于 5 秒后清理！
+[02:40:09]: [Announcement] 清理中...
+[02:40:09]: [Announcement] 清理了   鹤嘴锄(pickaxe)   8   5   3
+[02:40:09]: [Announcement] 清理了   兔绒(manrabbit_tail)   22   2   20
+[02:40:09]: [Announcement] 清理了   鸟粪(guano)   93   92   1
+[02:40:09]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   97   95   2
+[02:40:09]: [Announcement] 清理了   骷髅(skeleton_player)   22   2   20
+[02:40:09]: [Announcement] 清理了   李子布丁(winter_food6)   25   23   2
+[02:40:09]: [Announcement] 清理了   小姜饼(winter_food1)   49   47   2
+[02:40:09]: [Announcement] 清理了   锤子(hammer)   11   8   3
+[02:40:09]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   40   38   2
+[02:40:09]: [Announcement] 清理了   MISSING NAME(winter_ornament_plain5)   3   1   2
+[02:40:09]: [Announcement] 清理了   石头(rocks)   238   188   50
+[02:40:09]: [Announcement] 清理了   拐杖糖(winter_food3)   41   39   2
+[02:40:09]: [Announcement] 清理了   MISSING NAME(flies)   34   24   10
+[02:40:09]: [Announcement] 清理了   木头(log)   492   442   50
+[02:40:09]: [Announcement] 清理了   燧石(flint)   226   176   50
+[02:40:09]: [Announcement] 清理了   蜘蛛丝(silk)   233   223   10
+[02:40:09]: [Announcement] 清理了   啜食者皮(slurper_pelt)   5   3   2
+[02:40:09]: [Announcement] 清理了   蜘蛛腺(spidergland)   256   246   10
+[02:40:09]: [Announcement] 清理了   腐烂物(spoiled_food)   3   1   2
+[02:40:09]: [Announcement] 清理了   多枝树(twiggytree)   186   36   150
+[02:40:09]: [Announcement] 清理了   树枝(twigs)   197   147   50
+[02:40:09]: [Announcement] 清理了   美味的蛋酒(winter_food9)   7   5   2
+[02:40:09]: [Announcement] 清理了   热可可(winter_food8)   36   34   2
+[02:40:09]: [Announcement] 清理了   苹果酒(winter_food7)   37   35   2
+[02:40:09]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   53   51   2
+[02:40:09]: [Announcement] 清理了   糖曲奇饼(winter_food2)   33   31   2
+[02:40:09]: [Announcement] 清理了   火炬(torch)   22   19   3
+[02:40:09]: [Announcement] 清理了   干草叉(pitchfork)   6   3   3
+[02:40:09]: [Announcement] 清理了   石虾(rocky)   30   10   20
+[02:40:09]: [Announcement] 清理了   外壳碎片(slurtle_shellpieces)   9   7   2
+[02:40:09]: [Announcement] 清理了   硝石(nitre)   64   14   50
+[02:40:09]: [Announcement] 清理了   粪肥(poop)   76   71   5
+[02:40:09]: [Announcement] 清理了   斧头(axe)   5   2   3
+[02:40:09]: [Announcement] 清理了   烂电线(trinket_6)   6   4   2
+[02:40:10]: [Announcement] 本房间将于 5 秒后清理！
+[02:40:15]: [Announcement] 清理中...
+[02:40:15]: [Announcement] 清理了   MISSING NAME(winter_ornament_plain8)   3   1   2
+[02:40:15]: [Announcement] 清理了   蜘蛛巢(spiderden)   55   15   40
+[02:40:15]: [Announcement] 清理了   蜘蛛(spider)   50   40   10
+[02:40:15]: [Announcement] 清理了   鹤嘴锄(pickaxe)   12   9   3
+[02:40:15]: [Announcement] 清理了   长矛(spear)   7   4   3
+[02:40:15]: [Announcement] 清理了   石化树(rock_petrified_tree)   905   755   150
+[02:40:15]: [Announcement] 清理了   鸟粪(guano)   59   58   1
+[02:40:15]: [Announcement] 清理了   独眼巨鹿雕塑草图(sketch)   6   5   1
+[02:40:15]: [Announcement] 清理了   黏液罐(trinket_41)   3   1   2
+[02:40:15]: [Announcement] 清理了   骷髅(skeleton_player)   28   8   20
+[02:40:15]: [Announcement] 清理了   李子布丁(winter_food6)   18   16   2
+[02:40:15]: [Announcement] 清理了   采下的草(cutgrass)   89   39   50
+[02:40:15]: [Announcement] 清理了   小姜饼(winter_food1)   17   15   2
+[02:40:15]: [Announcement] 清理了   蜜蜂(bee)   59   49   10
+[02:40:15]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   23   21   2
+[02:40:15]: [Announcement] 清理了   石头(rocks)   266   216   50
+[02:40:15]: [Announcement] 清理了   黑色羽毛(feather_crow)   18   16   2
+[02:40:15]: [Announcement] 清理了   拐杖糖(winter_food3)   13   11   2
+[02:40:15]: [Announcement] 清理了   松果(pinecone)   147   97   50
+[02:40:15]: [Announcement] 清理了   MISSING NAME(flies)   27   17   10
+[02:40:15]: [Announcement] 清理了   皮弗娄牛(beefalo)   144   94   50
+[02:40:15]: [Announcement] 清理了   木头(log)   314   264   50
+[02:40:15]: [Announcement] 清理了   燧石(flint)   192   142   50
+[02:40:15]: [Announcement] 清理了   蜘蛛丝(silk)   170   160   10
+[02:40:15]: [Announcement] 清理了   蜘蛛指环(trinket_33)   4   2   2
+[02:40:15]: [Announcement] 清理了   腐烂鸟蛋(rottenegg)   47   45   2
+[02:40:15]: [Announcement] 清理了   变质的鱼(spoiled_fish)   4   2   2
+[02:40:15]: [Announcement] 清理了   种子(seeds)   19   16   3
+[02:40:15]: [Announcement] 清理了   针刺树(marsh_tree)   174   74   100
+[02:40:15]: [Announcement] 清理了   蜘蛛腺(spidergland)   147   137   10
+[02:40:15]: [Announcement] 清理了   玩具眼镜蛇(trinket_42)   4   2   2
+[02:40:15]: [Announcement] 清理了   腐烂物(spoiled_food)   18   16   2
+[02:40:15]: [Announcement] 清理了   多枝树(twiggytree)   981   831   150
+[02:40:15]: [Announcement] 清理了   树枝(twigs)   1257   1207   50
+[02:40:15]: [Announcement] 清理了   热可可(winter_food8)   21   19   2
+[02:40:15]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   38   28   10
+[02:40:15]: [Announcement] 清理了   苹果酒(winter_food7)   16   14   2
+[02:40:15]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   23   21   2
+[02:40:15]: [Announcement] 清理了   糖曲奇饼(winter_food2)   21   19   2
+[02:40:15]: [Announcement] 清理了   破碎的玻璃罐(trinket_44)   3   1   2
+[02:40:15]: [Announcement] 清理了   蜗牛秤(trinket_40)   3   1   2
+[02:40:15]: [Announcement] 清理了   火炬(torch)   15   12   3
+[02:40:15]: [Announcement] 清理了   空的长生不老药(trinket_35)   3   1   2
+[02:40:15]: [Announcement] 清理了   MISSING NAME(winter_ornament_boss_deerclops)   5   3   2
+[02:40:15]: [Announcement] 清理了   硝石(nitre)   70   20   50
+[02:40:15]: [Announcement] 清理了   粪肥(poop)   66   61   5
+[02:40:15]: [Announcement] 清理了   铲子(shovel)   4   1   3
+[02:40:15]: [Announcement] 清理了   MISSING NAME(burntground)   197   192   5
+[02:40:15]: [Announcement] 清理了   斧头(axe)   10   7   3
+[02:40:15]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   631   481   150
+[02:44:01]: [Leave Announcement] 吴茂进
+[02:46:47]: [Join Announcement] 吴茂进
+[02:58:08]: [Death Announcement] 吴茂进 死于： 破碎蜘蛛。他变成了可怕的鬼魂！
+[03:03:52]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[03:17:51]: [Skin Announcement] 巴巴爸222 mysterybox_ice_4
+[03:32:55]: [Leave Announcement] 巴巴爸222
+[03:46:32]: [Leave Announcement] 吴茂进
+[04:11:20]: [Join Announcement] 巴巴爸222
+[04:52:20]: [Join Announcement] 吴茂进
+[05:00:38]: [Skin Announcement] 巴巴爸222 legs_wathgrithr_magma
+[05:01:15]: [Skin Announcement] 吴茂进 legs_skirt_plaid_green_pistachio
+[05:21:55]: [Announcement] 本房间将于 5 秒后清理！
+[05:22:00]: [Announcement] 清理中...
+[05:22:00]: [Announcement] 清理了   鹤嘴锄(pickaxe)   4   1   3
+[05:22:00]: [Announcement] 清理了   长矛(spear)   4   1   3
+[05:22:00]: [Announcement] 清理了   鸟粪(guano)   30   29   1
+[05:22:00]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   9   7   2
+[05:22:00]: [Announcement] 清理了   李子布丁(winter_food6)   5   3   2
+[05:22:00]: [Announcement] 清理了   小姜饼(winter_food1)   5   3   2
+[05:22:00]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   4   2   2
+[05:22:00]: [Announcement] 清理了   石头(rocks)   84   34   50
+[05:22:00]: [Announcement] 清理了   MISSING NAME(flies)   26   16   10
+[05:22:00]: [Announcement] 清理了   燧石(flint)   96   46   50
+[05:22:00]: [Announcement] 清理了   蜘蛛丝(silk)   15   5   10
+[05:22:00]: [Announcement] 清理了   蜘蛛腺(spidergland)   16   6   10
+[05:22:00]: [Announcement] 清理了   腐烂物(spoiled_food)   8   6   2
+[05:22:00]: [Announcement] 清理了   多枝树(twiggytree)   161   11   150
+[05:22:00]: [Announcement] 清理了   树枝(twigs)   53   3   50
+[05:22:00]: [Announcement] 清理了   美味的蛋酒(winter_food9)   4   2   2
+[05:22:00]: [Announcement] 清理了   热可可(winter_food8)   3   1   2
+[05:22:00]: [Announcement] 清理了   苹果酒(winter_food7)   5   3   2
+[05:22:00]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   3   1   2
+[05:22:00]: [Announcement] 清理了   糖曲奇饼(winter_food2)   7   5   2
+[05:22:00]: [Announcement] 清理了   石虾(rocky)   23   3   20
+[05:22:00]: [Announcement] 清理了   硝石(nitre)   63   13   50
+[05:22:00]: [Announcement] 清理了   粪肥(poop)   17   12   5
+[05:22:00]: [Announcement] 清理了   铲子(shovel)   4   1   3
+[05:22:00]: [Announcement] 清理了   斧头(axe)   4   1   3
+[05:22:04]: [Announcement] 本房间将于 5 秒后清理！
+[05:22:09]: [Announcement] 清理中...
+[05:22:09]: [Announcement] 清理了   石化树(rock_petrified_tree)   155   5   150
+[05:22:09]: [Announcement] 清理了   鸟粪(guano)   3   2   1
+[05:22:09]: [Announcement] 清理了   骷髅(skeleton_player)   21   1   20
+[05:22:09]: [Announcement] 清理了   采下的草(cutgrass)   51   1   50
+[05:22:09]: [Announcement] 清理了   蜜蜂(bee)   19   9   10
+[05:22:09]: [Announcement] 清理了   MISSING NAME(flies)   18   8   10
+[05:22:09]: [Announcement] 清理了   燧石(flint)   76   26   50
+[05:22:09]: [Announcement] 清理了   种子(seeds)   9   6   3
+[05:22:09]: [Announcement] 清理了   变质的小鱼块(spoiled_fish_small)   3   1   2
+[05:22:09]: [Announcement] 清理了   腐烂物(spoiled_food)   12   10   2
+[05:22:09]: [Announcement] 清理了   多枝树(twiggytree)   395   245   150
+[05:22:09]: [Announcement] 清理了   树枝(twigs)   80   30   50
+[05:22:09]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   15   5   10
+[05:22:09]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   3   1   2
+[05:22:09]: [Announcement] 清理了   粪肥(poop)   22   17   5
+[05:22:09]: [Announcement] 清理了   MISSING NAME(burntground)   133   128   5
+[05:22:09]: [Announcement] 清理了   斧头(axe)   4   1   3
+[05:22:09]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   205   55   150
+[05:44:36]: [Death Announcement] 吴茂进 死于： 守护者暗影触手。他变成了可怕的鬼魂！
+[05:51:40]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[05:55:11]: [Leave Announcement] 吴茂进
+[06:00:39]: [Join Announcement] 吴茂进
+[06:11:44]: [Skin Announcement] 巴巴爸222 legs_wortox_original
+[06:11:57]: [Skin Announcement] 吴茂进 legs_skirt_button_white_ivory
+[06:15:01]: [Vote Announcement] rollback passed
+[07:20:37]: [Skin Announcement] 巴巴爸222 legs_waxwell_victorian
+[07:20:42]: [Skin Announcement] 吴茂进 hand_drivergloves_grey_dark
+[07:38:08]: [Leave Announcement] 吴茂进
+[07:41:35]: [Join Announcement] 吴茂进
+[08:15:29]: [Announcement] 本房间将于 5 秒后清理！
+[08:15:34]: [Announcement] 清理中...
+[08:15:34]: [Announcement] 清理了   蜘蛛(spider)   11   1   10
+[08:15:34]: [Announcement] 清理了   鸟粪(guano)   3   2   1
+[08:15:34]: [Announcement] 清理了   李子布丁(winter_food6)   3   1   2
+[08:15:34]: [Announcement] 清理了   黑色羽毛(feather_crow)   4   2   2
+[08:15:34]: [Announcement] 清理了   拐杖糖(winter_food3)   3   1   2
+[08:15:34]: [Announcement] 清理了   MISSING NAME(flies)   27   17   10
+[08:15:34]: [Announcement] 清理了   燧石(flint)   84   34   50
+[08:15:34]: [Announcement] 清理了   腐烂物(spoiled_food)   4   2   2
+[08:15:34]: [Announcement] 清理了   多枝树(twiggytree)   395   245   150
+[08:15:34]: [Announcement] 清理了   树枝(twigs)   76   26   50
+[08:15:34]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   13   3   10
+[08:15:34]: [Announcement] 清理了   火炬(torch)   4   1   3
+[08:15:34]: [Announcement] 清理了   粪肥(poop)   20   15   5
+[08:15:34]: [Announcement] 清理了   MISSING NAME(burntground)   312   307   5
+[08:15:34]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   227   77   150
+[08:15:40]: [Announcement] 本房间将于 5 秒后清理！
+[08:15:45]: [Announcement] 清理中...
+[08:15:45]: [Announcement] 清理了   鹤嘴锄(pickaxe)   5   2   3
+[08:15:45]: [Announcement] 清理了   鸟粪(guano)   29   28   1
+[08:15:45]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   6   4   2
+[08:15:45]: [Announcement] 清理了   李子布丁(winter_food6)   8   6   2
+[08:15:45]: [Announcement] 清理了   小姜饼(winter_food1)   7   5   2
+[08:15:45]: [Announcement] 清理了   锤子(hammer)   6   3   3
+[08:15:45]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   7   5   2
+[08:15:45]: [Announcement] 清理了   石头(rocks)   71   21   50
+[08:15:45]: [Announcement] 清理了   拐杖糖(winter_food3)   8   6   2
+[08:15:45]: [Announcement] 清理了   MISSING NAME(flies)   37   27   10
+[08:15:45]: [Announcement] 清理了   燧石(flint)   71   21   50
+[08:15:45]: [Announcement] 清理了   蜘蛛丝(silk)   17   7   10
+[08:15:45]: [Announcement] 清理了   啜食者皮(slurper_pelt)   3   1   2
+[08:15:45]: [Announcement] 清理了   蜘蛛腺(spidergland)   13   3   10
+[08:15:45]: [Announcement] 清理了   腐烂物(spoiled_food)   9   7   2
+[08:15:45]: [Announcement] 清理了   多枝树(twiggytree)   168   18   150
+[08:15:45]: [Announcement] 清理了   树枝(twigs)   51   1   50
+[08:15:45]: [Announcement] 清理了   美味的蛋酒(winter_food9)   4   2   2
+[08:15:45]: [Announcement] 清理了   热可可(winter_food8)   7   5   2
+[08:15:45]: [Announcement] 清理了   苹果酒(winter_food7)   5   3   2
+[08:15:45]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   7   5   2
+[08:15:45]: [Announcement] 清理了   糖曲奇饼(winter_food2)   7   5   2
+[08:15:45]: [Announcement] 清理了   石虾(rocky)   22   2   20
+[08:15:45]: [Announcement] 清理了   硝石(nitre)   53   3   50
+[08:15:45]: [Announcement] 清理了   粪肥(poop)   11   6   5
+[08:15:45]: [Announcement] 清理了   铲子(shovel)   4   1   3
+[08:15:45]: [Announcement] 清理了   烂电线(trinket_6)   6   4   2
+[08:26:48]: [Death Announcement] 巴巴爸222 死于： 梦魇疯猪。他变成了可怕的鬼魂！
+[08:29:53]: [Leave Announcement] 吴茂进
+[08:29:56]: [Leave Announcement] 巴巴爸222

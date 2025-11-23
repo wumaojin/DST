@@ -1,0 +1,5 @@
+[00:04:47]: [Join Announcement] 巴巴爸222
+[00:05:07]: [Join Announcement] jmw
+[00:14:52]: [Vote Announcement] rollback passed
+[00:15:19]: [Death Announcement] jmw 死于： 火。他变成了可怕的鬼魂！
+[00:24:10]: [Vote Announcement] rollback passed

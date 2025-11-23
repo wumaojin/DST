@@ -1,0 +1,41 @@
+[00:02:52]: [Join Announcement] jmw
+[00:03:32]: [Vote Announcement] regenerate passed
+[00:08:16]: [Join Announcement] 巴巴爸222
+[00:46:57]: [Join Announcement] 大红薯伍块柒
+[00:47:04]: [Kick Announcement] 大红薯伍块柒
+[00:47:41]: [Skin Announcement] jmw feet_ankleboot_brown_beaver
+[00:48:07]: [Skin Announcement] 巴巴爸222 feet_swimflippers_black_scribble
+[01:40:57]: [Join Announcement] 211245098
+[01:41:08]: [Kick Announcement] 211245098
+[01:59:43]: [Skin Announcement] 巴巴爸222 legs_winona_gladiator
+[02:02:51]: [Skin Announcement] jmw body_flannel_purple_grape
+[02:04:23]: [Vote Announcement] rollback passed
+[03:00:24]: [Skin Announcement] 巴巴爸222 body_flannel_purple_grape
+[03:08:25]: [Skin Announcement] jmw body_trimmed_blouse_white_pure
+[03:55:51]: [Death Announcement] 巴巴爸222 死于： 鳄狗。她变成了可怕的鬼魂！
+[03:56:15]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:05:36]: [Announcement] 本房间将于 5 秒后清理！
+[04:05:41]: [Announcement] 清理中...
+[04:05:50]: [Announcement] 本房间将于 5 秒后清理！
+[04:05:55]: [Announcement] 清理中...
+[04:05:55]: [Announcement] 清理了   鹤嘴锄(pickaxe)   4   1   3
+[04:05:55]: [Announcement] 清理了   石头(rocks)   79   29   50
+[04:05:55]: [Announcement] 清理了   MISSING NAME(flies)   17   7   10
+[04:05:55]: [Announcement] 清理了   燧石(flint)   56   6   50
+[04:05:55]: [Announcement] 清理了   种子(seeds)   62   59   3
+[04:05:55]: [Announcement] 清理了   变质的小鱼块(spoiled_fish_small)   14   12   2
+[04:05:55]: [Announcement] 清理了   粪肥(poop)   47   42   5
+[04:13:29]: [Death Announcement] 巴巴爸222 死于： 豹卷风。她变成了可怕的鬼魂！
+[04:14:12]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:14:17]: [Death Announcement] 巴巴爸222 死于： 豹卷风。她变成了可怕的鬼魂！
+[04:14:24]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:14:26]: [Death Announcement] jmw 死于： 豹卷风。他变成了可怕的鬼魂！
+[04:14:29]: [Death Announcement] 巴巴爸222 死于： 豹卷风。她变成了可怕的鬼魂！
+[04:14:32]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:14:33]: [Vote Announcement] rollback passed
+[04:15:49]: [Vote Announcement] rollback passed
+[04:16:30]: [Join Announcement] 巴巴爸222
+[04:23:04]: [Death Announcement] 巴巴爸222 死于： 豹卷风。她变成了可怕的鬼魂！
+[04:27:27]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:29:57]: [Leave Announcement] jmw
+[04:29:59]: [Leave Announcement] 巴巴爸222

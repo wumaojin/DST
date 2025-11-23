@@ -1,0 +1,2608 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 70%
+	Available Physical Memory: 4809m/16235m
+	Available Page File: 8398m/22891m
+	Available Virtual Memory: 4008m/4095m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 14m
+	Working Set Size: 14m
+	Quota Peak Page Pool Usage: 164k
+	Quota Page Pool Usage: 164k
+	Quota Peak Non Paged Pool Usage:15k
+	Quota Non Paged Pool Usage: 15k
+	Page File Usage: 3m
+	Peak Page File Usage: 3m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/Cluster_1/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 665003
+[00:00:00]: Current time: Thu May 29 12:45:05 2025
+
+[00:00:00]: Don't Starve Together: 665003 WIN32
+[00:00:00]: Build Date: 10186
+[00:00:00]: Mode: 32-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -cluster Cluster_1 -console -shard Master 
+[00:00:00]: [WARNING] -console has been deprecated: Use the [MISC] / console_enabled setting instead.
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (23704)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:3.88
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:01]: [Steam] SteamGameServer_Init success
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Authorized application E:\SteamLibrary\steamapps\common\Don't Starve Together Dedicated Server\bin\dontstarve_dedicated_server_nullrenderer.exe is enabled in the firewall.
+[00:00:01]: WindowsFirewall - Application already authorized
+[00:00:01]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/Cluster_1/blocklist.txt (Failure)
+[00:00:01]: THREAD - started 'StreamInput' (24016)
+[00:00:01]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/Cluster_1/adminlist.txt (Failure)
+[00:00:01]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/Cluster_1/whitelist.txt (Failure)
+[00:00:01]: Token retrieved from: APP:Klei//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:01]: Token retrieved from: APP:Klei//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版 Insider Preview
+    version                   10.0.26200
+    architecture              64 位
+    platformSpecific          SP 0.0
+  CPU                       
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    clockSpeed                2688
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverDate                20231206000000.000000-000
+    megsOfRam                 4095
+    refreshRate               165
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    driverVersion             31.0.15.4633
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x32
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:06]:   taskgrouplist:	default	联机版	
+[00:00:06]:   taskgrouplist:	classic	经典	
+[00:00:06]:   taskgrouplist:	cave_default	地下	
+[00:00:06]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:06]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:06]: Running main.lua
+	
+[00:00:06]: could not load modsettings: ../mods/modsettings.lua	
+[00:00:06]: Warning: You may want to try reinstalling the game if you need access to forcing mods on.	
+[00:00:06]: loaded modindex	
+[00:00:06]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:06]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:07]: SUCCESS: Loaded modoverrides.lua	
+[00:00:07]: modoverrides.lua enabling workshop-1207269058	
+[00:00:07]: modoverrides.lua enabling workshop-2512988342	
+[00:00:07]: modoverrides.lua enabling workshop-2510473186	
+[00:00:07]: modoverrides.lua enabling workshop-2764346098	
+[00:00:07]: modoverrides.lua enabling workshop-661253977	
+[00:00:07]: modoverrides.lua enabling workshop-3044756151	
+[00:00:07]: modoverrides.lua enabling workshop-2287303119	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1207269058	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:00:07]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:00:07]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:00:07]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:00:07]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:00:07]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:00:07]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:00:07]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:07]: Could not load mod_config_data/modconfiguration_workshop-661253977_CLIENT	
+[00:00:07]: Loading mod: workshop-661253977 Version: (No modinfo.lua, using defaults... )	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[00:00:07]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[00:00:07]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[00:00:07]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[00:00:07]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[00:00:07]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[00:00:07]: Overriding mod workshop-2512988342's option null with value 0	
+[00:00:07]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:07]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:07]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:07]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:07]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:07]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:07]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:07]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:07]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:07]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:07]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:07]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:07]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:07]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:07]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:07]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:07]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:07]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:07]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:07]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:07]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:07]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:07]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:07]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:07]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:07]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:07]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:07]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:07]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:07]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:07]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:07]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:07]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:07]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:07]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:07]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:07]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:07]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:07]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:07]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:07]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:07]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[00:00:07]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:07]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:07]: Overriding mod workshop-2287303119's option chestR with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option food_style with value 0	
+[00:00:07]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[00:00:07]: Overriding mod workshop-2287303119's option food_order with value 0	
+[00:00:07]: Overriding mod workshop-2287303119's option chestG with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option Show_range with value false	
+[00:00:07]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[00:00:07]: Overriding mod workshop-2287303119's option T_crop with value true	
+[00:00:07]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[00:00:07]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[00:00:07]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[00:00:07]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[00:00:07]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[00:00:07]: Overriding mod workshop-2287303119's option chestB with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[00:00:07]: Overriding mod workshop-2287303119's option lang with value auto	
+[00:00:07]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[00:00:07]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:00:07]: ShowMe version:	0.59.9.7	
+[00:00:07]: show_food_units	-1	-1	-1	
+[00:00:07]: show_uses	-1	-1	-1	
+[00:00:07]: Detected language for ShowMe: 	auto	zh	
+[00:00:07]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:07]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:07]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:07]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:07]: Mod: workshop-661253977	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-661253977	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-661253977	Loading modmain.lua	
+[00:00:07]: Mod: workshop-661253977	  Mod had no modmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:00:07]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:07]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:07]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:07]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:07]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:07]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:07]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:07]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:07]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:07]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:10]: LOADING LUA SUCCESS
+[00:00:10]: Registering Server mod namespace "workshop-1207269058"
+[00:00:10]: Registering Server mod namespace "showmeshint"
+[00:00:10]: Registering Server mod namespace "buffmanager"
+[00:00:10]: Registering Server mod namespace "showme"
+[00:00:10]: PlayerDeaths could not load morgue	
+[00:00:10]: PlayerHistory could not load player_history	
+[00:00:10]: ServerPreferences could not load server_preferences	
+[00:00:10]: ConsoleScreenSettings could not load consolescreen	
+[00:00:10]: bloom_enabled	true	
+[00:00:10]: OnFilesLoaded()	
+[00:00:10]: OnUpdatePurchaseStateComplete	
+[00:00:10]: Klump load on boot started.	
+[00:00:10]: Klump files loaded: 	0	
+[00:00:13]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:00:13]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:00:13]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-661253977	Registering prefabs	
+[00:00:13]: Mod: workshop-661253977	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:00:13]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:13]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:00:13]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:13]: 	Load FE	
+[00:00:16]: 	Load FE: done	
+[00:00:16]: THREAD - started 'FilesExistAsyncThread' (24408)
+[00:00:16]: FilesExistAsyncThread started (26082 files)...
+[00:00:16]: Check for write access: TRUE
+[00:00:16]: Check for read access: TRUE
+[00:00:16]: Available disk space for save files: 11406 MB
+[00:00:16]: ModIndex: Load sequence finished successfully.	
+[00:00:16]: Reset() returning
+[00:00:18]: [200] Account Communication Success (6)
+[00:00:18]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/Cluster_1/Master/save/cached_userid
+[00:00:18]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:00:18]: Starting Dedicated Server Game	
+[00:00:18]: Network tick rate: U=15(2), D=0
+[00:00:19]: About to start a server with the following settings:
+[00:00:19]:   Dedicated: true
+[00:00:19]:   Online: true
+[00:00:19]:   Passworded: true
+[00:00:19]:   ServerPort: 55432
+[00:00:19]:   SteamAuthPort: 8766
+[00:00:19]:   SteamMasterServerPort: 27016
+[00:00:19]:   ClanID: false
+[00:00:19]:   ClanOnly: false
+[00:00:19]:   ClanAdmin: false
+[00:00:19]:   LanOnly: false
+[00:00:19]:   FriendsOnly: false
+[00:00:19]:   EnableAutosaver: true
+[00:00:19]:   EncodeUserPath: true
+[00:00:19]:   PVP: false
+[00:00:19]:   MaxPlayers: 3
+[00:00:19]:   GameMode: survival
+[00:00:19]:   OverridenDNS: 
+[00:00:19]:   PauseWhenEmpty: true
+[00:00:19]:   IdleTimeout: 1800s
+[00:00:19]:   VoteEnabled: true
+[00:00:19]:   InternetBroadcasting: true
+[00:00:19]: [Warning] Could not confirm port 55432 is open in the firewall. 
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:19]: Could not load mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:19]: Online Server Started on port: 55432
+[00:00:19]: SUCCESS: Loaded modoverrides.lua	
+[00:00:19]: Found a level data override file with these contents:	
+[00:00:19]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:19]: 	K: 	hideminimap	 V: 	false	
+[00:00:19]: 	K: 	id	 V: 	ENDLESS	
+[00:00:19]: 	K: 	location	 V: 	forest	
+[00:00:19]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:19]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:19]: 	K: 	name	 V: 	无尽	
+[00:00:19]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:19]: 	K: 	override_level_string	 V: 	false	
+[00:00:19]: 	K: 	overrides	 V: 	table: 0A5C7D88	
+[00:00:19]: 		K: 	alternatehunt	 V: 	default	
+[00:00:19]: 		K: 	angrybees	 V: 	default	
+[00:00:19]: 		K: 	antliontribute	 V: 	default	
+[00:00:19]: 		K: 	autumn	 V: 	default	
+[00:00:19]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:19]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:19]: 		K: 	bats_setting	 V: 	default	
+[00:00:19]: 		K: 	bearger	 V: 	default	
+[00:00:19]: 		K: 	beefalo	 V: 	default	
+[00:00:19]: 		K: 	beefaloheat	 V: 	default	
+[00:00:19]: 		K: 	beequeen	 V: 	default	
+[00:00:19]: 		K: 	bees	 V: 	default	
+[00:00:19]: 		K: 	bees_setting	 V: 	default	
+[00:00:19]: 		K: 	berrybush	 V: 	default	
+[00:00:19]: 		K: 	birds	 V: 	default	
+[00:00:19]: 		K: 	boons	 V: 	default	
+[00:00:19]: 		K: 	branching	 V: 	default	
+[00:00:19]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:19]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:19]: 		K: 	butterfly	 V: 	default	
+[00:00:19]: 		K: 	buzzard	 V: 	default	
+[00:00:19]: 		K: 	cactus	 V: 	default	
+[00:00:19]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:19]: 		K: 	carrot	 V: 	default	
+[00:00:19]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:19]: 		K: 	catcoon	 V: 	default	
+[00:00:19]: 		K: 	catcoons	 V: 	default	
+[00:00:19]: 		K: 	chess	 V: 	default	
+[00:00:19]: 		K: 	cookiecutters	 V: 	default	
+[00:00:19]: 		K: 	crabking	 V: 	default	
+[00:00:19]: 		K: 	crow_carnival	 V: 	enabled	
+[00:00:19]: 		K: 	darkness	 V: 	default	
+[00:00:19]: 		K: 	day	 V: 	default	
+[00:00:19]: 		K: 	daywalker2	 V: 	default	
+[00:00:19]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:19]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:19]: 		K: 	deerclops	 V: 	default	
+[00:00:19]: 		K: 	dragonfly	 V: 	default	
+[00:00:19]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:19]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:19]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:19]: 		K: 	eyeofterror	 V: 	default	
+[00:00:19]: 		K: 	fishschools	 V: 	default	
+[00:00:19]: 		K: 	flint	 V: 	default	
+[00:00:19]: 		K: 	flowers	 V: 	default	
+[00:00:19]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:19]: 		K: 	frograin	 V: 	default	
+[00:00:19]: 		K: 	frogs	 V: 	default	
+[00:00:19]: 		K: 	fruitfly	 V: 	default	
+[00:00:19]: 		K: 	ghostenabled	 V: 	always	
+[00:00:19]: 		K: 	ghostsanitydrain	 V: 	always	
+[00:00:19]: 		K: 	gnarwail	 V: 	default	
+[00:00:19]: 		K: 	goosemoose	 V: 	default	
+[00:00:19]: 		K: 	grass	 V: 	default	
+[00:00:19]: 		K: 	grassgekkos	 V: 	default	
+[00:00:19]: 		K: 	hallowed_nights	 V: 	enabled	
+[00:00:19]: 		K: 	has_ocean	 V: 	true	
+[00:00:19]: 		K: 	healthpenalty	 V: 	always	
+[00:00:19]: 		K: 	hound_mounds	 V: 	default	
+[00:00:19]: 		K: 	houndmound	 V: 	default	
+[00:00:19]: 		K: 	hounds	 V: 	default	
+[00:00:19]: 		K: 	hunger	 V: 	default	
+[00:00:19]: 		K: 	hunt	 V: 	default	
+[00:00:19]: 		K: 	junkyard	 V: 	default	
+[00:00:19]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:19]: 		K: 	klaus	 V: 	default	
+[00:00:19]: 		K: 	krampus	 V: 	default	
+[00:00:19]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:19]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:19]: 		K: 	liefs	 V: 	default	
+[00:00:19]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:19]: 		K: 	lightning	 V: 	default	
+[00:00:19]: 		K: 	lightninggoat	 V: 	default	
+[00:00:19]: 		K: 	loop	 V: 	default	
+[00:00:19]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:19]: 		K: 	lureplants	 V: 	default	
+[00:00:19]: 		K: 	malbatross	 V: 	default	
+[00:00:19]: 		K: 	marshbush	 V: 	default	
+[00:00:19]: 		K: 	merm	 V: 	default	
+[00:00:19]: 		K: 	merms	 V: 	default	
+[00:00:19]: 		K: 	meteorshowers	 V: 	default	
+[00:00:19]: 		K: 	meteorspawner	 V: 	default	
+[00:00:19]: 		K: 	moles	 V: 	default	
+[00:00:19]: 		K: 	moles_setting	 V: 	default	
+[00:00:19]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:19]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:19]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:19]: 		K: 	moon_carrot	 V: 	default	
+[00:00:19]: 		K: 	moon_fissure	 V: 	default	
+[00:00:19]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:19]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:19]: 		K: 	moon_rock	 V: 	default	
+[00:00:19]: 		K: 	moon_sapling	 V: 	default	
+[00:00:19]: 		K: 	moon_spider	 V: 	default	
+[00:00:19]: 		K: 	moon_spiders	 V: 	default	
+[00:00:19]: 		K: 	moon_starfish	 V: 	default	
+[00:00:19]: 		K: 	moon_tree	 V: 	default	
+[00:00:19]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:19]: 		K: 	mosquitos	 V: 	default	
+[00:00:19]: 		K: 	mushroom	 V: 	default	
+[00:00:19]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:19]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:19]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:19]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:19]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:19]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:19]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:19]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:19]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:19]: 		K: 	otters_setting	 V: 	default	
+[00:00:19]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:19]: 		K: 	palmconetree	 V: 	default	
+[00:00:19]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:19]: 		K: 	penguins	 V: 	default	
+[00:00:19]: 		K: 	penguins_moon	 V: 	default	
+[00:00:19]: 		K: 	perd	 V: 	default	
+[00:00:19]: 		K: 	petrification	 V: 	default	
+[00:00:19]: 		K: 	pigs	 V: 	default	
+[00:00:19]: 		K: 	pigs_setting	 V: 	default	
+[00:00:19]: 		K: 	pirateraids	 V: 	default	
+[00:00:19]: 		K: 	ponds	 V: 	default	
+[00:00:19]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:19]: 		K: 	portalresurection	 V: 	always	
+[00:00:19]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:19]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:19]: 		K: 	rabbits	 V: 	default	
+[00:00:19]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:19]: 		K: 	reeds	 V: 	default	
+[00:00:19]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:19]: 		K: 	regrowth	 V: 	default	
+[00:00:19]: 		K: 	resettime	 V: 	none	
+[00:00:19]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:19]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:19]: 		K: 	roads	 V: 	default	
+[00:00:19]: 		K: 	rock	 V: 	default	
+[00:00:19]: 		K: 	rock_ice	 V: 	default	
+[00:00:19]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:19]: 		K: 	sapling	 V: 	default	
+[00:00:19]: 		K: 	season_start	 V: 	default	
+[00:00:19]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:19]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:19]: 		K: 	sharkboi	 V: 	default	
+[00:00:19]: 		K: 	sharks	 V: 	default	
+[00:00:19]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:19]: 		K: 	spawnprotection	 V: 	default	
+[00:00:19]: 		K: 	specialevent	 V: 	default	
+[00:00:19]: 		K: 	spider_warriors	 V: 	default	
+[00:00:19]: 		K: 	spiderqueen	 V: 	default	
+[00:00:19]: 		K: 	spiders	 V: 	default	
+[00:00:19]: 		K: 	spiders_setting	 V: 	default	
+[00:00:19]: 		K: 	spring	 V: 	default	
+[00:00:19]: 		K: 	squid	 V: 	default	
+[00:00:19]: 		K: 	stageplays	 V: 	default	
+[00:00:19]: 		K: 	start_location	 V: 	default	
+[00:00:19]: 		K: 	summer	 V: 	default	
+[00:00:19]: 		K: 	summerhounds	 V: 	default	
+[00:00:19]: 		K: 	tallbirds	 V: 	default	
+[00:00:19]: 		K: 	task_set	 V: 	default	
+[00:00:19]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:19]: 		K: 	tentacles	 V: 	default	
+[00:00:19]: 		K: 	terrariumchest	 V: 	default	
+[00:00:19]: 		K: 	touchstone	 V: 	default	
+[00:00:19]: 		K: 	trees	 V: 	default	
+[00:00:19]: 		K: 	tumbleweed	 V: 	default	
+[00:00:19]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:19]: 		K: 	walrus	 V: 	default	
+[00:00:19]: 		K: 	walrus_setting	 V: 	default	
+[00:00:19]: 		K: 	wasps	 V: 	default	
+[00:00:19]: 		K: 	weather	 V: 	default	
+[00:00:19]: 		K: 	wildfires	 V: 	default	
+[00:00:19]: 		K: 	winter	 V: 	default	
+[00:00:19]: 		K: 	winterhounds	 V: 	default	
+[00:00:19]: 		K: 	winters_feast	 V: 	enabled	
+[00:00:19]: 		K: 	wobsters	 V: 	default	
+[00:00:19]: 		K: 	world_size	 V: 	default	
+[00:00:19]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:19]: 		K: 	year_of_the_beefalo	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_bunnyman	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_carrat	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_catcoon	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_dragonfly	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_gobbler	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_pig	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_snake	 V: 	enabled	
+[00:00:19]: 		K: 	year_of_the_varg	 V: 	enabled	
+[00:00:19]: 	K: 	playstyle	 V: 	endless	
+[00:00:19]: 	K: 	random_set_pieces	 V: 	table: 0A5C7DB0	
+[00:00:19]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:19]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:19]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:19]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:19]: 		K: 	5	 V: 	Chessy_1	
+[00:00:19]: 		K: 	6	 V: 	Chessy_2	
+[00:00:19]: 		K: 	7	 V: 	Chessy_3	
+[00:00:19]: 		K: 	8	 V: 	Chessy_4	
+[00:00:19]: 		K: 	9	 V: 	Chessy_5	
+[00:00:19]: 		K: 	10	 V: 	Chessy_6	
+[00:00:19]: 		K: 	11	 V: 	Maxwell1	
+[00:00:19]: 		K: 	12	 V: 	Maxwell2	
+[00:00:19]: 		K: 	13	 V: 	Maxwell3	
+[00:00:19]: 		K: 	14	 V: 	Maxwell4	
+[00:00:19]: 		K: 	15	 V: 	Maxwell6	
+[00:00:19]: 		K: 	16	 V: 	Maxwell7	
+[00:00:19]: 		K: 	17	 V: 	Warzone_1	
+[00:00:19]: 		K: 	18	 V: 	Warzone_2	
+[00:00:19]: 		K: 	19	 V: 	Warzone_3	
+[00:00:19]: 	K: 	required_prefabs	 V: 	table: 0A5C7DD8	
+[00:00:19]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:19]: 	K: 	required_setpieces	 V: 	table: 0A5BDF18	
+[00:00:19]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:19]: 		K: 	2	 V: 	Maxwell5	
+[00:00:19]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:19]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:19]: 	K: 	settings_name	 V: 	无尽	
+[00:00:19]: 	K: 	substitutes	 V: 	table: 0A5BDD38	
+[00:00:19]: 	K: 	version	 V: 	4	
+[00:00:19]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:19]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:19]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:19]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:19]: Overwriting savedata with level data file.	
+[00:00:19]: Not applying world gen overrides.	
+[00:00:19]: Collecting garbage...
+[00:00:19]: lua_gc took 0.09 seconds
+[00:00:19]: ~ShardLuaProxy()
+[00:00:19]: ~cEventLeaderboardProxy()
+[00:00:19]: ~ItemServerLuaProxy()
+[00:00:19]: ~InventoryLuaProxy()
+[00:00:19]: ~NetworkLuaProxy()
+[00:00:19]: ~SimLuaProxy()
+[00:00:19]: FilesExistAsyncThread aborted.
+[00:00:19]: ... FilesExistAsyncThread complete
+[00:00:19]: lua_close took 0.14 seconds
+[00:00:19]: ReleaseAll
+[00:00:19]: ReleaseAll Finished
+[00:00:19]: cGame::StartPlaying
+[00:00:19]: AppVersion::GetArchitecture() x32
+[00:00:19]: LOADING LUA
+[00:00:19]: DoLuaFile scripts/main.lua
+[00:00:19]: DoLuaFile loading buffer scripts/main.lua
+[00:00:19]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:22]:   taskgrouplist:	default	联机版	
+[00:00:22]:   taskgrouplist:	classic	经典	
+[00:00:22]:   taskgrouplist:	cave_default	地下	
+[00:00:22]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:22]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:22]: Running main.lua
+	
+[00:00:22]: could not load modsettings: ../mods/modsettings.lua	
+[00:00:22]: Warning: You may want to try reinstalling the game if you need access to forcing mods on.	
+[00:00:22]: loaded modindex	
+[00:00:22]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:22]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:22]: SUCCESS: Loaded modoverrides.lua	
+[00:00:22]: modoverrides.lua enabling workshop-1207269058	
+[00:00:22]: modoverrides.lua enabling workshop-2512988342	
+[00:00:22]: modoverrides.lua enabling workshop-2510473186	
+[00:00:22]: modoverrides.lua enabling workshop-2764346098	
+[00:00:22]: modoverrides.lua enabling workshop-661253977	
+[00:00:22]: modoverrides.lua enabling workshop-3044756151	
+[00:00:22]: modoverrides.lua enabling workshop-2287303119	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1207269058	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:00:22]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:22]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:22]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:22]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:22]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:22]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:22]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:22]: Could not load mod_config_data/modconfiguration_workshop-661253977	
+[00:00:22]: Loading mod: workshop-661253977 Version: (No modinfo.lua, using defaults... )	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[00:00:22]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[00:00:22]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[00:00:22]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[00:00:22]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[00:00:22]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[00:00:22]: Overriding mod workshop-2512988342's option null with value 0	
+[00:00:22]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:22]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:22]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:22]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:22]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:22]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:22]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:22]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:22]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:22]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:22]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:22]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:22]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:22]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:22]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:22]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:22]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:22]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:22]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:22]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:22]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:22]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:22]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:22]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:22]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:22]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:22]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:22]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:22]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:22]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:22]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:22]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:22]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:22]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:22]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:22]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:22]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:22]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:22]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:22]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:22]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:22]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[00:00:22]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:22]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:22]: Overriding mod workshop-2287303119's option chestR with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option food_style with value 0	
+[00:00:22]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[00:00:22]: Overriding mod workshop-2287303119's option food_order with value 0	
+[00:00:22]: Overriding mod workshop-2287303119's option chestG with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option Show_range with value false	
+[00:00:22]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[00:00:22]: Overriding mod workshop-2287303119's option T_crop with value true	
+[00:00:22]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[00:00:22]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[00:00:22]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[00:00:22]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[00:00:22]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[00:00:22]: Overriding mod workshop-2287303119's option chestB with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[00:00:22]: Overriding mod workshop-2287303119's option lang with value auto	
+[00:00:22]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[00:00:22]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:00:22]: ShowMe version:	0.59.9.7	
+[00:00:22]: show_food_units	-1	-1	-1	
+[00:00:22]: show_uses	-1	-1	-1	
+[00:00:22]: Detected language for ShowMe: 	auto	zh	
+[00:00:22]: SHOW_ME ERROR: real_name of a mod is nil,	workshop-661253977	
+[00:00:22]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:22]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:22]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:22]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:22]: Mod: workshop-661253977	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-661253977	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-661253977	Loading modmain.lua	
+[00:00:22]: Mod: workshop-661253977	  Mod had no modmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:00:22]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:22]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:22]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:22]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:22]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:22]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:22]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:22]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:22]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:22]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:22]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:22]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:28]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:28]: LOADING LUA SUCCESS
+[00:00:28]: Registering Server mod namespace "workshop-1207269058"
+[00:00:28]: Registering Server mod namespace "showmeshint"
+[00:00:28]: Registering Server mod namespace "buffmanager"
+[00:00:28]: Registering Server mod namespace "showme"
+[00:00:28]: PlayerDeaths could not load morgue	
+[00:00:28]: PlayerHistory could not load player_history	
+[00:00:28]: ServerPreferences could not load server_preferences	
+[00:00:28]: ConsoleScreenSettings could not load consolescreen	
+[00:00:28]: bloom_enabled	true	
+[00:00:28]: OnFilesLoaded()	
+[00:00:28]: OnUpdatePurchaseStateComplete	
+[00:00:28]: Loading world: session/56225840A109203A/0000000960	
+[00:00:28]: Save file is at version 5.155	
+[00:00:28]: Klump load on boot started.	
+[00:00:28]: Klump files loaded: 	0	
+[00:00:29]: 	Unload FE	
+[00:00:29]: 	Unload FE done	
+[00:01:10]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:01:10]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:01:10]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-661253977	Registering prefabs	
+[00:01:10]: Mod: workshop-661253977	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:01:10]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:01:10]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:01:10]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:01:10]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:01:10]: 	LOAD BE	
+[00:01:24]: 	LOAD BE: done	
+[00:01:24]: Begin Session: 56225840A109203A
+[00:01:24]: saving to server_temp/server_save	
+[00:01:24]: Adding extra World Event: hallowed_nights	
+[00:01:24]: Adding extra World Event: crow_carnival	
+[00:01:24]: Adding extra World Event: year_of_the_snake	
+[00:01:24]: Adding extra World Event: year_of_the_carrat	
+[00:01:24]: Adding extra World Event: year_of_the_pig	
+[00:01:24]: Adding extra World Event: year_of_the_gobbler	
+[00:01:24]: Adding extra World Event: year_of_the_dragonfly	
+[00:01:24]: Adding extra World Event: year_of_the_beefalo	
+[00:01:24]: Adding extra World Event: year_of_the_varg	
+[00:01:24]: Adding extra World Event: winters_feast	
+[00:01:24]: Adding extra World Event: year_of_the_bunnyman	
+[00:01:24]: Adding extra World Event: year_of_the_catcoon	
+[00:01:24]: OVERRIDE: setting	healthpenalty	to	always	
+[00:01:24]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:01:24]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:01:24]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:01:24]: Loading 19 new character(s)	
+[00:01:25]: Total 19 character(s) loaded	
+[00:01:26]: Loading Nav Grid	
+[00:01:26]: World generated on build 639083 with save version: 5.151, using seed: 81002338	
+[00:01:26]: setting 	summerlength	15	
+[00:01:26]: setting 	cavemoonphase	quarter	
+[00:01:26]: setting 	iscavefullmoon	false	
+[00:01:26]: setting 	isnightmaredawn	false	
+[00:01:26]: setting 	elapseddaysinseason	6	
+[00:01:26]: setting 	isfullmoon	false	
+[00:01:26]: setting 	moisture	1345.5667724609	
+[00:01:26]: setting 	springlength	20	
+[00:01:26]: setting 	islunarhailing	false	
+[00:01:26]: setting 	isnightmarewild	false	
+[00:01:26]: setting 	nightmaretimeinphase	0	
+[00:01:26]: setting 	precipitationrate	0	
+[00:01:26]: setting 	iswet	false	
+[00:01:26]: setting 	isnewmoon	false	
+[00:01:26]: setting 	israining	false	
+[00:01:26]: setting 	iswinter	false	
+[00:01:26]: setting 	isnightmarewarn	false	
+[00:01:26]: setting 	precipitation	none	
+[00:01:26]: setting 	iscavewaxingmoon	true	
+[00:01:26]: setting 	isacidraining	false	
+[00:01:26]: setting 	moonphase	quarter	
+[00:01:26]: setting 	remainingdaysinseason	9	
+[00:01:26]: setting 	temperature	92.209183033901	
+[00:01:26]: setting 	wetness	0	
+[00:01:26]: setting 	cycles	901	
+[00:01:26]: setting 	moistureceil	6885.0356445313	
+[00:01:26]: setting 	isday	true	
+[00:01:26]: setting 	winterlength	15	
+[00:01:26]: setting 	season	summer	
+[00:01:26]: setting 	iswaxingmoon	true	
+[00:01:26]: setting 	isalterawake	false	
+[00:01:26]: setting 	isnightmarecalm	false	
+[00:01:26]: setting 	isnight	false	
+[00:01:26]: setting 	isdusk	false	
+[00:01:26]: setting 	isspring	false	
+[00:01:26]: setting 	isautumn	false	
+[00:01:26]: setting 	iscaveday	true	
+[00:01:26]: setting 	lunarhaillevel	0	
+[00:01:26]: setting 	pop	0.08157166743109	
+[00:01:26]: setting 	snowlevel	0	
+[00:01:26]: setting 	issnowcovered	false	
+[00:01:26]: setting 	autumnlength	20	
+[00:01:26]: setting 	phase	day	
+[00:01:26]: setting 	nightmaretime	0	
+[00:01:26]: setting 	issnowing	false	
+[00:01:26]: setting 	iscavedusk	false	
+[00:01:26]: setting 	nightmarephase	none	
+[00:01:26]: setting 	timeinphase	0.01558486476089	
+[00:01:26]: setting 	seasonprogress	0.4	
+[00:01:26]: setting 	iscavenight	false	
+[00:01:26]: setting 	iscavenewmoon	false	
+[00:01:26]: setting 	issummer	true	
+[00:01:26]: setting 	cavephase	day	
+[00:01:26]: setting 	time	0.010714594523112	
+[00:01:26]: OVERRIDE: setting	ghostenabled	to	always	
+[00:01:26]: OVERRIDE: setting	resettime	to	none	
+[00:01:26]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:01:26]: OVERRIDE: setting	portalresurection	to	always	
+[00:01:26]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:01:26]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:01:32]: Could not find anim [idle_planted] in bank [ancienttree_gem]
+[00:01:36]: Reconstructing topology	
+[00:01:36]: 	...Sorting points	
+[00:01:36]: 	...Sorting edges	
+[00:01:36]: 	...Connecting nodes	
+[00:01:36]: 	...Validating connections	
+[00:01:36]: 	...Housekeeping	
+[00:01:36]: 	...Done!	
+[00:01:36]: 1 uploads added to server. From server_temp
+[00:01:36]: About to start a shard with these settings:
+[00:01:36]:   ShardName: [SHDMASTER]
+[00:01:36]:   ShardID: 1
+[00:01:36]:   ShardRole: MASTER
+[00:01:36]:   MasterHost: (null)
+[00:01:36]:   MasterBind: 127.0.0.1
+[00:01:36]:   MasterPort: 10888
+[00:01:36]: [Shard] Starting master server
+[00:01:36]: [Warning] Could not confirm port 10888 is open in the firewall. 
+[00:01:36]: [Shard] Shard server started on port: 10888
+[00:01:36]: Telling Client our new session identifier: 56225840A109203A
+[00:01:36]: Check for write access: TRUE
+[00:01:36]: Check for read access: TRUE
+[00:01:36]: Available disk space for save files: 11393 MB
+[00:01:36]: ModIndex: Load sequence finished successfully.	
+[00:01:36]: Reset() returning
+[00:01:37]: Validating portal[4] <-> 3152585260[4] (inactive)	
+[00:01:37]: Validating portal[7] <-> 3152585260[7] (inactive)	
+[00:01:37]: Validating portal[6] <-> 3152585260[6] (inactive)	
+[00:01:37]: Validating portal[2] <-> 3152585260[2] (inactive)	
+[00:01:37]: Validating portal[10] <-> 3152585260[10] (inactive)	
+[00:01:37]: Validating portal[8] <-> 3152585260[8] (inactive)	
+[00:01:37]: Validating portal[3] <-> 3152585260[3] (inactive)	
+[00:01:37]: Validating portal[5] <-> 3152585260[5] (inactive)	
+[00:01:37]: Validating portal[1] <-> 3152585260[1] (inactive)	
+[00:01:37]: Validating portal[9] <-> 3152585260[9] (inactive)	
+[00:01:38]: Sim paused
+[00:01:38]: Server registered via geo DNS in ap-southeast-1
+[00:01:39]: [Shard] Secondary shard Caves(3152585260) connected: [LAN] 127.0.0.1
+[00:01:39]: [Shard] Secondary Caves(3152585260) ready!
+[00:01:39]: World 3152585260 is now connected	
+[00:01:39]: [SyncWorldSettings] Sending master world option ghostsanitydrain = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[00:01:39]: Validating portal[4] <-> 3152585260[4] (active)	
+[00:01:39]: Validating portal[7] <-> 3152585260[7] (active)	
+[00:01:39]: Validating portal[6] <-> 3152585260[6] (active)	
+[00:01:39]: Validating portal[2] <-> 3152585260[2] (active)	
+[00:01:39]: Validating portal[10] <-> 3152585260[10] (active)	
+[00:01:39]: Validating portal[8] <-> 3152585260[8] (active)	
+[00:01:39]: Validating portal[3] <-> 3152585260[3] (active)	
+[00:01:39]: Validating portal[5] <-> 3152585260[5] (disabled)	
+[00:01:39]: Validating portal[1] <-> 3152585260[1] (active)	
+[00:01:39]: Validating portal[9] <-> 3152585260[9] (active)	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option resettime = none to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option portalresurection = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = always to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[00:01:39]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[00:07:07]: New incoming connection 127.0.0.1|61813 <998992075473899464>
+[00:07:07]: Client connected from [LAN] 127.0.0.1|61813 <998992075473899464>
+[00:07:07]: ValidateGameSessionToken GUID<998992075473899464>
+[00:07:09]: Client authenticated: (KU_LI3oFQ30) 巴巴爸222
+[00:07:09]: [Steam] SendUserConnectAndAuthenticate for '76561199225413155'
+[00:07:10]: [Steam] Authenticated client '76561199225413155'
+[00:07:11]: There is no active event to validate against.
+[00:07:11]: [Shard] Read save location file for (KU_LI3oFQ30)
+[00:08:30]: Resuming user: session/56225840A109203A/A7IL43P3R860/0000000960
+[00:08:30]: User ID	KU_LI3oFQ30	assigned ownership to entity	125392 - wortox	
+[00:08:30]: Spawning player at: [Load] (-139.27, 0.00, 327.26)	
+[00:08:30]: Sim unpaused
+[00:08:48]: [P2P] Session request for '76561199182181803'
+[00:08:52]: [P2P] Create session: 143.90.148.47|1 '76561199182181803'
+[00:08:52]: [P2P] Received from 143.90.148.47|1 '76561199182181803'
+[00:08:52]: [P2P] Sent to 143.90.148.47|1 '76561199182181803'
+[00:08:52]: New incoming connection 143.90.148.47|1 <6376568287452391287>
+[00:08:52]: Client connected from 143.90.148.47|1 <6376568287452391287>
+[00:08:52]: ValidateGameSessionToken GUID<6376568287452391287>
+[00:08:54]: Client authenticated: (KU_66iaM7Lu) jmw
+[00:08:54]: [Steam] Authenticated host '76561199182181803'
+[00:08:55]: There is no active event to validate against.
+[00:08:55]: [Shard] Read save location file for (KU_66iaM7Lu)
+[00:09:48]: Resuming user: session/56225840A109203A/A7GODCI5GTBO/0000000958
+[00:09:48]: User ID	KU_66iaM7Lu	assigned ownership to entity	126045 - wolfgang	
+[00:09:48]: Spawning player at: [Load] (-126.40, 0.00, 331.72)	
+[00:15:16]: Could not find anim [spawn] in bank [squiderp]
+[00:15:16]: Could not find anim [spawn] in bank [squiderp]
+[00:15:43]: Could not find anim [gobble_pre] in bank [squiderp]
+[00:16:26]: Available disk space for save files: 11726 MB
+[00:16:26]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000961
+[00:16:26]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000961
+[00:16:27]: Serializing world: session/56225840A109203A/0000000961
+[00:24:27]: Available disk space for save files: 11719 MB
+[00:24:27]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000962
+[00:24:27]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000962
+[00:24:28]: Serializing world: session/56225840A109203A/0000000962
+[00:30:19]: [200] Account Communication Success (6)
+[00:30:19]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:32:27]: Available disk space for save files: 11713 MB
+[00:32:28]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000963
+[00:32:28]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000963
+[00:32:28]: Serializing world: session/56225840A109203A/0000000963
+[00:40:28]: Available disk space for save files: 11704 MB
+[00:40:28]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000964
+[00:40:28]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000964
+[00:40:29]: Serializing world: session/56225840A109203A/0000000964
+[00:47:56]: Activating portal[9] to 3152585260	
+[00:47:57]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000965
+[00:47:57]: [Shard] Migration request: (KU_66iaM7Lu) to Caves(3152585260)
+[00:47:57]: [Shard] Begin migration #1 for (KU_66iaM7Lu)
+[00:47:57]: [Shard] #1 [SHDMASTER](1) -> Caves(3152585260)
+[00:47:57]: [Shard] #1 <- session/56225840A109203A/A7GODCI5GTBO/0000000965
+[00:47:57]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[00:47:57]: CloseConnectionWithReason: ID_DST_SHARD_SILENT_DISCONNECT
+[00:47:57]: Ignored request to resume during migration
+[00:47:57]: [Steam] SendUserDisconnect for '76561199182181803'
+[00:47:57]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[00:48:09]: [Shard] Completed migration #1 for player (KU_66iaM7Lu)
+[00:48:29]: Available disk space for save files: 11702 MB
+[00:48:29]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000965
+[00:48:29]: Serializing world: session/56225840A109203A/0000000965
+[00:51:12]: [Shard] Begin migration #2 for (KU_66iaM7Lu)
+[00:51:12]: [Shard] #2 Caves(3152585260) -> [SHDMASTER](1)
+[00:51:12]: [Shard] #2 -> session/56225840A109203A/A7GODCI5GTBO/0000000966
+[00:51:12]: [Shard] Received migration #2 data for (KU_66iaM7Lu)
+[00:51:12]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[00:51:12]: [Shard] (KU_66iaM7Lu) disconnected from Caves(3152585260)
+[00:51:20]: [P2P] Received from 143.90.148.47|1 '76561199182181803'
+[00:51:20]: [P2P] Sent to 143.90.148.47|1 '76561199182181803'
+[00:51:22]: New incoming connection 143.90.148.47|1 <7873218132454613145>
+[00:51:22]: Client connected from 143.90.148.47|1 <7873218132454613145>
+[00:51:22]: ValidateGameSessionToken GUID<7873218132454613145>
+[00:51:24]: Client authenticated: (KU_66iaM7Lu) jmw
+[00:51:24]: [Steam] Authenticated host '76561199182181803'
+[00:51:24]: [Shard] Completed incoming migration #2 for (KU_66iaM7Lu)
+[00:51:24]: [Shard] Completed migration #2 for player (KU_66iaM7Lu)
+[00:51:40]: Resuming user: session/56225840A109203A/A7GODCI5GTBO/0000000966
+[00:51:40]: User ID	KU_66iaM7Lu	assigned ownership to entity	134462 - wolfgang	
+[00:51:40]: Player will spawn close to portal #9	
+[00:51:40]: Spawning player at: [Load] (152.34, 0.00, -242.15)	
+[00:56:29]: Available disk space for save files: 11663 MB
+[00:56:30]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000966
+[00:56:30]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000966
+[00:56:30]: Serializing world: session/56225840A109203A/0000000966
+[01:00:18]: [200] Account Communication Success (6)
+[01:00:18]: Received (KU_66iaM7Lu) from TokenPurpose
+[01:04:30]: Available disk space for save files: 11664 MB
+[01:04:30]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000967
+[01:04:30]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000967
+[01:04:31]: Serializing world: session/56225840A109203A/0000000967
+[01:12:31]: Available disk space for save files: 11624 MB
+[01:12:31]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000968
+[01:12:31]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000968
+[01:12:31]: Serializing world: session/56225840A109203A/0000000968
+[01:13:37]: Activating portal[9] to 3152585260	
+[01:13:37]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:13:37]: [Shard] Migration request: (KU_66iaM7Lu) to Caves(3152585260)
+[01:13:37]: [Shard] Begin migration #3 for (KU_66iaM7Lu)
+[01:13:37]: [Shard] #3 [SHDMASTER](1) -> Caves(3152585260)
+[01:13:37]: [Shard] #3 <- session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:13:37]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[01:13:37]: CloseConnectionWithReason: ID_DST_SHARD_SILENT_DISCONNECT
+[01:13:37]: [Steam] SendUserDisconnect for '76561199182181803'
+[01:13:37]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[01:13:45]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:13:49]: [Shard] Completed migration #3 for player (KU_66iaM7Lu)
+[01:13:55]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:05]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:15]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:25]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:35]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:46]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:14:56]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:06]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:16]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:26]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:36]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:44]: [Shard] Begin migration #4 for (KU_66iaM7Lu)
+[01:15:44]: [Shard] #4 Caves(3152585260) -> [SHDMASTER](1)
+[01:15:44]: [Shard] #4 -> session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:15:44]: [Shard] Received migration #4 data for (KU_66iaM7Lu)
+[01:15:44]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[01:15:45]: [Shard] (KU_66iaM7Lu) disconnected from Caves(3152585260)
+[01:15:47]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:15:52]: [P2P] Received from 143.90.148.47|1 '76561199182181803'
+[01:15:52]: [P2P] Sent to 143.90.148.47|1 '76561199182181803'
+[01:15:54]: New incoming connection 143.90.148.47|1 <8270961989050963071>
+[01:15:54]: Client connected from 143.90.148.47|1 <8270961989050963071>
+[01:15:54]: ValidateGameSessionToken GUID<8270961989050963071>
+[01:15:56]: Client authenticated: (KU_66iaM7Lu) jmw
+[01:15:56]: [Steam] Authenticated host '76561199182181803'
+[01:15:56]: [Shard] Completed incoming migration #4 for (KU_66iaM7Lu)
+[01:15:56]: [Shard] Completed migration #4 for player (KU_66iaM7Lu)
+[01:15:57]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:07]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:12]: Resuming user: session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:16:12]: User ID	KU_66iaM7Lu	assigned ownership to entity	137868 - wolfgang	
+[01:16:12]: Player will spawn close to portal #9	
+[01:16:12]: Spawning player at: [Load] (150.19, 0.00, -243.70)	
+[01:16:17]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:27]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:37]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:48]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:16:58]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:08]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:18]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:28]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:38]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:49]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:17:56]: Activating portal[6] to 3152585260	
+[01:17:56]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:17:57]: [Shard] Migration request: (KU_66iaM7Lu) to Caves(3152585260)
+[01:17:57]: [Shard] Begin migration #5 for (KU_66iaM7Lu)
+[01:17:57]: [Shard] #5 [SHDMASTER](1) -> Caves(3152585260)
+[01:17:57]: [Shard] #5 <- session/56225840A109203A/A7GODCI5GTBO/0000000969
+[01:17:57]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[01:17:57]: CloseConnectionWithReason: ID_DST_SHARD_SILENT_DISCONNECT
+[01:17:57]: [Steam] SendUserDisconnect for '76561199182181803'
+[01:17:57]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[01:17:59]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:18:08]: [Shard] Completed migration #5 for player (KU_66iaM7Lu)
+[01:18:09]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:18:19]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:18:29]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:18:39]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:18:50]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:00]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:10]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:20]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:30]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:40]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:19:51]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:01]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:11]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:21]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:31]: Available disk space for save files: 11616 MB
+[01:20:32]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000969
+[01:20:32]: Serializing world: session/56225840A109203A/0000000969
+[01:20:32]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:42]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:20:52]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:02]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:13]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:23]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:33]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:43]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:21:53]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:03]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:14]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:24]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:34]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:44]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:22:54]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:04]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:05]: Stale Component Reference: GUID 137868, scripts/entityscript.lua:1262
+[01:23:15]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:25]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:35]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:45]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:23:55]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:05]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:16]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:26]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:36]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:46]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:24:53]: [Shard] Begin migration #6 for (KU_66iaM7Lu)
+[01:24:53]: [Shard] #6 Caves(3152585260) -> [SHDMASTER](1)
+[01:24:53]: [Shard] #6 -> session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:24:53]: [Shard] Received migration #6 data for (KU_66iaM7Lu)
+[01:24:53]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[01:24:54]: [Shard] (KU_66iaM7Lu) disconnected from Caves(3152585260)
+[01:24:56]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:01]: [P2P] Received from 143.90.148.47|1 '76561199182181803'
+[01:25:01]: [P2P] Sent to 143.90.148.47|1 '76561199182181803'
+[01:25:02]: New incoming connection 143.90.148.47|1 <1789472766756058714>
+[01:25:02]: Client connected from 143.90.148.47|1 <1789472766756058714>
+[01:25:02]: ValidateGameSessionToken GUID<1789472766756058714>
+[01:25:04]: Client authenticated: (KU_66iaM7Lu) jmw
+[01:25:04]: [Steam] Authenticated host '76561199182181803'
+[01:25:04]: [Shard] Completed incoming migration #6 for (KU_66iaM7Lu)
+[01:25:04]: [Shard] Completed migration #6 for player (KU_66iaM7Lu)
+[01:25:06]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:17]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:19]: Resuming user: session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:25:19]: User ID	KU_66iaM7Lu	assigned ownership to entity	139739 - wolfgang	
+[01:25:19]: Player will spawn close to portal #6	
+[01:25:19]: Spawning player at: [Load] (-182.00, 0.00, 628.38)	
+[01:25:27]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:37]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:47]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:25:57]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:26:03]: Could not find anim [death] in bank [ghost]
+[01:26:03]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:26:07]: Stale Component Reference: GUID 134462, scripts/entityscript.lua:1262
+[01:26:08]: KU_66iaM7Lu	running text command:	rollback	true	
+[01:26:13]: Received world rollback request: count=1	
+[01:26:13]: Truncating to snapshot #969...
+[01:26:13]:  - session/56225840A109203A/0000000955
+[01:26:13]:  - session/56225840A109203A/0000000956
+[01:26:13]:  - session/56225840A109203A/0000000957
+[01:26:13]:  - session/56225840A109203A/0000000958
+[01:26:13]:  - session/56225840A109203A/0000000959
+[01:26:13]:  - session/56225840A109203A/0000000960
+[01:26:13]:  - session/56225840A109203A/0000000961
+[01:26:13]:  - session/56225840A109203A/0000000962
+[01:26:13]:  - session/56225840A109203A/0000000963
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000963
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000962
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000961
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000958
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000957
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000956
+[01:26:13]:  - session/56225840A109203A/A7GODCI5GTBO/0000000949
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000963
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000962
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000961
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000960
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000959
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000958
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000957
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000956
+[01:26:13]:  - session/56225840A109203A/A7IL43P3R860/0000000949
+[01:26:13]:    26 file(s) removed
+[01:26:13]:  > session/56225840A109203A/A7GODCI5GTBO/savelocation
+[01:26:13]:  > session/56225840A109203A/A7IL43P3R860/savelocation
+[01:26:13]:    2 file(s) updated
+[01:26:13]: Collecting garbage...
+[01:26:14]: lua_gc took 0.36 seconds
+[01:26:14]: ~ShardLuaProxy()
+[01:26:14]: ~cEventLeaderboardProxy()
+[01:26:14]: ~ItemServerLuaProxy()
+[01:26:14]: ~InventoryLuaProxy()
+[01:26:14]: ~NetworkLuaProxy()
+[01:26:14]: ~SimLuaProxy()
+[01:26:14]: lua_close took 0.74 seconds
+[01:26:14]: ReleaseAll
+[01:26:14]: ReleaseAll Finished
+[01:26:14]: cGame::StartPlaying
+[01:26:14]: AppVersion::GetArchitecture() x32
+[01:26:14]: LOADING LUA
+[01:26:14]: DoLuaFile scripts/main.lua
+[01:26:14]: DoLuaFile loading buffer scripts/main.lua
+[01:26:15]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:26:17]:   taskgrouplist:	default	联机版	
+[01:26:17]:   taskgrouplist:	classic	经典	
+[01:26:17]:   taskgrouplist:	cave_default	地下	
+[01:26:17]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:26:17]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:26:17]: Running main.lua
+	
+[01:26:17]: could not load modsettings: ../mods/modsettings.lua	
+[01:26:17]: Warning: You may want to try reinstalling the game if you need access to forcing mods on.	
+[01:26:17]: loaded modindex	
+[01:26:17]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:26:17]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[01:26:17]: SUCCESS: Loaded modoverrides.lua	
+[01:26:17]: modoverrides.lua enabling workshop-1207269058	
+[01:26:17]: modoverrides.lua enabling workshop-2512988342	
+[01:26:17]: modoverrides.lua enabling workshop-2510473186	
+[01:26:17]: modoverrides.lua enabling workshop-2764346098	
+[01:26:17]: modoverrides.lua enabling workshop-661253977	
+[01:26:17]: modoverrides.lua enabling workshop-3044756151	
+[01:26:17]: modoverrides.lua enabling workshop-2287303119	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1207269058	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[01:26:17]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[01:26:17]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-2287303119	
+[01:26:17]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[01:26:17]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-2512988342	
+[01:26:17]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[01:26:17]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[01:26:17]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[01:26:17]: Could not load mod_config_data/modconfiguration_workshop-661253977	
+[01:26:17]: Loading mod: workshop-661253977 Version: (No modinfo.lua, using defaults... )	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[01:26:17]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[01:26:17]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[01:26:17]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[01:26:17]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[01:26:17]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[01:26:17]: Overriding mod workshop-2512988342's option null with value 0	
+[01:26:17]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[01:26:17]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option antlion with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option bearger with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option null with value 0	
+[01:26:17]: Overriding mod workshop-2510473186's option null with value 0	
+[01:26:17]: Overriding mod workshop-2510473186's option null with value 0	
+[01:26:17]: Overriding mod workshop-2510473186's option null with value 0	
+[01:26:17]: Overriding mod workshop-2510473186's option null with value 0	
+[01:26:17]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[01:26:17]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[01:26:17]: Overriding mod workshop-2510473186's option houndenable with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[01:26:17]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[01:26:17]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[01:26:17]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option toadstool with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option riftenable with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option malbatross with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option showname with value false	
+[01:26:17]: Overriding mod workshop-2510473186's option depthworm with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option deerclops with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[01:26:17]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[01:26:17]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[01:26:17]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option klaus with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option hound with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option bossenable with value true	
+[01:26:17]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[01:26:17]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option log with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option axe with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option flint with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option silk with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option feather with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option trade with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[01:26:17]: Overriding mod workshop-3044756151's option lang with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[01:26:17]: Overriding mod workshop-3044756151's option test_mode with value false	
+[01:26:17]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option spear with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[01:26:17]: Overriding mod workshop-3044756151's option frog with value 20	
+[01:26:17]: Overriding mod workshop-3044756151's option compass with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option guano with value 1	
+[01:26:17]: Overriding mod workshop-3044756151's option seeds with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option sketch with value 1	
+[01:26:17]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option deer with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[01:26:17]: Overriding mod workshop-3044756151's option festival with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[01:26:17]: Overriding mod workshop-3044756151's option razor with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option firehound with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[01:26:17]: Overriding mod workshop-3044756151's option twigs with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option bee with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option hammer with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option hound with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option trap with value 30	
+[01:26:17]: Overriding mod workshop-3044756151's option rocky with value 20	
+[01:26:17]: Overriding mod workshop-3044756151's option torch with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[01:26:17]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option stack with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option clean with value true	
+[01:26:17]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[01:26:17]: Overriding mod workshop-3044756151's option spider with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[01:26:17]: Overriding mod workshop-3044756151's option nitre with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[01:26:17]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option shovel with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option rocks with value 50	
+[01:26:17]: Overriding mod workshop-3044756151's option burntground with value 5	
+[01:26:17]: Overriding mod workshop-3044756151's option flies with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option poop with value 5	
+[01:26:17]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[01:26:17]: Overriding mod workshop-3044756151's option stinger with value 2	
+[01:26:17]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[01:26:17]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[01:26:17]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[01:26:17]: Overriding mod workshop-2287303119's option  with value 0	
+[01:26:17]: Overriding mod workshop-2287303119's option  with value 0	
+[01:26:17]: Overriding mod workshop-2287303119's option chestR with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option food_style with value 0	
+[01:26:17]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[01:26:17]: Overriding mod workshop-2287303119's option food_order with value 0	
+[01:26:17]: Overriding mod workshop-2287303119's option chestG with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option Show_range with value false	
+[01:26:17]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[01:26:17]: Overriding mod workshop-2287303119's option T_crop with value true	
+[01:26:17]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[01:26:17]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[01:26:17]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[01:26:17]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[01:26:17]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[01:26:17]: Overriding mod workshop-2287303119's option chestB with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[01:26:17]: Overriding mod workshop-2287303119's option lang with value auto	
+[01:26:17]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[01:26:17]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[01:26:17]: ShowMe version:	0.59.9.7	
+[01:26:17]: show_food_units	-1	-1	-1	
+[01:26:17]: show_uses	-1	-1	-1	
+[01:26:17]: Detected language for ShowMe: 	auto	zh	
+[01:26:17]: SHOW_ME ERROR: real_name of a mod is nil,	workshop-661253977	
+[01:26:17]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[01:26:17]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[01:26:17]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[01:26:17]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[01:26:17]: Mod: workshop-661253977	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-661253977	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-661253977	Loading modmain.lua	
+[01:26:17]: Mod: workshop-661253977	  Mod had no modmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[01:26:17]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[01:26:17]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[01:26:17]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[01:26:17]: import: ../mods/workshop-2510473186/main/strings.lua	
+[01:26:17]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[01:26:17]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[01:26:17]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[01:26:17]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[01:26:17]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[01:26:17]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[01:26:17]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[01:26:17]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[01:26:17]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:26:17]: LOADING LUA SUCCESS
+[01:26:17]: Registering Server mod namespace "workshop-1207269058"
+[01:26:17]: Registering Server mod namespace "showmeshint"
+[01:26:17]: Registering Server mod namespace "buffmanager"
+[01:26:17]: Registering Server mod namespace "showme"
+[01:26:17]: PlayerDeaths could not load morgue	
+[01:26:17]: PlayerHistory could not load player_history	
+[01:26:17]: ServerPreferences could not load server_preferences	
+[01:26:17]: ConsoleScreenSettings could not load consolescreen	
+[01:26:17]: bloom_enabled	true	
+[01:26:17]: OnFilesLoaded()	
+[01:26:17]: OnUpdatePurchaseStateComplete	
+[01:26:17]: Loading world: session/56225840A109203A/0000000969	
+[01:26:17]: Save file is at version 5.155	
+[01:26:17]: Klump load on boot started.	
+[01:26:17]: Klump files loaded: 	0	
+[01:26:17]: 	Unload characters	
+[01:26:17]: 	BE assets already loaded	
+[01:26:18]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[01:26:18]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[01:26:18]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-661253977	Registering prefabs	
+[01:26:18]: Mod: workshop-661253977	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[01:26:18]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[01:26:18]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[01:26:18]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[01:26:18]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[01:26:19]: Begin Session: 56225840A109203A
+[01:26:19]: Stomping previously assigned session identifier, two loads issued.
+[01:26:19]: saving to server_temp/server_save	
+[01:26:19]: Adding extra World Event: hallowed_nights	
+[01:26:19]: Adding extra World Event: crow_carnival	
+[01:26:19]: Adding extra World Event: year_of_the_snake	
+[01:26:19]: Adding extra World Event: year_of_the_carrat	
+[01:26:19]: Adding extra World Event: year_of_the_pig	
+[01:26:19]: Adding extra World Event: year_of_the_gobbler	
+[01:26:19]: Adding extra World Event: year_of_the_dragonfly	
+[01:26:19]: Adding extra World Event: year_of_the_beefalo	
+[01:26:19]: Adding extra World Event: year_of_the_varg	
+[01:26:19]: Adding extra World Event: winters_feast	
+[01:26:19]: Adding extra World Event: year_of_the_bunnyman	
+[01:26:19]: Adding extra World Event: year_of_the_catcoon	
+[01:26:19]: OVERRIDE: setting	healthpenalty	to	always	
+[01:26:19]: OVERRIDE: setting	lessdamagetaken	to	none	
+[01:26:19]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[01:26:19]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[01:26:19]: Loading 19 new character(s)	
+[01:26:19]: Total 19 character(s) loaded	
+[01:26:20]: Loading Nav Grid	
+[01:26:20]: World generated on build 639083 with save version: 5.151, using seed: 81002338	
+[01:26:20]: setting 	summerlength	15	
+[01:26:20]: setting 	cavemoonphase	full	
+[01:26:20]: setting 	iscavefullmoon	false	
+[01:26:20]: setting 	isnightmaredawn	false	
+[01:26:20]: setting 	elapseddaysinseason	0	
+[01:26:20]: setting 	isfullmoon	false	
+[01:26:20]: setting 	moisture	2219.5673828125	
+[01:26:20]: setting 	springlength	20	
+[01:26:20]: setting 	islunarhailing	false	
+[01:26:20]: setting 	isnightmarewild	false	
+[01:26:20]: setting 	nightmaretimeinphase	0	
+[01:26:20]: setting 	precipitationrate	0	
+[01:26:20]: setting 	iswet	false	
+[01:26:20]: setting 	isnewmoon	false	
+[01:26:20]: setting 	israining	false	
+[01:26:20]: setting 	iswinter	false	
+[01:26:20]: setting 	isnightmarewarn	false	
+[01:26:20]: setting 	precipitation	none	
+[01:26:20]: setting 	iscavewaxingmoon	false	
+[01:26:20]: setting 	isacidraining	false	
+[01:26:20]: setting 	moonphase	full	
+[01:26:20]: setting 	remainingdaysinseason	20	
+[01:26:20]: setting 	temperature	55.251727962213	
+[01:26:20]: setting 	wetness	0	
+[01:26:20]: setting 	cycles	910	
+[01:26:20]: setting 	moistureceil	6885.0356445313	
+[01:26:20]: setting 	isday	true	
+[01:26:20]: setting 	winterlength	15	
+[01:26:20]: setting 	season	autumn	
+[01:26:20]: setting 	iswaxingmoon	false	
+[01:26:20]: setting 	isalterawake	false	
+[01:26:20]: setting 	isnightmarecalm	false	
+[01:26:20]: setting 	isnight	false	
+[01:26:20]: setting 	isdusk	false	
+[01:26:20]: setting 	isspring	false	
+[01:26:20]: setting 	isautumn	true	
+[01:26:20]: setting 	iscaveday	true	
+[01:26:20]: setting 	lunarhaillevel	0	
+[01:26:20]: setting 	pop	0.22647850629367	
+[01:26:20]: setting 	snowlevel	0	
+[01:26:20]: setting 	issnowcovered	false	
+[01:26:20]: setting 	autumnlength	20	
+[01:26:20]: setting 	phase	day	
+[01:26:20]: setting 	nightmaretime	0	
+[01:26:20]: setting 	issnowing	false	
+[01:26:20]: setting 	iscavedusk	false	
+[01:26:20]: setting 	nightmarephase	none	
+[01:26:20]: setting 	timeinphase	0.0033976236979166	
+[01:26:20]: setting 	seasonprogress	0	
+[01:26:20]: setting 	iscavenight	false	
+[01:26:20]: setting 	iscavenewmoon	false	
+[01:26:20]: setting 	issummer	false	
+[01:26:20]: setting 	cavephase	day	
+[01:26:20]: setting 	time	0.0021235148111979	
+[01:26:20]: OVERRIDE: setting	ghostenabled	to	always	
+[01:26:20]: OVERRIDE: setting	resettime	to	none	
+[01:26:20]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[01:26:20]: OVERRIDE: setting	portalresurection	to	always	
+[01:26:20]: OVERRIDE: setting	spawnmode	to	fixed	
+[01:26:20]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[01:26:22]: Could not find anim [idle_planted] in bank [ancienttree_gem]
+[01:26:28]: Reconstructing topology	
+[01:26:28]: 	...Sorting points	
+[01:26:28]: 	...Sorting edges	
+[01:26:28]: 	...Connecting nodes	
+[01:26:28]: 	...Validating connections	
+[01:26:28]: 	...Housekeeping	
+[01:26:28]: 	...Done!	
+[01:26:28]: You must first AddTimer before you can start a timer	bearger_timetospawn	
+[01:26:28]: You must first AddTimer before you can start a timer	bearger_timetospawn	
+[01:26:28]: Restoring user: session/56225840A109203A/A7IL43P3R860/0000000969	
+[01:26:28]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000970
+[01:26:28]: 1 uploads added to server. From server_temp
+[01:26:28]: World 3152585260 is now connected	
+[01:26:28]: [SyncWorldSettings] Sending master world option ghostsanitydrain = always to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[01:26:28]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[01:26:28]: Telling Client our new session identifier: 56225840A109203A
+[01:26:28]: Check for write access: TRUE
+[01:26:28]: Check for read access: TRUE
+[01:26:28]: Available disk space for save files: 11660 MB
+[01:26:28]: ModIndex: Load sequence finished successfully.	
+[01:26:28]: Reset() returning
+[01:26:28]: [Shard] Secondary shard 'Caves(3152585260)' restarting...
+[01:26:28]: World 3152585260 is now disconnected	
+[01:26:29]: Validating portal[5] <-> 3152585260[5] (inactive)	
+[01:26:29]: Validating portal[6] <-> 3152585260[6] (inactive)	
+[01:26:29]: Validating portal[2] <-> 3152585260[2] (inactive)	
+[01:26:29]: Validating portal[10] <-> 3152585260[10] (inactive)	
+[01:26:29]: Validating portal[8] <-> 3152585260[8] (inactive)	
+[01:26:29]: Validating portal[4] <-> 3152585260[4] (inactive)	
+[01:26:29]: Validating portal[7] <-> 3152585260[7] (inactive)	
+[01:26:29]: Validating portal[3] <-> 3152585260[3] (inactive)	
+[01:26:29]: Validating portal[9] <-> 3152585260[9] (inactive)	
+[01:26:29]: Validating portal[1] <-> 3152585260[1] (inactive)	
+[01:26:29]: Sim paused
+[01:26:43]: [Shard] Secondary Caves(3152585260) ready!
+[01:26:43]: World 3152585260 is now connected	
+[01:26:43]: [SyncWorldSettings] Sending master world option ghostsanitydrain = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[01:26:43]: Validating portal[5] <-> 3152585260[5] (disabled)	
+[01:26:43]: Validating portal[6] <-> 3152585260[6] (active)	
+[01:26:43]: Validating portal[2] <-> 3152585260[2] (active)	
+[01:26:43]: Validating portal[10] <-> 3152585260[10] (active)	
+[01:26:43]: Validating portal[8] <-> 3152585260[8] (active)	
+[01:26:43]: Validating portal[4] <-> 3152585260[4] (active)	
+[01:26:43]: Validating portal[7] <-> 3152585260[7] (active)	
+[01:26:43]: Validating portal[3] <-> 3152585260[3] (active)	
+[01:26:43]: Validating portal[9] <-> 3152585260[9] (active)	
+[01:26:43]: Validating portal[1] <-> 3152585260[1] (active)	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option resettime = none to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option portalresurection = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = always to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[01:26:43]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[01:26:43]: Restarting player migration on master server
+[01:26:43]: [Shard] Read save location file for (KU_66iaM7Lu)
+[01:26:43]: [Shard] Forwarding player to Caves(3152585260)
+[01:26:43]: [Shard] Begin migration #7 for (KU_66iaM7Lu)
+[01:26:43]: [Shard] #7 [SHDMASTER](1) -> Caves(3152585260)
+[01:26:43]: Sim unpaused
+[01:26:43]: CloseConnectionWithReason: ID_DST_SHARD_SILENT_DISCONNECT
+[01:26:43]: [Steam] SendUserDisconnect for '76561199182181803'
+[01:26:43]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[01:26:51]: [Shard] Completed migration #7 for player (KU_66iaM7Lu)
+[01:27:07]: Restarting player migration on master server
+[01:27:07]: [Shard] Read save location file for (KU_LI3oFQ30)
+[01:27:07]: Resuming user: session/56225840A109203A/A7IL43P3R860/0000000970
+[01:27:07]: User ID	KU_LI3oFQ30	assigned ownership to entity	126100 - wortox	
+[01:27:07]: Spawning player at: [Load] (-100.09, 0.00, 316.66)	
+[01:27:38]: [Steam] SendUserDisconnect for '76561199225413155'
+[01:27:38]: Connection lost to 127.0.0.1|61813 <998992075473899464>
+[01:27:38]: [Shard] (KU_LI3oFQ30) disconnected from [SHDMASTER](1)
+[01:27:38]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000970
+[01:27:49]: CURL ERROR: (dst.metrics.klei.com) [28]Operation too slow. Less than 5 bytes/sec transferred the last 5 seconds
+[01:27:53]: Server Autopaused	
+[01:27:54]: Server Unpaused	
+[01:28:00]: CURL ERROR: (lobby-v2.klei.com) [6]SSL read: error:00000000:lib(0):func(0):reason(0), errno 10054
+[01:28:00]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[01:28:00]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:00]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[01:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[01:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:01]: Failed to send server broadcast message
+[01:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[01:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[01:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[01:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:28:02]: Failed to send server broadcast message
+[01:29:57]: Server Autopaused	
+[01:29:58]: Server Unpaused	
+[01:30:01]: Server Autopaused	
+[01:30:02]: Server Unpaused	
+[01:30:57]: CURL ERROR: (login.kleientertainment.com) [7]Failed to connect to login.kleientertainment.com port 443: Timed out
+[01:30:57]: [0] Account Failed (6): ""
+[01:30:57]: [Warning] Empty error code received, dumping response:
+[01:30:57]: 
+[01:30:57]: [Connect] PendingConnection::Reset(true)
+[01:31:01]: Server Autopaused	
+[01:31:01]: Server Unpaused	
+[01:31:43]: Server Autopaused	
+[01:31:59]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:31:59]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[01:31:59]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:31:59]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[01:31:59]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:31:59]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[01:31:59]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[01:31:59]: Failed to send server broadcast message
+[01:33:14]: Server Unpaused	
+[01:34:02]: Server Autopaused	
+[01:34:03]: Server Unpaused	
+[01:34:13]: Server Autopaused	
+[01:34:14]: Server Unpaused	
+[01:34:23]: Server Autopaused	
+[01:34:23]: Server Unpaused	
+[01:34:30]: New incoming connection 127.0.0.1|59805 <4501716084251238571>
+[01:34:30]: Client connected from [LAN] 127.0.0.1|59805 <4501716084251238571>
+[01:34:30]: ValidateGameSessionToken GUID<4501716084251238571>
+[01:34:32]: Client authenticated: (KU_LI3oFQ30) 巴巴爸222
+[01:34:32]: [Steam] SendUserConnectAndAuthenticate for '76561199225413155'
+[01:34:33]: [Steam] Authenticated client '76561199225413155'
+[01:34:34]: There is no active event to validate against.
+[01:34:34]: [Shard] Read save location file for (KU_LI3oFQ30)
+[01:34:39]: [Shard] Begin migration #8 for (KU_66iaM7Lu)
+[01:34:39]: [Shard] #8 Caves(3152585260) -> [SHDMASTER](1)
+[01:34:39]: [Shard] #8 -> session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:34:39]: [Shard] Received migration #8 data for (KU_66iaM7Lu)
+[01:34:39]: [Shard] Writing save location file for (KU_66iaM7Lu)
+[01:34:39]: [Shard] (KU_66iaM7Lu) disconnected from Caves(3152585260)
+[01:35:01]: [Steam] SendUserDisconnect for '76561199225413155'
+[01:35:01]: Connection lost to 127.0.0.1|59805 <4501716084251238571>
+[01:35:01]: [Shard] (KU_LI3oFQ30) disconnected from [SHDMASTER](1)
+[01:35:56]: New incoming connection 127.0.0.1|58003 <2295249141731682270>
+[01:35:56]: Client connected from [LAN] 127.0.0.1|58003 <2295249141731682270>
+[01:35:56]: ValidateGameSessionToken GUID<2295249141731682270>
+[01:35:58]: Client authenticated: (KU_LI3oFQ30) 巴巴爸222
+[01:35:58]: [Steam] SendUserConnectAndAuthenticate for '76561199225413155'
+[01:35:59]: [Steam] Authenticated client '76561199225413155'
+[01:36:00]: There is no active event to validate against.
+[01:36:00]: [Shard] Read save location file for (KU_LI3oFQ30)
+[01:36:09]: [Shard] Migration for KU_66iaM7Lu timed out.
+[01:36:09]: [Shard] Cancelling pending migration #8 for (KU_66iaM7Lu)
+[01:36:09]: [Shard] Migration by user ('KU_66iaM7Lu') failed (178). 
+[01:36:09]: Sim paused
+[01:36:39]: Resuming user: session/56225840A109203A/A7IL43P3R860/0000000970
+[01:36:39]: User ID	KU_LI3oFQ30	assigned ownership to entity	126449 - wortox	
+[01:36:39]: Spawning player at: [Load] (-78.60, 0.00, 347.56)	
+[01:36:39]: Sim unpaused
+[01:36:43]: [P2P] Session timed out for '76561199182181803'
+[01:36:43]: [P2P] Remove session: 143.90.148.47|1 '76561199182181803'
+[01:36:48]: Available disk space for save files: 11440 MB
+[01:36:48]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000970
+[01:36:49]: Serializing world: session/56225840A109203A/0000000970
+[01:37:18]: RemoteCommandInput: "ni"
+[01:37:18]: attempt to call a nil value
+[01:40:42]: [P2P] Create session: 143.90.148.48|1 '76561199182181803'
+[01:40:42]: [P2P] Received from 143.90.148.48|1 '76561199182181803'
+[01:40:42]: [P2P] Sent to 143.90.148.48|1 '76561199182181803'
+[01:40:42]: New incoming connection 143.90.148.48|1 <4279318583886275910>
+[01:40:42]: Client connected from 143.90.148.48|1 <4279318583886275910>
+[01:40:42]: ValidateGameSessionToken GUID<4279318583886275910>
+[01:40:44]: Client authenticated: (KU_66iaM7Lu) jmw
+[01:40:44]: [Steam] Authenticated host '76561199182181803'
+[01:40:45]: There is no active event to validate against.
+[01:40:45]: [Shard] Read save location file for (KU_66iaM7Lu)
+[01:41:13]: Resuming user: session/56225840A109203A/A7GODCI5GTBO/0000000970
+[01:41:13]: User ID	KU_66iaM7Lu	assigned ownership to entity	127005 - wolfgang	
+[01:41:13]: Player will spawn close to portal #6	
+[01:41:13]: Spawning player at: [Load] (-179.01, 0.00, 628.45)	
+[01:44:49]: Available disk space for save files: 11413 MB
+[01:44:49]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000971
+[01:44:49]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000971
+[01:44:49]: Serializing world: session/56225840A109203A/0000000971
+[01:49:24]: Could not find anim [FROMNUM] in bank [wintersfeast_oven]
+[01:52:49]: Available disk space for save files: 11427 MB
+[01:52:50]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000972
+[01:52:50]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000972
+[01:52:50]: Serializing world: session/56225840A109203A/0000000972
+[02:00:19]: [200] Account Communication Success (6)
+[02:00:19]: Received (KU_66iaM7Lu) from TokenPurpose
+[02:00:50]: Available disk space for save files: 11415 MB
+[02:00:50]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000973
+[02:00:50]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000973
+[02:00:51]: Serializing world: session/56225840A109203A/0000000973
+[02:08:51]: Available disk space for save files: 11407 MB
+[02:08:51]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000974
+[02:08:51]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000974
+[02:08:51]: Serializing world: session/56225840A109203A/0000000974
+[02:08:58]: World 3152585260 is now disconnected	
+[02:08:58]: Validating portal[5] <-> 3152585260[5] (inactive)	
+[02:08:58]: Validating portal[6] <-> 3152585260[6] (inactive)	
+[02:08:58]: Validating portal[2] <-> 3152585260[2] (inactive)	
+[02:08:58]: Validating portal[10] <-> 3152585260[10] (inactive)	
+[02:08:58]: Validating portal[8] <-> 3152585260[8] (inactive)	
+[02:08:58]: Validating portal[4] <-> 3152585260[4] (inactive)	
+[02:08:58]: Validating portal[7] <-> 3152585260[7] (inactive)	
+[02:08:58]: Validating portal[3] <-> 3152585260[3] (inactive)	
+[02:08:58]: Validating portal[9] <-> 3152585260[9] (inactive)	
+[02:08:58]: Validating portal[1] <-> 3152585260[1] (inactive)	
+[02:08:58]: [Shard] A shard has disconnected: 'Caves(3152585260)'
+[02:10:13]: KU_LI3oFQ30	running text command:	toast	true	
+[02:13:39]: Server Paused	
+[02:13:40]: Server Unpaused	
+[02:13:53]: [Steam] SendUserDisconnect for '76561199182181803'
+[02:13:53]: Connection lost to 143.90.148.48|1 <4279318583886275910>
+[02:13:53]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[02:13:54]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000975
+[02:16:52]: Available disk space for save files: 11400 MB
+[02:16:52]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000975
+[02:16:52]: Serializing world: session/56225840A109203A/0000000975
+[02:17:14]: Stale Component Reference: GUID 126100, scripts/entityscript.lua:1262
+[02:23:53]: [P2P] Session timed out for '76561199182181803'
+[02:23:53]: [P2P] Remove session: 143.90.148.48|1 '76561199182181803'
+[02:24:15]: [Steam] SendUserDisconnect for '76561199225413155'
+[02:24:15]: [Shard] (KU_LI3oFQ30) disconnected from [SHDMASTER](1)
+[02:24:15]: Serializing user: session/56225840A109203A/A7IL43P3R860/0000000976
+[02:24:15]: Sim paused
+[02:30:18]: [200] Account Communication Success (6)
+[02:30:18]: Received (KU_66iaM7Lu) from TokenPurpose
+[03:00:19]: [200] Account Communication Success (6)
+[03:00:19]: Received (KU_66iaM7Lu) from TokenPurpose
+[03:30:19]: [200] Account Communication Success (6)
+[03:30:19]: Received (KU_66iaM7Lu) from TokenPurpose
+[03:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[03:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[03:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[03:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:43:02]: Failed to send server broadcast message
+[03:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[03:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[03:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[03:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:48:02]: Failed to send server broadcast message
+[03:53:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:53:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[03:53:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:53:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[03:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[03:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:53:02]: Failed to send server broadcast message
+[03:58:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:58:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[03:58:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:58:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[03:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[03:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[03:58:02]: Failed to send server broadcast message
+[04:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[04:00:17]: [0] Account Failed (6): ""
+[04:00:17]: [Warning] Empty error code received, dumping response:
+[04:00:17]: 
+[04:00:17]: [Connect] PendingConnection::Reset(true)
+[04:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:03:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:03:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:03:02]: Failed to send server broadcast message
+[04:08:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:08:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:08:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:08:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:08:02]: Failed to send server broadcast message
+[04:13:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:13:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:13:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:13:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:13:02]: Failed to send server broadcast message
+[04:18:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:18:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:18:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:18:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:18:02]: Failed to send server broadcast message
+[04:23:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:23:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:23:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:23:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:23:02]: Failed to send server broadcast message
+[04:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:28:02]: Failed to send server broadcast message
+[04:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[04:30:17]: [0] Account Failed (6): ""
+[04:30:17]: [Warning] Empty error code received, dumping response:
+[04:30:17]: 
+[04:30:17]: [Connect] PendingConnection::Reset(true)
+[04:33:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:33:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:33:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:33:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:33:02]: Failed to send server broadcast message
+[04:38:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:38:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:38:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:38:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:38:02]: Failed to send server broadcast message
+[04:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:43:02]: Failed to send server broadcast message
+[04:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:48:02]: Failed to send server broadcast message
+[04:53:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:53:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:53:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:53:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:53:02]: Failed to send server broadcast message
+[04:58:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:58:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[04:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[04:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[04:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[04:58:02]: Failed to send server broadcast message
+[05:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[05:00:17]: [0] Account Failed (6): ""
+[05:00:17]: [Warning] Empty error code received, dumping response:
+[05:00:17]: 
+[05:00:17]: [Connect] PendingConnection::Reset(true)
+[05:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:03:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:03:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:03:02]: Failed to send server broadcast message
+[05:08:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:08:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:08:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:08:01]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:08:02]: Failed to send server broadcast message
+[05:13:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:13:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:13:02]: Failed to send server broadcast message
+[05:18:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:18:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:18:02]: Failed to send server broadcast message
+[05:23:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:23:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:23:02]: Failed to send server broadcast message
+[05:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:28:02]: Failed to send server broadcast message
+[05:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[05:30:17]: [0] Account Failed (6): ""
+[05:30:17]: [Warning] Empty error code received, dumping response:
+[05:30:17]: 
+[05:30:17]: [Connect] PendingConnection::Reset(true)
+[05:33:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:33:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:33:02]: Failed to send server broadcast message
+[05:38:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:38:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:38:02]: Failed to send server broadcast message
+[05:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:43:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:43:03]: Failed to send server broadcast message
+[05:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:48:02]: Failed to send server broadcast message
+[05:53:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:53:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:53:02]: Failed to send server broadcast message
+[05:58:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:58:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[05:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[05:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[05:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[05:58:02]: Failed to send server broadcast message
+[06:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[06:00:17]: [0] Account Failed (6): ""
+[06:00:17]: [Warning] Empty error code received, dumping response:
+[06:00:17]: 
+[06:00:17]: [Connect] PendingConnection::Reset(true)
+[06:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:03:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:03:02]: Failed to send server broadcast message
+[06:08:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:08:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:08:02]: Failed to send server broadcast message
+[06:13:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:13:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:13:02]: Failed to send server broadcast message
+[06:18:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:18:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:18:02]: Failed to send server broadcast message
+[06:23:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:23:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:23:02]: Failed to send server broadcast message
+[06:28:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:28:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:28:02]: Failed to send server broadcast message
+[06:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[06:30:17]: [0] Account Failed (6): ""
+[06:30:17]: [Warning] Empty error code received, dumping response:
+[06:30:17]: 
+[06:30:17]: [Connect] PendingConnection::Reset(true)
+[06:33:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:33:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:33:02]: Failed to send server broadcast message
+[06:38:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:38:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:38:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:38:03]: Failed to send server broadcast message
+[06:43:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:43:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:43:02]: Failed to send server broadcast message
+[06:48:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:48:01]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:48:02]: Failed to send server broadcast message
+[06:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:53:02]: Failed to send server broadcast message
+[06:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[06:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[06:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[06:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[06:58:02]: Failed to send server broadcast message
+[07:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[07:00:17]: [0] Account Failed (6): ""
+[07:00:17]: [Warning] Empty error code received, dumping response:
+[07:00:17]: 
+[07:00:17]: [Connect] PendingConnection::Reset(true)
+[07:03:01]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:03:02]: Failed to send server broadcast message
+[07:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:08:02]: Failed to send server broadcast message
+[07:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:13:02]: Failed to send server broadcast message
+[07:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:18:02]: Failed to send server broadcast message
+[07:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:23:02]: Failed to send server broadcast message
+[07:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:28:02]: Failed to send server broadcast message
+[07:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[07:30:17]: [0] Account Failed (6): ""
+[07:30:17]: [Warning] Empty error code received, dumping response:
+[07:30:17]: 
+[07:30:17]: [Connect] PendingConnection::Reset(true)
+[07:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:33:02]: Failed to send server broadcast message
+[07:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:38:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:38:03]: Failed to send server broadcast message
+[07:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:43:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:43:03]: Failed to send server broadcast message
+[07:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:48:02]: Failed to send server broadcast message
+[07:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:53:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:53:03]: Failed to send server broadcast message
+[07:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[07:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[07:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[07:58:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[07:58:03]: Failed to send server broadcast message
+[08:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[08:00:17]: [0] Account Failed (6): ""
+[08:00:17]: [Warning] Empty error code received, dumping response:
+[08:00:17]: 
+[08:00:17]: [Connect] PendingConnection::Reset(true)
+[08:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:03:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:03:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:03:03]: Failed to send server broadcast message
+[08:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:08:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:08:03]: Failed to send server broadcast message
+[08:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:13:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:13:03]: Failed to send server broadcast message
+[08:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:18:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:18:03]: Failed to send server broadcast message
+[08:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:23:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:23:03]: Failed to send server broadcast message
+[08:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:28:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:28:03]: Failed to send server broadcast message
+[08:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[08:30:17]: [0] Account Failed (6): ""
+[08:30:17]: [Warning] Empty error code received, dumping response:
+[08:30:17]: 
+[08:30:17]: [Connect] PendingConnection::Reset(true)
+[08:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:33:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:33:03]: Failed to send server broadcast message
+[08:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:38:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:38:03]: Failed to send server broadcast message
+[08:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:43:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:43:03]: Failed to send server broadcast message
+[08:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:48:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:48:03]: Failed to send server broadcast message
+[08:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:53:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:53:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:53:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:53:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:53:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:53:03]: Failed to send server broadcast message
+[08:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[08:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[08:58:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:58:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[08:58:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[08:58:03]: Failed to send server broadcast message
+[09:00:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[09:00:17]: [0] Account Failed (6): ""
+[09:00:17]: [Warning] Empty error code received, dumping response:
+[09:00:17]: 
+[09:00:17]: [Connect] PendingConnection::Reset(true)
+[09:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:03:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:03:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:03:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:03:03]: Failed to send server broadcast message
+[09:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:08:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:08:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:08:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:08:03]: Failed to send server broadcast message
+[09:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:13:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:13:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:13:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:13:03]: Failed to send server broadcast message
+[09:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:18:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:18:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:18:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:18:03]: Failed to send server broadcast message
+[09:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:23:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:23:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:23:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:23:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:23:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:23:03]: Failed to send server broadcast message
+[09:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:28:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:28:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:28:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:28:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:28:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:28:03]: Failed to send server broadcast message
+[09:30:17]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[09:30:17]: [0] Account Failed (6): ""
+[09:30:17]: [Warning] Empty error code received, dumping response:
+[09:30:17]: 
+[09:30:17]: [Connect] PendingConnection::Reset(true)
+[09:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:33:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:33:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:33:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:33:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:33:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:33:03]: Failed to send server broadcast message
+[09:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:38:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:38:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:38:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:38:03]: Failed to send server broadcast message
+[09:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:43:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:43:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:43:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:43:03]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:43:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:43:03]: Failed to send server broadcast message
+[09:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (2 times). Response: __
+[09:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[09:48:02]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:48:02]: [Http] Curl failed[0] with HTTP_0, retrying (0 times). Response: __
+[09:48:03]: CURL ERROR: (lobby-v2.klei.com) [6]Could not resolve host: lobby-v2.klei.com
+[09:48:03]: Failed to send server broadcast message

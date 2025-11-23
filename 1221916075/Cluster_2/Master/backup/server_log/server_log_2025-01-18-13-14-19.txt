@@ -1,0 +1,1877 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 66%
+	Available Physical Memory: 5435m/16235m
+	Available Page File: 5643m/21099m
+	Available Virtual Memory: 134213479m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 222k
+	Quota Page Pool Usage: 219k
+	Quota Peak Non Paged Pool Usage:14k
+	Quota Non Paged Pool Usage: 14k
+	Page File Usage: 5m
+	Peak Page File Usage: 5m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/1221916075/Cluster_2/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 647923
+[00:00:00]: Current time: Sat Jan 18 13:07:38 2025
+
+[00:00:00]: Don't Starve Together: 647923 WIN32
+[00:00:00]: Build Date: 3002
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -monitor_parent_process 22984 -persistent_storage_root APP:Klei/ -conf_dir DoNotStarveTogether -cluster Cluster_2 -fo -ownernetid 76561199182181803 -ownerdir 1221916075 -clouddir 1221916075 -backup_log_count 25 -backup_log_period 0 -ugc_directory D:\\Steam\\steamapps\\workshop -shard Master -secondary_log_prefix master -sigprefix DST_Master -token *********************************************************************************** 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (5244)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.39
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe is enabled in the firewall.
+[00:00:00]: WindowsFirewall - Application already authorized
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:00]: THREAD - started 'StreamInput' (36416)
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:00]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26120
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: Renderer initialize: Okay
+[00:00:00]: AnimManager initialize: Okay
+[00:00:00]: Buffers initialize: Okay
+[00:00:00]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:00]: GameSpecific initialize: Okay
+[00:00:00]: cGame::StartPlaying
+[00:00:00]: AppVersion::GetArchitecture() x64
+[00:00:00]: LOADING LUA
+[00:00:00]: DoLuaFile scripts/main.lua
+[00:00:00]: DoLuaFile loading buffer scripts/main.lua
+[00:00:00]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:02]:   taskgrouplist:	default	联机版	
+[00:00:02]:   taskgrouplist:	classic	经典	
+[00:00:02]:   taskgrouplist:	cave_default	地下	
+[00:00:02]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:02]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:02]: Running main.lua
+	
+[00:00:02]: Could not load modindex	
+[00:00:02]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:22]: [Workshop] Item query page 0, size: 7, total size: 7
+[00:00:22]: [Workshop] Item query queued IDs: 2287303119 1207269058 2510473186 2512988342 2764346098 3044756151 661253977
+[00:00:22]: [Workshop] Item query sent
+[00:00:23]: [Workshop] ItemQuery got this many results: 7, matching: 7
+[00:00:23]: [Workshop] ModQuery got 7 results
+[00:00:23]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:23]: [Workshop] ModQuery already have IDs: {0.59.9.5,2287303119} {2.16,1207269058} {2.3.12,2510473186} {1.1.0,2512988342} {1.4.1,2764346098} {1.17,3044756151} {11:15 2020-08-10,661253977}
+[00:00:23]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:23]: [Workshop] ItemQuery finished downloading everything
+[00:00:23]: SUCCESS: Loaded modoverrides.lua	
+[00:00:23]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:24]: LOADING LUA SUCCESS
+[00:00:24]: PlayerDeaths could not load morgue	
+[00:00:24]: PlayerHistory could not load player_history	
+[00:00:24]: ServerPreferences could not load server_preferences	
+[00:00:24]: ConsoleScreenSettings could not load consolescreen	
+[00:00:24]: bloom_enabled	true	
+[00:00:24]: OnFilesLoaded()	
+[00:00:24]: OnUpdatePurchaseStateComplete	
+[00:00:24]: Klump load on boot started.	
+[00:00:24]: Klump files loaded: 	0	
+[00:00:26]: 	Load FE	
+[00:00:27]: 	Load FE: done	
+[00:00:27]: THREAD - started 'FilesExistAsyncThread' (31620)
+[00:00:27]: FilesExistAsyncThread started (25311 files)...
+[00:00:27]: Check for write access: TRUE
+[00:00:27]: Check for read access: TRUE
+[00:00:27]: Available disk space for save files: 23478 MB
+[00:00:27]: ModIndex: Load sequence finished successfully.	
+[00:00:27]: Reset() returning
+[00:00:27]: [IPC] Signal 'DST_Master_Kill' opened  #0000000000000524
+[00:00:27]: [IPC] Registering handler for signal #0000000000000524
+[00:00:27]: [IPC] Handle #0000000000000524 added to the Eventhandles
+[00:00:27]: [IPC] Signal 'DST_Master_ShutdownNoSave' opened  #0000000000000770
+[00:00:27]: [IPC] Registering handler for signal #0000000000000770
+[00:00:27]: [IPC] Handle #0000000000000770 added to the Eventhandles
+[00:00:27]: [IPC] Signal 'DST_Master_Starting' opened  #0000000000000638
+[00:00:27]: [IPC] Sending signal... #0000000000000638
+[00:00:27]: [200] Account Communication Success (6)
+[00:00:27]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/1221916075/Cluster_2/Master/save/cached_userid
+[00:00:27]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:00:27]: Starting Dedicated Server Game	
+[00:00:27]: Network tick rate: U=15(2), D=0
+[00:00:27]: About to start a server with the following settings:
+[00:00:27]:   Dedicated: true
+[00:00:27]:   Online: true
+[00:00:27]:   Passworded: true
+[00:00:27]:   ServerPort: 10999
+[00:00:27]:   SteamAuthPort: 8766
+[00:00:27]:   SteamMasterServerPort: 27016
+[00:00:27]:   ClanID: false
+[00:00:27]:   ClanOnly: false
+[00:00:27]:   ClanAdmin: false
+[00:00:27]:   LanOnly: false
+[00:00:27]:   FriendsOnly: true
+[00:00:27]:   EnableAutosaver: true
+[00:00:27]:   EncodeUserPath: true
+[00:00:27]:   PVP: false
+[00:00:27]:   MaxPlayers: 6
+[00:00:27]:   GameMode: survival
+[00:00:27]:   OverridenDNS: 
+[00:00:27]:   PauseWhenEmpty: true
+[00:00:27]:   IdleTimeout: 1800s
+[00:00:27]:   VoteEnabled: false
+[00:00:27]:   InternetBroadcasting: true
+[00:00:28]: [Warning] Could not confirm port 10999 is open in the firewall. 
+[00:00:28]: Online Server Started on port: 10999
+[00:00:28]: SUCCESS: Loaded modoverrides.lua	
+[00:00:28]: Found a level data override file with these contents:	
+[00:00:28]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:28]: 	K: 	hideminimap	 V: 	false	
+[00:00:28]: 	K: 	id	 V: 	ENDLESS	
+[00:00:28]: 	K: 	location	 V: 	forest	
+[00:00:28]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:28]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:28]: 	K: 	name	 V: 	无尽	
+[00:00:28]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:28]: 	K: 	override_level_string	 V: 	false	
+[00:00:28]: 	K: 	overrides	 V: 	table: 00000000123908F0	
+[00:00:28]: 		K: 	alternatehunt	 V: 	default	
+[00:00:28]: 		K: 	angrybees	 V: 	default	
+[00:00:28]: 		K: 	antliontribute	 V: 	default	
+[00:00:28]: 		K: 	autumn	 V: 	default	
+[00:00:28]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:28]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:28]: 		K: 	bats_setting	 V: 	default	
+[00:00:28]: 		K: 	bearger	 V: 	default	
+[00:00:28]: 		K: 	beefalo	 V: 	default	
+[00:00:28]: 		K: 	beefaloheat	 V: 	default	
+[00:00:28]: 		K: 	beequeen	 V: 	default	
+[00:00:28]: 		K: 	bees	 V: 	default	
+[00:00:28]: 		K: 	bees_setting	 V: 	default	
+[00:00:28]: 		K: 	berrybush	 V: 	default	
+[00:00:28]: 		K: 	birds	 V: 	default	
+[00:00:28]: 		K: 	boons	 V: 	default	
+[00:00:28]: 		K: 	branching	 V: 	default	
+[00:00:28]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:28]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:28]: 		K: 	butterfly	 V: 	default	
+[00:00:28]: 		K: 	buzzard	 V: 	default	
+[00:00:28]: 		K: 	cactus	 V: 	default	
+[00:00:28]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:28]: 		K: 	carrot	 V: 	default	
+[00:00:28]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:28]: 		K: 	catcoon	 V: 	default	
+[00:00:28]: 		K: 	catcoons	 V: 	default	
+[00:00:28]: 		K: 	chess	 V: 	default	
+[00:00:28]: 		K: 	cookiecutters	 V: 	default	
+[00:00:28]: 		K: 	crabking	 V: 	default	
+[00:00:28]: 		K: 	crow_carnival	 V: 	default	
+[00:00:28]: 		K: 	darkness	 V: 	default	
+[00:00:28]: 		K: 	day	 V: 	default	
+[00:00:28]: 		K: 	daywalker2	 V: 	default	
+[00:00:28]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:28]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:28]: 		K: 	deerclops	 V: 	default	
+[00:00:28]: 		K: 	dragonfly	 V: 	default	
+[00:00:28]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:28]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:28]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:28]: 		K: 	eyeofterror	 V: 	default	
+[00:00:28]: 		K: 	fishschools	 V: 	default	
+[00:00:28]: 		K: 	flint	 V: 	default	
+[00:00:28]: 		K: 	flowers	 V: 	default	
+[00:00:28]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:28]: 		K: 	frograin	 V: 	default	
+[00:00:28]: 		K: 	frogs	 V: 	default	
+[00:00:28]: 		K: 	fruitfly	 V: 	default	
+[00:00:28]: 		K: 	ghostenabled	 V: 	always	
+[00:00:28]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:28]: 		K: 	gnarwail	 V: 	default	
+[00:00:28]: 		K: 	goosemoose	 V: 	default	
+[00:00:28]: 		K: 	grass	 V: 	default	
+[00:00:28]: 		K: 	grassgekkos	 V: 	default	
+[00:00:28]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:28]: 		K: 	has_ocean	 V: 	true	
+[00:00:28]: 		K: 	healthpenalty	 V: 	always	
+[00:00:28]: 		K: 	hound_mounds	 V: 	default	
+[00:00:28]: 		K: 	houndmound	 V: 	default	
+[00:00:28]: 		K: 	hounds	 V: 	default	
+[00:00:28]: 		K: 	hunger	 V: 	default	
+[00:00:28]: 		K: 	hunt	 V: 	default	
+[00:00:28]: 		K: 	junkyard	 V: 	default	
+[00:00:28]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:28]: 		K: 	klaus	 V: 	default	
+[00:00:28]: 		K: 	krampus	 V: 	default	
+[00:00:28]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:28]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:28]: 		K: 	liefs	 V: 	default	
+[00:00:28]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:28]: 		K: 	lightning	 V: 	default	
+[00:00:28]: 		K: 	lightninggoat	 V: 	default	
+[00:00:28]: 		K: 	loop	 V: 	default	
+[00:00:28]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:28]: 		K: 	lureplants	 V: 	default	
+[00:00:28]: 		K: 	malbatross	 V: 	default	
+[00:00:28]: 		K: 	marshbush	 V: 	default	
+[00:00:28]: 		K: 	merm	 V: 	default	
+[00:00:28]: 		K: 	merms	 V: 	default	
+[00:00:28]: 		K: 	meteorshowers	 V: 	default	
+[00:00:28]: 		K: 	meteorspawner	 V: 	default	
+[00:00:28]: 		K: 	moles	 V: 	default	
+[00:00:28]: 		K: 	moles_setting	 V: 	default	
+[00:00:28]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:28]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:28]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:28]: 		K: 	moon_carrot	 V: 	default	
+[00:00:28]: 		K: 	moon_fissure	 V: 	default	
+[00:00:28]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:28]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:28]: 		K: 	moon_rock	 V: 	default	
+[00:00:28]: 		K: 	moon_sapling	 V: 	default	
+[00:00:28]: 		K: 	moon_spider	 V: 	default	
+[00:00:28]: 		K: 	moon_spiders	 V: 	default	
+[00:00:28]: 		K: 	moon_starfish	 V: 	default	
+[00:00:28]: 		K: 	moon_tree	 V: 	default	
+[00:00:28]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:28]: 		K: 	mosquitos	 V: 	default	
+[00:00:28]: 		K: 	mushroom	 V: 	default	
+[00:00:28]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:28]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:28]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:28]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:28]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:28]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:28]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:28]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:28]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:28]: 		K: 	otters_setting	 V: 	default	
+[00:00:28]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:28]: 		K: 	palmconetree	 V: 	default	
+[00:00:28]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:28]: 		K: 	penguins	 V: 	default	
+[00:00:28]: 		K: 	penguins_moon	 V: 	default	
+[00:00:28]: 		K: 	perd	 V: 	default	
+[00:00:28]: 		K: 	petrification	 V: 	default	
+[00:00:28]: 		K: 	pigs	 V: 	default	
+[00:00:28]: 		K: 	pigs_setting	 V: 	default	
+[00:00:28]: 		K: 	pirateraids	 V: 	default	
+[00:00:28]: 		K: 	ponds	 V: 	default	
+[00:00:28]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:28]: 		K: 	portalresurection	 V: 	always	
+[00:00:28]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:28]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:28]: 		K: 	rabbits	 V: 	default	
+[00:00:28]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:28]: 		K: 	reeds	 V: 	default	
+[00:00:28]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:28]: 		K: 	regrowth	 V: 	default	
+[00:00:28]: 		K: 	resettime	 V: 	none	
+[00:00:28]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:28]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:28]: 		K: 	roads	 V: 	default	
+[00:00:28]: 		K: 	rock	 V: 	default	
+[00:00:28]: 		K: 	rock_ice	 V: 	default	
+[00:00:28]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:28]: 		K: 	sapling	 V: 	default	
+[00:00:28]: 		K: 	season_start	 V: 	default	
+[00:00:28]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:28]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:28]: 		K: 	sharkboi	 V: 	default	
+[00:00:28]: 		K: 	sharks	 V: 	default	
+[00:00:28]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:28]: 		K: 	spawnprotection	 V: 	default	
+[00:00:28]: 		K: 	specialevent	 V: 	default	
+[00:00:28]: 		K: 	spider_warriors	 V: 	default	
+[00:00:28]: 		K: 	spiderqueen	 V: 	default	
+[00:00:28]: 		K: 	spiders	 V: 	default	
+[00:00:28]: 		K: 	spiders_setting	 V: 	default	
+[00:00:28]: 		K: 	spring	 V: 	default	
+[00:00:28]: 		K: 	squid	 V: 	default	
+[00:00:28]: 		K: 	stageplays	 V: 	default	
+[00:00:28]: 		K: 	start_location	 V: 	default	
+[00:00:28]: 		K: 	summer	 V: 	default	
+[00:00:28]: 		K: 	summerhounds	 V: 	default	
+[00:00:28]: 		K: 	tallbirds	 V: 	default	
+[00:00:28]: 		K: 	task_set	 V: 	default	
+[00:00:28]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:28]: 		K: 	tentacles	 V: 	default	
+[00:00:28]: 		K: 	terrariumchest	 V: 	default	
+[00:00:28]: 		K: 	touchstone	 V: 	default	
+[00:00:28]: 		K: 	trees	 V: 	default	
+[00:00:28]: 		K: 	tumbleweed	 V: 	default	
+[00:00:28]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:28]: 		K: 	walrus	 V: 	default	
+[00:00:28]: 		K: 	walrus_setting	 V: 	default	
+[00:00:28]: 		K: 	wasps	 V: 	default	
+[00:00:28]: 		K: 	weather	 V: 	default	
+[00:00:28]: 		K: 	wildfires	 V: 	default	
+[00:00:28]: 		K: 	winter	 V: 	default	
+[00:00:28]: 		K: 	winterhounds	 V: 	default	
+[00:00:28]: 		K: 	winters_feast	 V: 	default	
+[00:00:28]: 		K: 	wobsters	 V: 	default	
+[00:00:28]: 		K: 	world_size	 V: 	default	
+[00:00:28]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:28]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:28]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:28]: 	K: 	playstyle	 V: 	endless	
+[00:00:28]: 	K: 	random_set_pieces	 V: 	table: 0000000012390BC0	
+[00:00:28]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:28]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:28]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:28]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:28]: 		K: 	5	 V: 	Chessy_1	
+[00:00:28]: 		K: 	6	 V: 	Chessy_2	
+[00:00:28]: 		K: 	7	 V: 	Chessy_3	
+[00:00:28]: 		K: 	8	 V: 	Chessy_4	
+[00:00:28]: 		K: 	9	 V: 	Chessy_5	
+[00:00:28]: 		K: 	10	 V: 	Chessy_6	
+[00:00:28]: 		K: 	11	 V: 	Maxwell1	
+[00:00:28]: 		K: 	12	 V: 	Maxwell2	
+[00:00:28]: 		K: 	13	 V: 	Maxwell3	
+[00:00:28]: 		K: 	14	 V: 	Maxwell4	
+[00:00:28]: 		K: 	15	 V: 	Maxwell6	
+[00:00:28]: 		K: 	16	 V: 	Maxwell7	
+[00:00:28]: 		K: 	17	 V: 	Warzone_1	
+[00:00:28]: 		K: 	18	 V: 	Warzone_2	
+[00:00:28]: 		K: 	19	 V: 	Warzone_3	
+[00:00:28]: 	K: 	required_prefabs	 V: 	table: 0000000012392470	
+[00:00:28]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:28]: 	K: 	required_setpieces	 V: 	table: 0000000012394C70	
+[00:00:28]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:28]: 		K: 	2	 V: 	Maxwell5	
+[00:00:28]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:28]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:28]: 	K: 	settings_name	 V: 	无尽	
+[00:00:28]: 	K: 	substitutes	 V: 	table: 00000000123942C0	
+[00:00:28]: 	K: 	version	 V: 	4	
+[00:00:28]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:28]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:28]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:28]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:28]: Overwriting savedata with level data file.	
+[00:00:28]: Not applying world gen overrides.	
+[00:00:28]: Collecting garbage...
+[00:00:28]: lua_gc took 0.07 seconds
+[00:00:28]: ~ShardLuaProxy()
+[00:00:28]: ~cEventLeaderboardProxy()
+[00:00:28]: ~ItemServerLuaProxy()
+[00:00:28]: ~InventoryLuaProxy()
+[00:00:28]: ~NetworkLuaProxy()
+[00:00:28]: ~SimLuaProxy()
+[00:00:28]: FilesExistAsyncThread aborted.
+[00:00:28]: ... FilesExistAsyncThread complete
+[00:00:28]: lua_close took 0.09 seconds
+[00:00:28]: ReleaseAll
+[00:00:28]: ReleaseAll Finished
+[00:00:28]: cGame::StartPlaying
+[00:00:28]: AppVersion::GetArchitecture() x64
+[00:00:28]: LOADING LUA
+[00:00:28]: DoLuaFile scripts/main.lua
+[00:00:28]: DoLuaFile loading buffer scripts/main.lua
+[00:00:28]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:30]:   taskgrouplist:	default	联机版	
+[00:00:30]:   taskgrouplist:	classic	经典	
+[00:00:30]:   taskgrouplist:	cave_default	地下	
+[00:00:30]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:30]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:30]: Running main.lua
+	
+[00:00:30]: loaded modindex	
+[00:00:30]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:30]: SUCCESS: Loaded modoverrides.lua	
+[00:00:30]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:30]: LOADING LUA SUCCESS
+[00:00:30]: PlayerDeaths could not load morgue	
+[00:00:30]: PlayerHistory could not load player_history	
+[00:00:30]: ServerPreferences could not load server_preferences	
+[00:00:30]: ConsoleScreenSettings could not load consolescreen	
+[00:00:30]: bloom_enabled	true	
+[00:00:30]: OnFilesLoaded()	
+[00:00:30]: OnUpdatePurchaseStateComplete	
+[00:00:30]: SUCCESS: Loaded modoverrides.lua	
+[00:00:30]: Found a level data override file with these contents:	
+[00:00:30]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	hideminimap	 V: 	false	
+[00:00:30]: 	K: 	id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	location	 V: 	forest	
+[00:00:30]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:30]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:30]: 	K: 	name	 V: 	无尽	
+[00:00:30]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:30]: 	K: 	override_level_string	 V: 	false	
+[00:00:30]: 	K: 	overrides	 V: 	table: 0000000017957010	
+[00:00:30]: 		K: 	alternatehunt	 V: 	default	
+[00:00:30]: 		K: 	angrybees	 V: 	default	
+[00:00:30]: 		K: 	antliontribute	 V: 	default	
+[00:00:30]: 		K: 	autumn	 V: 	default	
+[00:00:30]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:30]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:30]: 		K: 	bats_setting	 V: 	default	
+[00:00:30]: 		K: 	bearger	 V: 	default	
+[00:00:30]: 		K: 	beefalo	 V: 	default	
+[00:00:30]: 		K: 	beefaloheat	 V: 	default	
+[00:00:30]: 		K: 	beequeen	 V: 	default	
+[00:00:30]: 		K: 	bees	 V: 	default	
+[00:00:30]: 		K: 	bees_setting	 V: 	default	
+[00:00:30]: 		K: 	berrybush	 V: 	default	
+[00:00:30]: 		K: 	birds	 V: 	default	
+[00:00:30]: 		K: 	boons	 V: 	default	
+[00:00:30]: 		K: 	branching	 V: 	default	
+[00:00:30]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:30]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:30]: 		K: 	butterfly	 V: 	default	
+[00:00:30]: 		K: 	buzzard	 V: 	default	
+[00:00:30]: 		K: 	cactus	 V: 	default	
+[00:00:30]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:30]: 		K: 	carrot	 V: 	default	
+[00:00:30]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:30]: 		K: 	catcoon	 V: 	default	
+[00:00:30]: 		K: 	catcoons	 V: 	default	
+[00:00:30]: 		K: 	chess	 V: 	default	
+[00:00:30]: 		K: 	cookiecutters	 V: 	default	
+[00:00:30]: 		K: 	crabking	 V: 	default	
+[00:00:30]: 		K: 	crow_carnival	 V: 	default	
+[00:00:30]: 		K: 	darkness	 V: 	default	
+[00:00:30]: 		K: 	day	 V: 	default	
+[00:00:30]: 		K: 	daywalker2	 V: 	default	
+[00:00:30]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:30]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	deerclops	 V: 	default	
+[00:00:30]: 		K: 	dragonfly	 V: 	default	
+[00:00:30]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:30]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:30]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:30]: 		K: 	eyeofterror	 V: 	default	
+[00:00:30]: 		K: 	fishschools	 V: 	default	
+[00:00:30]: 		K: 	flint	 V: 	default	
+[00:00:30]: 		K: 	flowers	 V: 	default	
+[00:00:30]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:30]: 		K: 	frograin	 V: 	default	
+[00:00:30]: 		K: 	frogs	 V: 	default	
+[00:00:30]: 		K: 	fruitfly	 V: 	default	
+[00:00:30]: 		K: 	ghostenabled	 V: 	always	
+[00:00:30]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:30]: 		K: 	gnarwail	 V: 	default	
+[00:00:30]: 		K: 	goosemoose	 V: 	default	
+[00:00:30]: 		K: 	grass	 V: 	default	
+[00:00:30]: 		K: 	grassgekkos	 V: 	default	
+[00:00:30]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:30]: 		K: 	has_ocean	 V: 	true	
+[00:00:30]: 		K: 	healthpenalty	 V: 	always	
+[00:00:30]: 		K: 	hound_mounds	 V: 	default	
+[00:00:30]: 		K: 	houndmound	 V: 	default	
+[00:00:30]: 		K: 	hounds	 V: 	default	
+[00:00:30]: 		K: 	hunger	 V: 	default	
+[00:00:30]: 		K: 	hunt	 V: 	default	
+[00:00:30]: 		K: 	junkyard	 V: 	default	
+[00:00:30]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:30]: 		K: 	klaus	 V: 	default	
+[00:00:30]: 		K: 	krampus	 V: 	default	
+[00:00:30]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:30]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:30]: 		K: 	liefs	 V: 	default	
+[00:00:30]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:30]: 		K: 	lightning	 V: 	default	
+[00:00:30]: 		K: 	lightninggoat	 V: 	default	
+[00:00:30]: 		K: 	loop	 V: 	default	
+[00:00:30]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:30]: 		K: 	lureplants	 V: 	default	
+[00:00:30]: 		K: 	malbatross	 V: 	default	
+[00:00:30]: 		K: 	marshbush	 V: 	default	
+[00:00:30]: 		K: 	merm	 V: 	default	
+[00:00:30]: 		K: 	merms	 V: 	default	
+[00:00:30]: 		K: 	meteorshowers	 V: 	default	
+[00:00:30]: 		K: 	meteorspawner	 V: 	default	
+[00:00:30]: 		K: 	moles	 V: 	default	
+[00:00:30]: 		K: 	moles_setting	 V: 	default	
+[00:00:30]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:30]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:30]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:30]: 		K: 	moon_carrot	 V: 	default	
+[00:00:30]: 		K: 	moon_fissure	 V: 	default	
+[00:00:30]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:30]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:30]: 		K: 	moon_rock	 V: 	default	
+[00:00:30]: 		K: 	moon_sapling	 V: 	default	
+[00:00:30]: 		K: 	moon_spider	 V: 	default	
+[00:00:30]: 		K: 	moon_spiders	 V: 	default	
+[00:00:30]: 		K: 	moon_starfish	 V: 	default	
+[00:00:30]: 		K: 	moon_tree	 V: 	default	
+[00:00:30]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	mosquitos	 V: 	default	
+[00:00:30]: 		K: 	mushroom	 V: 	default	
+[00:00:30]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:30]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:30]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:30]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:30]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:30]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:30]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:30]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:30]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:30]: 		K: 	otters_setting	 V: 	default	
+[00:00:30]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:30]: 		K: 	palmconetree	 V: 	default	
+[00:00:30]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	penguins	 V: 	default	
+[00:00:30]: 		K: 	penguins_moon	 V: 	default	
+[00:00:30]: 		K: 	perd	 V: 	default	
+[00:00:30]: 		K: 	petrification	 V: 	default	
+[00:00:30]: 		K: 	pigs	 V: 	default	
+[00:00:30]: 		K: 	pigs_setting	 V: 	default	
+[00:00:30]: 		K: 	pirateraids	 V: 	default	
+[00:00:30]: 		K: 	ponds	 V: 	default	
+[00:00:30]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:30]: 		K: 	portalresurection	 V: 	always	
+[00:00:30]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:30]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:30]: 		K: 	rabbits	 V: 	default	
+[00:00:30]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:30]: 		K: 	reeds	 V: 	default	
+[00:00:30]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:30]: 		K: 	regrowth	 V: 	default	
+[00:00:30]: 		K: 	resettime	 V: 	none	
+[00:00:30]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:30]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:30]: 		K: 	roads	 V: 	default	
+[00:00:30]: 		K: 	rock	 V: 	default	
+[00:00:30]: 		K: 	rock_ice	 V: 	default	
+[00:00:30]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:30]: 		K: 	sapling	 V: 	default	
+[00:00:30]: 		K: 	season_start	 V: 	default	
+[00:00:30]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:30]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:30]: 		K: 	sharkboi	 V: 	default	
+[00:00:30]: 		K: 	sharks	 V: 	default	
+[00:00:30]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:30]: 		K: 	spawnprotection	 V: 	default	
+[00:00:30]: 		K: 	specialevent	 V: 	default	
+[00:00:30]: 		K: 	spider_warriors	 V: 	default	
+[00:00:30]: 		K: 	spiderqueen	 V: 	default	
+[00:00:30]: 		K: 	spiders	 V: 	default	
+[00:00:30]: 		K: 	spiders_setting	 V: 	default	
+[00:00:30]: 		K: 	spring	 V: 	default	
+[00:00:30]: 		K: 	squid	 V: 	default	
+[00:00:30]: 		K: 	stageplays	 V: 	default	
+[00:00:30]: 		K: 	start_location	 V: 	default	
+[00:00:30]: 		K: 	summer	 V: 	default	
+[00:00:30]: 		K: 	summerhounds	 V: 	default	
+[00:00:30]: 		K: 	tallbirds	 V: 	default	
+[00:00:30]: 		K: 	task_set	 V: 	default	
+[00:00:30]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:30]: 		K: 	tentacles	 V: 	default	
+[00:00:30]: 		K: 	terrariumchest	 V: 	default	
+[00:00:30]: 		K: 	touchstone	 V: 	default	
+[00:00:30]: 		K: 	trees	 V: 	default	
+[00:00:30]: 		K: 	tumbleweed	 V: 	default	
+[00:00:30]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:30]: 		K: 	walrus	 V: 	default	
+[00:00:30]: 		K: 	walrus_setting	 V: 	default	
+[00:00:30]: 		K: 	wasps	 V: 	default	
+[00:00:30]: 		K: 	weather	 V: 	default	
+[00:00:30]: 		K: 	wildfires	 V: 	default	
+[00:00:30]: 		K: 	winter	 V: 	default	
+[00:00:30]: 		K: 	winterhounds	 V: 	default	
+[00:00:30]: 		K: 	winters_feast	 V: 	default	
+[00:00:30]: 		K: 	wobsters	 V: 	default	
+[00:00:30]: 		K: 	world_size	 V: 	default	
+[00:00:30]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:30]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:30]: 	K: 	playstyle	 V: 	endless	
+[00:00:30]: 	K: 	random_set_pieces	 V: 	table: 0000000017957100	
+[00:00:30]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:30]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:30]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:30]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:30]: 		K: 	5	 V: 	Chessy_1	
+[00:00:30]: 		K: 	6	 V: 	Chessy_2	
+[00:00:30]: 		K: 	7	 V: 	Chessy_3	
+[00:00:30]: 		K: 	8	 V: 	Chessy_4	
+[00:00:30]: 		K: 	9	 V: 	Chessy_5	
+[00:00:30]: 		K: 	10	 V: 	Chessy_6	
+[00:00:30]: 		K: 	11	 V: 	Maxwell1	
+[00:00:30]: 		K: 	12	 V: 	Maxwell2	
+[00:00:30]: 		K: 	13	 V: 	Maxwell3	
+[00:00:30]: 		K: 	14	 V: 	Maxwell4	
+[00:00:30]: 		K: 	15	 V: 	Maxwell6	
+[00:00:30]: 		K: 	16	 V: 	Maxwell7	
+[00:00:30]: 		K: 	17	 V: 	Warzone_1	
+[00:00:30]: 		K: 	18	 V: 	Warzone_2	
+[00:00:30]: 		K: 	19	 V: 	Warzone_3	
+[00:00:30]: 	K: 	required_prefabs	 V: 	table: 0000000017957290	
+[00:00:30]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:30]: 	K: 	required_setpieces	 V: 	table: 00000000179569D0	
+[00:00:30]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:30]: 		K: 	2	 V: 	Maxwell5	
+[00:00:30]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	settings_name	 V: 	无尽	
+[00:00:30]: 	K: 	substitutes	 V: 	table: 0000000017956CA0	
+[00:00:30]: 	K: 	version	 V: 	4	
+[00:00:30]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:30]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:30]: Overwriting savedata with level data file.	
+[00:00:30]: Not applying world gen overrides.	
+[00:00:30]: [IPC] Signal 'DST_Master_WorldGen' opened  #00000000000008A0
+[00:00:30]: [IPC] Sending signal... #00000000000008A0
+[00:00:30]: WorldSim::SimThread::SimThread()
+[00:00:30]: ABOUT TO INSTALL STACKTRACE
+[00:00:30]: DoLuaFile scripts/stacktrace.lua
+[00:00:30]: DoLuaFile loading buffer scripts/stacktrace.lua
+[00:00:30]: INSTALLED STACKTRACE
+[00:00:30]: Engine Seed: (1737176888 + 210663020) & 0x7FFFFFFF = 1947839908
+[00:00:30]: WorldSim::SimThread::SimThread() complete
+[00:00:30]: THREAD - started 'WorldSim' (8120)
+[00:00:30]: WorldSim::SimThread::Main()
+[00:00:30]: DoLuaFile scripts/worldgen_main.lua
+[00:00:30]: DoLuaFile loading buffer scripts/worldgen_main.lua
+[00:00:30]: Check for write access: TRUE
+[00:00:30]: Check for read access: TRUE
+[00:00:30]: Available disk space for save files: 23474 MB
+[00:00:30]: ModIndex: Load sequence finished successfully.	
+[00:00:30]: Reset() returning
+[00:00:30]: DLC enabled : 	false	
+[00:00:30]:   taskgrouplist:	default	Together	
+[00:00:30]:   taskgrouplist:	classic	Classic	
+[00:00:30]:   taskgrouplist:	cave_default	Underground	
+[00:00:30]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:30]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:30]: running worldgen_main.lua
+	
+[00:00:30]: SEED = 	1947839908	
+[00:00:30]: Generating world with these parameters:	
+[00:00:30]: level_type	SURVIVAL	
+[00:00:30]: level_data:	
+[00:00:30]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	hideminimap	 V: 	false	
+[00:00:30]: 	K: 	id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	location	 V: 	forest	
+[00:00:30]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:30]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:30]: 	K: 	name	 V: 	无尽	
+[00:00:30]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:30]: 	K: 	override_level_string	 V: 	false	
+[00:00:30]: 	K: 	overrides	 V: 	table: 000000000D255890	
+[00:00:30]: 		K: 	alternatehunt	 V: 	default	
+[00:00:30]: 		K: 	angrybees	 V: 	default	
+[00:00:30]: 		K: 	antliontribute	 V: 	default	
+[00:00:30]: 		K: 	autumn	 V: 	default	
+[00:00:30]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:30]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:30]: 		K: 	bats_setting	 V: 	default	
+[00:00:30]: 		K: 	bearger	 V: 	default	
+[00:00:30]: 		K: 	beefalo	 V: 	default	
+[00:00:30]: 		K: 	beefaloheat	 V: 	default	
+[00:00:30]: 		K: 	beequeen	 V: 	default	
+[00:00:30]: 		K: 	bees	 V: 	default	
+[00:00:30]: 		K: 	bees_setting	 V: 	default	
+[00:00:30]: 		K: 	berrybush	 V: 	default	
+[00:00:30]: 		K: 	birds	 V: 	default	
+[00:00:30]: 		K: 	boons	 V: 	default	
+[00:00:30]: 		K: 	branching	 V: 	default	
+[00:00:30]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:30]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:30]: 		K: 	butterfly	 V: 	default	
+[00:00:30]: 		K: 	buzzard	 V: 	default	
+[00:00:30]: 		K: 	cactus	 V: 	default	
+[00:00:30]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:30]: 		K: 	carrot	 V: 	default	
+[00:00:30]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:30]: 		K: 	catcoon	 V: 	default	
+[00:00:30]: 		K: 	catcoons	 V: 	default	
+[00:00:30]: 		K: 	chess	 V: 	default	
+[00:00:30]: 		K: 	cookiecutters	 V: 	default	
+[00:00:30]: 		K: 	crabking	 V: 	default	
+[00:00:30]: 		K: 	crow_carnival	 V: 	default	
+[00:00:30]: 		K: 	darkness	 V: 	default	
+[00:00:30]: 		K: 	day	 V: 	default	
+[00:00:30]: 		K: 	daywalker2	 V: 	default	
+[00:00:30]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:30]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	deerclops	 V: 	default	
+[00:00:30]: 		K: 	dragonfly	 V: 	default	
+[00:00:30]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:30]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:30]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:30]: 		K: 	eyeofterror	 V: 	default	
+[00:00:30]: 		K: 	fishschools	 V: 	default	
+[00:00:30]: 		K: 	flint	 V: 	default	
+[00:00:30]: 		K: 	flowers	 V: 	default	
+[00:00:30]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:30]: 		K: 	frograin	 V: 	default	
+[00:00:30]: 		K: 	frogs	 V: 	default	
+[00:00:30]: 		K: 	fruitfly	 V: 	default	
+[00:00:30]: 		K: 	ghostenabled	 V: 	always	
+[00:00:30]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:30]: 		K: 	gnarwail	 V: 	default	
+[00:00:30]: 		K: 	goosemoose	 V: 	default	
+[00:00:30]: 		K: 	grass	 V: 	default	
+[00:00:30]: 		K: 	grassgekkos	 V: 	default	
+[00:00:30]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:30]: 		K: 	has_ocean	 V: 	true	
+[00:00:30]: 		K: 	healthpenalty	 V: 	always	
+[00:00:30]: 		K: 	hound_mounds	 V: 	default	
+[00:00:30]: 		K: 	houndmound	 V: 	default	
+[00:00:30]: 		K: 	hounds	 V: 	default	
+[00:00:30]: 		K: 	hunger	 V: 	default	
+[00:00:30]: 		K: 	hunt	 V: 	default	
+[00:00:30]: 		K: 	junkyard	 V: 	default	
+[00:00:30]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:30]: 		K: 	klaus	 V: 	default	
+[00:00:30]: 		K: 	krampus	 V: 	default	
+[00:00:30]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:30]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:30]: 		K: 	liefs	 V: 	default	
+[00:00:30]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:30]: 		K: 	lightning	 V: 	default	
+[00:00:30]: 		K: 	lightninggoat	 V: 	default	
+[00:00:30]: 		K: 	loop	 V: 	default	
+[00:00:30]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:30]: 		K: 	lureplants	 V: 	default	
+[00:00:30]: 		K: 	malbatross	 V: 	default	
+[00:00:30]: 		K: 	marshbush	 V: 	default	
+[00:00:30]: 		K: 	merm	 V: 	default	
+[00:00:30]: 		K: 	merms	 V: 	default	
+[00:00:30]: 		K: 	meteorshowers	 V: 	default	
+[00:00:30]: 		K: 	meteorspawner	 V: 	default	
+[00:00:30]: 		K: 	moles	 V: 	default	
+[00:00:30]: 		K: 	moles_setting	 V: 	default	
+[00:00:30]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:30]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:30]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:30]: 		K: 	moon_carrot	 V: 	default	
+[00:00:30]: 		K: 	moon_fissure	 V: 	default	
+[00:00:30]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:30]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:30]: 		K: 	moon_rock	 V: 	default	
+[00:00:30]: 		K: 	moon_sapling	 V: 	default	
+[00:00:30]: 		K: 	moon_spider	 V: 	default	
+[00:00:30]: 		K: 	moon_spiders	 V: 	default	
+[00:00:30]: 		K: 	moon_starfish	 V: 	default	
+[00:00:30]: 		K: 	moon_tree	 V: 	default	
+[00:00:30]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	mosquitos	 V: 	default	
+[00:00:30]: 		K: 	mushroom	 V: 	default	
+[00:00:30]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:30]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:30]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:30]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:30]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:30]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:30]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:30]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:30]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:30]: 		K: 	otters_setting	 V: 	default	
+[00:00:30]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:30]: 		K: 	palmconetree	 V: 	default	
+[00:00:30]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:30]: 		K: 	penguins	 V: 	default	
+[00:00:30]: 		K: 	penguins_moon	 V: 	default	
+[00:00:30]: 		K: 	perd	 V: 	default	
+[00:00:30]: 		K: 	petrification	 V: 	default	
+[00:00:30]: 		K: 	pigs	 V: 	default	
+[00:00:30]: 		K: 	pigs_setting	 V: 	default	
+[00:00:30]: 		K: 	pirateraids	 V: 	default	
+[00:00:30]: 		K: 	ponds	 V: 	default	
+[00:00:30]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:30]: 		K: 	portalresurection	 V: 	always	
+[00:00:30]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:30]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:30]: 		K: 	rabbits	 V: 	default	
+[00:00:30]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:30]: 		K: 	reeds	 V: 	default	
+[00:00:30]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:30]: 		K: 	regrowth	 V: 	default	
+[00:00:30]: 		K: 	resettime	 V: 	none	
+[00:00:30]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:30]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:30]: 		K: 	roads	 V: 	default	
+[00:00:30]: 		K: 	rock	 V: 	default	
+[00:00:30]: 		K: 	rock_ice	 V: 	default	
+[00:00:30]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:30]: 		K: 	sapling	 V: 	default	
+[00:00:30]: 		K: 	season_start	 V: 	default	
+[00:00:30]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:30]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:30]: 		K: 	sharkboi	 V: 	default	
+[00:00:30]: 		K: 	sharks	 V: 	default	
+[00:00:30]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:30]: 		K: 	spawnprotection	 V: 	default	
+[00:00:30]: 		K: 	specialevent	 V: 	default	
+[00:00:30]: 		K: 	spider_warriors	 V: 	default	
+[00:00:30]: 		K: 	spiderqueen	 V: 	default	
+[00:00:30]: 		K: 	spiders	 V: 	default	
+[00:00:30]: 		K: 	spiders_setting	 V: 	default	
+[00:00:30]: 		K: 	spring	 V: 	default	
+[00:00:30]: 		K: 	squid	 V: 	default	
+[00:00:30]: 		K: 	stageplays	 V: 	default	
+[00:00:30]: 		K: 	start_location	 V: 	default	
+[00:00:30]: 		K: 	summer	 V: 	default	
+[00:00:30]: 		K: 	summerhounds	 V: 	default	
+[00:00:30]: 		K: 	tallbirds	 V: 	default	
+[00:00:30]: 		K: 	task_set	 V: 	default	
+[00:00:30]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:30]: 		K: 	tentacles	 V: 	default	
+[00:00:30]: 		K: 	terrariumchest	 V: 	default	
+[00:00:30]: 		K: 	touchstone	 V: 	default	
+[00:00:30]: 		K: 	trees	 V: 	default	
+[00:00:30]: 		K: 	tumbleweed	 V: 	default	
+[00:00:30]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:30]: 		K: 	walrus	 V: 	default	
+[00:00:30]: 		K: 	walrus_setting	 V: 	default	
+[00:00:30]: 		K: 	wasps	 V: 	default	
+[00:00:30]: 		K: 	weather	 V: 	default	
+[00:00:30]: 		K: 	wildfires	 V: 	default	
+[00:00:30]: 		K: 	winter	 V: 	default	
+[00:00:30]: 		K: 	winterhounds	 V: 	default	
+[00:00:30]: 		K: 	winters_feast	 V: 	default	
+[00:00:30]: 		K: 	wobsters	 V: 	default	
+[00:00:30]: 		K: 	world_size	 V: 	default	
+[00:00:30]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:30]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:30]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:30]: 	K: 	playstyle	 V: 	endless	
+[00:00:30]: 	K: 	random_set_pieces	 V: 	table: 000000000D254DF0	
+[00:00:30]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:30]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:30]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:30]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:30]: 		K: 	5	 V: 	Chessy_1	
+[00:00:30]: 		K: 	6	 V: 	Chessy_2	
+[00:00:30]: 		K: 	7	 V: 	Chessy_3	
+[00:00:30]: 		K: 	8	 V: 	Chessy_4	
+[00:00:30]: 		K: 	9	 V: 	Chessy_5	
+[00:00:30]: 		K: 	10	 V: 	Chessy_6	
+[00:00:30]: 		K: 	11	 V: 	Maxwell1	
+[00:00:30]: 		K: 	12	 V: 	Maxwell2	
+[00:00:30]: 		K: 	13	 V: 	Maxwell3	
+[00:00:30]: 		K: 	14	 V: 	Maxwell4	
+[00:00:30]: 		K: 	15	 V: 	Maxwell6	
+[00:00:30]: 		K: 	16	 V: 	Maxwell7	
+[00:00:30]: 		K: 	17	 V: 	Warzone_1	
+[00:00:30]: 		K: 	18	 V: 	Warzone_2	
+[00:00:30]: 		K: 	19	 V: 	Warzone_3	
+[00:00:30]: 	K: 	required_prefabs	 V: 	table: 000000000D254BC0	
+[00:00:30]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:30]: 	K: 	required_setpieces	 V: 	table: 000000000D2538B0	
+[00:00:30]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:30]: 		K: 	2	 V: 	Maxwell5	
+[00:00:30]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	settings_name	 V: 	无尽	
+[00:00:30]: 	K: 	substitutes	 V: 	table: 000000000D253770	
+[00:00:30]: 	K: 	version	 V: 	4	
+[00:00:30]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:30]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:30]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:30]: 
+#######
+#
+# Generating SURVIVAL Mode Level
+#
+#######
+	
+[00:00:30]: Prefab Swap Selection: regular grass	
+[00:00:30]: Prefab Swap Selection: regular twigs	
+[00:00:30]: Prefab Swap Selection: juicy berries	
+[00:00:30]: Sculptures_1 added to task Lightning Bluff	
+[00:00:30]: Maxwell5 added to task Great Plains	
+[00:00:30]: Sculptures_2 added to task Badlands	
+[00:00:30]: Maxwell2 added to task Beeeees!	
+[00:00:30]: Chessy_2 added to task Forest hunters	
+[00:00:30]: Maxwell1 added to task Frogs and bugs	
+[00:00:30]: New size:	425	default	
+[00:00:30]: Creating story...	
+[00:00:30]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:30]: [Story Gen] LinkNodesByKeys	
+[00:00:30]: Finding valid start task...	
+[00:00:30]:    ...picked 	Make a pick	
+[00:00:30]: Has start node	Clearing	
+[00:00:30]: Adding Background Nodes	
+[00:00:30]: [Story Gen] Adding Cove Nodes	
+[00:00:30]: [Ocean] Processing ocean fake room content.	
+[00:00:30]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:30]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:30]: GenerateVoronoiMap [100]:
+[00:00:32]: ...Done.
+[00:00:32]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:32]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:32]: [Story Gen] RestrictNodesByKey	
+[00:00:32]: [Story Gen] Adding Cove Nodes	
+[00:00:32]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:32]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:32]: GenerateVoronoiMap [50]:
+[00:00:32]: ...Done.
+[00:00:32]: ... story created	
+[00:00:32]: Baking map...	425	
+[00:00:32]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:32]: [WorldSimActual::ConvertToTileMap]
+[00:00:32]: [ConvertToTileMap]
+[00:00:32]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:32]: [WorldSimActual::SeparateIslands]
+[00:00:32]: [SeparateIslands]
+[00:00:32]: [WorldSimActual::SeparateIslands] complete
+[00:00:32]: Map Baked!	
+[00:00:32]: [WorldSimActual::ForceConnectivity]
+[00:00:32]: [GenerateLandmasses]
+[00:00:32]: [GenerateLandmasses] islands: 12
+[00:00:32]: [MergeConnectedLandmasses] false
+[00:00:32]: [WorldSimActual::ForceConnectivity] complete
+[00:00:32]: [WorldSimActual::DrawRoads]
+[00:00:32]: [DrawRoads]
+[00:00:32]: [WorldSimActual::DrawRoads] complete
+[00:00:32]: Encoding...	
+[00:00:32]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:32]: Encoding... DONE	
+[00:00:32]: Checking Tags	
+[00:00:32]: Populating voronoi...	
+[00:00:32]: Warning! Could not find a spot for Maxwell2 in node Beeeees!:BG_48:BGGrass	
+[00:00:32]: Warning! Could not find a spot for junk_yard in node For a nice walk:3:DeepForest	
+[00:00:32]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:32]: [ReplaceSingleNonLandTiles] Replaced 4 tiles.
+[00:00:32]: Not checking for disconnected tiles.	
+[00:00:33]: [Ocean] Placing ocean set pieces.	
+[00:00:33]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:33]: [Ocean] Convert impassible to water...	
+[00:00:33]: [Ocean]  Square fill...	
+[00:00:34]: [Ocean]  Ground fill...	
+[00:00:34]: [Ocean]  Noise...	
+[00:00:34]: [Ocean]  Blend...	
+[00:00:34]: [Ocean]  Adding shoreline...	
+[00:00:35]: [Ocean] Void Outline...	
+[00:00:35]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:35]: [Ocean] Placing ocean set pieces.	
+[00:00:35]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:35]: [Ocean] Placing ocean set pieces.	
+[00:00:35]: [Ocean] Placed 5 of 5 ocean set pieces.	
+[00:00:35]: [Ocean] Placing ocean set pieces.	
+[00:00:35]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:35]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab sculpture_bishop has at least 1 instances (2 found).	
+[00:00:35]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab moon_fissure has at least 2 instances (66 found).	
+[00:00:35]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab gravestone has at least 1 instances (27 found).	
+[00:00:35]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab waterplant has at least 1 instances (108 found).	
+[00:00:35]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab sculpture_knight has at least 1 instances (2 found).	
+[00:00:35]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:35]: Checking Required Prefab junk_pile_big has at least 1 instances (0 found).	
+[00:00:35]: PANIC: missing required prefab [junk_pile_big]! Expected 1, got 0	
+[00:00:35]: An error occured during world gen we will retry! [was 	1	 of 	5	]	
+[00:00:35]: New size:	425	default	
+[00:00:35]: Creating story...	
+[00:00:35]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:35]: [Story Gen] LinkNodesByKeys	
+[00:00:35]: Finding valid start task...	
+[00:00:35]:    ...picked 	Make a pick	
+[00:00:35]: Has start node	Clearing	
+[00:00:35]: Adding Background Nodes	
+[00:00:35]: [Story Gen] Adding Cove Nodes	
+[00:00:35]: [Ocean] Processing ocean fake room content.	
+[00:00:35]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:35]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:35]: GenerateVoronoiMap [100]:
+[00:00:36]: ...Done.
+[00:00:36]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:36]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:36]: [Story Gen] RestrictNodesByKey	
+[00:00:36]: [Story Gen] Adding Cove Nodes	
+[00:00:36]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:36]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:36]: GenerateVoronoiMap [50]:
+[00:00:36]: ...Done.
+[00:00:36]: ... story created	
+[00:00:36]: Baking map...	425	
+[00:00:36]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:36]: [WorldSimActual::ConvertToTileMap]
+[00:00:36]: [ConvertToTileMap]
+[00:00:36]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:36]: [WorldSimActual::SeparateIslands]
+[00:00:36]: [SeparateIslands]
+[00:00:36]: [WorldSimActual::SeparateIslands] complete
+[00:00:36]: Map Baked!	
+[00:00:36]: [WorldSimActual::ForceConnectivity]
+[00:00:36]: [GenerateLandmasses]
+[00:00:36]: [GenerateLandmasses] islands: 12
+[00:00:36]: [MergeConnectedLandmasses] false
+[00:00:36]: [WorldSimActual::ForceConnectivity] complete
+[00:00:36]: [WorldSimActual::DrawRoads]
+[00:00:36]: [DrawRoads]
+[00:00:36]: [WorldSimActual::DrawRoads] complete
+[00:00:36]: Encoding...	
+[00:00:36]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:36]: Encoding... DONE	
+[00:00:37]: Checking Tags	
+[00:00:37]: Populating voronoi...	
+[00:00:37]: Warning! Could not find a spot for Maxwell2 in node Beeeees!:BG_43:BGGrass	
+[00:00:37]: Warning! Could not find a spot for junk_yard in node For a nice walk:5:DeepForest	
+[00:00:37]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:37]: [ReplaceSingleNonLandTiles] Replaced 2 tiles.
+[00:00:37]: Not checking for disconnected tiles.	
+[00:00:37]: Badlands:7:DragonflyArena Cant process points	
+[00:00:37]: [Ocean] Placing ocean set pieces.	
+[00:00:37]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:37]: [Ocean] Convert impassible to water...	
+[00:00:37]: [Ocean]  Square fill...	
+[00:00:38]: [Ocean]  Ground fill...	
+[00:00:38]: [Ocean]  Noise...	
+[00:00:38]: [Ocean]  Blend...	
+[00:00:38]: [Ocean]  Adding shoreline...	
+[00:00:38]: [Ocean] Void Outline...	
+[00:00:38]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:38]: [Ocean] Placing ocean set pieces.	
+[00:00:38]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:38]: [Ocean] Placing ocean set pieces.	
+[00:00:38]: [Ocean] Placed 5 of 5 ocean set pieces.	
+[00:00:38]: [Ocean] Placing ocean set pieces.	
+[00:00:38]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:38]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab sculpture_bishop has at least 1 instances (3 found).	
+[00:00:38]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab moon_fissure has at least 2 instances (88 found).	
+[00:00:38]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab gravestone has at least 1 instances (15 found).	
+[00:00:38]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab waterplant has at least 1 instances (218 found).	
+[00:00:38]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab sculpture_knight has at least 1 instances (2 found).	
+[00:00:38]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:38]: Checking Required Prefab junk_pile_big has at least 1 instances (0 found).	
+[00:00:38]: PANIC: missing required prefab [junk_pile_big]! Expected 1, got 0	
+[00:00:38]: An error occured during world gen we will retry! [was 	2	 of 	5	]	
+[00:00:38]: New size:	425	default	
+[00:00:38]: Creating story...	
+[00:00:38]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:38]: [Story Gen] LinkNodesByKeys	
+[00:00:39]: Finding valid start task...	
+[00:00:39]:    ...picked 	Make a pick	
+[00:00:39]: Has start node	Clearing	
+[00:00:39]: Adding Background Nodes	
+[00:00:39]: [Story Gen] Adding Cove Nodes	
+[00:00:39]: [Ocean] Processing ocean fake room content.	
+[00:00:39]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:39]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:39]: GenerateVoronoiMap [100]:
+[00:00:40]: ...Done.
+[00:00:40]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:40]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:40]: [Story Gen] RestrictNodesByKey	
+[00:00:40]: [Story Gen] Adding Cove Nodes	
+[00:00:40]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:40]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:40]: GenerateVoronoiMap [50]:
+[00:00:40]: ...Done.
+[00:00:40]: ... story created	
+[00:00:40]: Baking map...	425	
+[00:00:40]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:40]: [WorldSimActual::ConvertToTileMap]
+[00:00:40]: [ConvertToTileMap]
+[00:00:40]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:40]: [WorldSimActual::SeparateIslands]
+[00:00:40]: [SeparateIslands]
+[00:00:40]: [WorldSimActual::SeparateIslands] complete
+[00:00:40]: Map Baked!	
+[00:00:40]: [WorldSimActual::ForceConnectivity]
+[00:00:40]: [GenerateLandmasses]
+[00:00:40]: [GenerateLandmasses] islands: 11
+[00:00:40]: [MergeConnectedLandmasses] false
+[00:00:40]: [WorldSimActual::ForceConnectivity] complete
+[00:00:40]: [WorldSimActual::DrawRoads]
+[00:00:40]: [DrawRoads]
+[00:00:40]: [WorldSimActual::DrawRoads] complete
+[00:00:40]: Encoding...	
+[00:00:40]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:40]: Encoding... DONE	
+[00:00:40]: Checking Tags	
+[00:00:40]: Populating voronoi...	
+[00:00:40]: Warning! Could not find a spot for Maxwell2 in node Beeeees!:BG_54:BGGrass	
+[00:00:40]: Warning! Could not find a spot for CaveEntrance in node Beeeees!:0:FlowerPatch	
+[00:00:40]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:40]: [ReplaceSingleNonLandTiles] Replaced 3 tiles.
+[00:00:40]: Not checking for disconnected tiles.	
+[00:00:40]: Badlands:6:DragonflyArena Cant process points	
+[00:00:40]: [Ocean] Placing ocean set pieces.	
+[00:00:40]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:40]: [Ocean] Convert impassible to water...	
+[00:00:40]: [Ocean]  Square fill...	
+[00:00:42]: [Ocean]  Ground fill...	
+[00:00:42]: [Ocean]  Noise...	
+[00:00:42]: [Ocean]  Blend...	
+[00:00:42]: [Ocean]  Adding shoreline...	
+[00:00:42]: [Ocean] Void Outline...	
+[00:00:42]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:42]: [Ocean] Placing ocean set pieces.	
+[00:00:42]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:42]: [Ocean] Placing ocean set pieces.	
+[00:00:42]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:42]: [Ocean] Placing ocean set pieces.	
+[00:00:42]: [Ocean] Placed 1 of 2 ocean set pieces.	
+[00:00:42]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:42]: Checking Required Prefab sculpture_bishop has at least 1 instances (2 found).	
+[00:00:42]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:42]: Checking Required Prefab moon_fissure has at least 2 instances (94 found).	
+[00:00:42]: Checking Required Prefab monkeyqueen has at least 1 instances (0 found).	
+[00:00:42]: PANIC: missing required prefab [monkeyqueen]! Expected 1, got 0	
+[00:00:42]: An error occured during world gen we will retry! [was 	3	 of 	5	]	
+[00:00:43]: New size:	425	default	
+[00:00:43]: Creating story...	
+[00:00:43]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:43]: [Story Gen] LinkNodesByKeys	
+[00:00:43]: Finding valid start task...	
+[00:00:43]:    ...picked 	Make a pick	
+[00:00:43]: Has start node	Clearing	
+[00:00:43]: Adding Background Nodes	
+[00:00:43]: [Story Gen] Adding Cove Nodes	
+[00:00:43]: [Ocean] Processing ocean fake room content.	
+[00:00:43]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:43]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:43]: GenerateVoronoiMap [100]:
+[00:00:44]: ...Done.
+[00:00:44]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:44]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:44]: [Story Gen] RestrictNodesByKey	
+[00:00:44]: [Story Gen] Adding Cove Nodes	
+[00:00:44]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:44]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:44]: GenerateVoronoiMap [50]:
+[00:00:44]: ...Done.
+[00:00:44]: ... story created	
+[00:00:44]: Baking map...	425	
+[00:00:44]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:44]: [WorldSimActual::ConvertToTileMap]
+[00:00:44]: [ConvertToTileMap]
+[00:00:44]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:44]: [WorldSimActual::SeparateIslands]
+[00:00:44]: [SeparateIslands]
+[00:00:44]: [WorldSimActual::SeparateIslands] complete
+[00:00:44]: Map Baked!	
+[00:00:44]: [WorldSimActual::ForceConnectivity]
+[00:00:44]: [GenerateLandmasses]
+[00:00:44]: [GenerateLandmasses] islands: 16
+[00:00:44]: [MergeConnectedLandmasses] false
+[00:00:44]: [WorldSimActual::ForceConnectivity] complete
+[00:00:44]: [WorldSimActual::DrawRoads]
+[00:00:44]: [DrawRoads]
+[00:00:44]: [WorldSimActual::DrawRoads] complete
+[00:00:44]: Encoding...	
+[00:00:44]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:44]: Encoding... DONE	
+[00:00:44]: Checking Tags	
+[00:00:44]: Populating voronoi...	
+[00:00:44]: Warning! Could not find a spot for StagehandGarden in node Frogs and bugs:2:Clearing	
+[00:00:44]: Warning! Could not find a spot for CaveEntrance in node Squeltch:3:Marsh	
+[00:00:44]: Warning! Could not find a spot for junk_yard in node For a nice walk:6:DeepForest	
+[00:00:44]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:44]: [ReplaceSingleNonLandTiles] Replaced 7 tiles.
+[00:00:44]: Not checking for disconnected tiles.	
+[00:00:44]: Badlands:7:DragonflyArena Cant process points	
+[00:00:44]: [Ocean] Placing ocean set pieces.	
+[00:00:44]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:44]: [Ocean] Convert impassible to water...	
+[00:00:44]: [Ocean]  Square fill...	
+[00:00:46]: [Ocean]  Ground fill...	
+[00:00:46]: [Ocean]  Noise...	
+[00:00:46]: [Ocean]  Blend...	
+[00:00:46]: [Ocean]  Adding shoreline...	
+[00:00:46]: [Ocean] Void Outline...	
+[00:00:46]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:46]: [Ocean] Placing ocean set pieces.	
+[00:00:46]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:46]: [Ocean] Placing ocean set pieces.	
+[00:00:46]: [Ocean] Placed 3 of 3 ocean set pieces.	
+[00:00:46]: [Ocean] Placing ocean set pieces.	
+[00:00:46]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:46]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab sculpture_bishop has at least 1 instances (3 found).	
+[00:00:46]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab moon_fissure has at least 2 instances (97 found).	
+[00:00:46]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab gravestone has at least 1 instances (26 found).	
+[00:00:46]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab waterplant has at least 1 instances (130 found).	
+[00:00:46]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab sculpture_knight has at least 1 instances (2 found).	
+[00:00:46]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:46]: Checking Required Prefab junk_pile_big has at least 1 instances (0 found).	
+[00:00:46]: PANIC: missing required prefab [junk_pile_big]! Expected 1, got 0	
+[00:00:46]: An error occured during world gen we will retry! [was 	4	 of 	5	]	
+[00:00:46]: New size:	425	default	
+[00:00:46]: Creating story...	
+[00:00:47]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:47]: [Story Gen] LinkNodesByKeys	
+[00:00:47]: Finding valid start task...	
+[00:00:47]:    ...picked 	Make a pick	
+[00:00:47]: Has start node	Clearing	
+[00:00:47]: Adding Background Nodes	
+[00:00:47]: [Story Gen] Adding Cove Nodes	
+[00:00:47]: [Ocean] Processing ocean fake room content.	
+[00:00:47]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:47]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:47]: GenerateVoronoiMap [100]:
+[00:00:48]: ...Done.
+[00:00:48]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:48]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:48]: [Story Gen] RestrictNodesByKey	
+[00:00:48]: [Story Gen] Adding Cove Nodes	
+[00:00:48]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:48]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:48]: GenerateVoronoiMap [50]:
+[00:00:48]: ...Done.
+[00:00:48]: ... story created	
+[00:00:48]: Baking map...	425	
+[00:00:48]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:48]: [WorldSimActual::ConvertToTileMap]
+[00:00:48]: [ConvertToTileMap]
+[00:00:48]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:48]: [WorldSimActual::SeparateIslands]
+[00:00:48]: [SeparateIslands]
+[00:00:48]: [WorldSimActual::SeparateIslands] complete
+[00:00:48]: Map Baked!	
+[00:00:48]: [WorldSimActual::ForceConnectivity]
+[00:00:48]: [GenerateLandmasses]
+[00:00:48]: [GenerateLandmasses] islands: 11
+[00:00:48]: [MergeConnectedLandmasses] false
+[00:00:48]: [WorldSimActual::ForceConnectivity] complete
+[00:00:48]: [WorldSimActual::DrawRoads]
+[00:00:48]: [DrawRoads]
+[00:00:48]: [WorldSimActual::DrawRoads] complete
+[00:00:48]: Encoding...	
+[00:00:48]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:48]: Encoding... DONE	
+[00:00:48]: Checking Tags	
+[00:00:48]: Populating voronoi...	
+[00:00:48]: Warning! Could not find a spot for Maxwell1 in node Frogs and bugs:4:FlowerPatch	
+[00:00:48]: Warning! Could not find a spot for junk_yard in node For a nice walk:4:DeepForest	
+[00:00:48]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:48]: [ReplaceSingleNonLandTiles] Replaced 3 tiles.
+[00:00:48]: Not checking for disconnected tiles.	
+[00:00:49]: [Ocean] Placing ocean set pieces.	
+[00:00:49]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:49]: [Ocean] Convert impassible to water...	
+[00:00:49]: [Ocean]  Square fill...	
+[00:00:50]: [Ocean]  Ground fill...	
+[00:00:50]: [Ocean]  Noise...	
+[00:00:50]: [Ocean]  Blend...	
+[00:00:50]: [Ocean]  Adding shoreline...	
+[00:00:50]: [Ocean] Void Outline...	
+[00:00:50]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:50]: [Ocean] Placing ocean set pieces.	
+[00:00:50]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:50]: [Ocean] Placing ocean set pieces.	
+[00:00:50]: [Ocean] Placed 3 of 3 ocean set pieces.	
+[00:00:51]: [Ocean] Placing ocean set pieces.	
+[00:00:51]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:51]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab sculpture_bishop has at least 1 instances (2 found).	
+[00:00:51]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab moon_fissure has at least 2 instances (74 found).	
+[00:00:51]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab gravestone has at least 1 instances (23 found).	
+[00:00:51]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab waterplant has at least 1 instances (172 found).	
+[00:00:51]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab sculpture_knight has at least 1 instances (2 found).	
+[00:00:51]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:51]: Checking Required Prefab junk_pile_big has at least 1 instances (0 found).	
+[00:00:51]: PANIC: missing required prefab [junk_pile_big]! Expected 1, got 0	
+[00:00:51]: An error occured during world and we give up! [was 	5	 of 	5	]	
+[00:00:51]: WorldSim::SimThread::Main() complete
+[00:00:51]: RESTARTING GENERATION	
+[00:00:51]: [IPC] Sending signal... #00000000000008A0
+[00:00:51]: WorldSim::SimThread::SimThread()
+[00:00:51]: ABOUT TO INSTALL STACKTRACE
+[00:00:51]: DoLuaFile scripts/stacktrace.lua
+[00:00:51]: DoLuaFile loading buffer scripts/stacktrace.lua
+[00:00:51]: INSTALLED STACKTRACE
+[00:00:51]: Engine Seed: (1737176909 + 3313853110) & 0x7FFFFFFF = 756062723
+[00:00:51]: WorldSim::SimThread::SimThread() complete
+[00:00:51]: THREAD - started 'WorldSim' (27284)
+[00:00:51]: WorldSim::SimThread::Main()
+[00:00:51]: DoLuaFile scripts/worldgen_main.lua
+[00:00:51]: DoLuaFile loading buffer scripts/worldgen_main.lua
+[00:00:51]: DLC enabled : 	false	
+[00:00:51]:   taskgrouplist:	default	Together	
+[00:00:51]:   taskgrouplist:	classic	Classic	
+[00:00:51]:   taskgrouplist:	cave_default	Underground	
+[00:00:51]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:51]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:51]: running worldgen_main.lua
+	
+[00:00:51]: SEED = 	756062723	
+[00:00:51]: Generating world with these parameters:	
+[00:00:51]: level_type	SURVIVAL	
+[00:00:51]: level_data:	
+[00:00:51]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:51]: 	K: 	hideminimap	 V: 	false	
+[00:00:51]: 	K: 	id	 V: 	ENDLESS	
+[00:00:51]: 	K: 	location	 V: 	forest	
+[00:00:51]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:51]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:51]: 	K: 	name	 V: 	无尽	
+[00:00:51]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:51]: 	K: 	override_level_string	 V: 	false	
+[00:00:51]: 	K: 	overrides	 V: 	table: 0000000018029500	
+[00:00:51]: 		K: 	alternatehunt	 V: 	default	
+[00:00:51]: 		K: 	angrybees	 V: 	default	
+[00:00:51]: 		K: 	antliontribute	 V: 	default	
+[00:00:51]: 		K: 	autumn	 V: 	default	
+[00:00:51]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:51]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:51]: 		K: 	bats_setting	 V: 	default	
+[00:00:51]: 		K: 	bearger	 V: 	default	
+[00:00:51]: 		K: 	beefalo	 V: 	default	
+[00:00:51]: 		K: 	beefaloheat	 V: 	default	
+[00:00:51]: 		K: 	beequeen	 V: 	default	
+[00:00:51]: 		K: 	bees	 V: 	default	
+[00:00:51]: 		K: 	bees_setting	 V: 	default	
+[00:00:51]: 		K: 	berrybush	 V: 	default	
+[00:00:51]: 		K: 	birds	 V: 	default	
+[00:00:51]: 		K: 	boons	 V: 	default	
+[00:00:51]: 		K: 	branching	 V: 	default	
+[00:00:51]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:51]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:51]: 		K: 	butterfly	 V: 	default	
+[00:00:51]: 		K: 	buzzard	 V: 	default	
+[00:00:51]: 		K: 	cactus	 V: 	default	
+[00:00:51]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:51]: 		K: 	carrot	 V: 	default	
+[00:00:51]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:51]: 		K: 	catcoon	 V: 	default	
+[00:00:51]: 		K: 	catcoons	 V: 	default	
+[00:00:51]: 		K: 	chess	 V: 	default	
+[00:00:51]: 		K: 	cookiecutters	 V: 	default	
+[00:00:51]: 		K: 	crabking	 V: 	default	
+[00:00:51]: 		K: 	crow_carnival	 V: 	default	
+[00:00:51]: 		K: 	darkness	 V: 	default	
+[00:00:51]: 		K: 	day	 V: 	default	
+[00:00:51]: 		K: 	daywalker2	 V: 	default	
+[00:00:51]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:51]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:51]: 		K: 	deerclops	 V: 	default	
+[00:00:51]: 		K: 	dragonfly	 V: 	default	
+[00:00:51]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:51]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:51]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:51]: 		K: 	eyeofterror	 V: 	default	
+[00:00:51]: 		K: 	fishschools	 V: 	default	
+[00:00:51]: 		K: 	flint	 V: 	default	
+[00:00:51]: 		K: 	flowers	 V: 	default	
+[00:00:51]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:51]: 		K: 	frograin	 V: 	default	
+[00:00:51]: 		K: 	frogs	 V: 	default	
+[00:00:51]: 		K: 	fruitfly	 V: 	default	
+[00:00:51]: 		K: 	ghostenabled	 V: 	always	
+[00:00:51]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:51]: 		K: 	gnarwail	 V: 	default	
+[00:00:51]: 		K: 	goosemoose	 V: 	default	
+[00:00:51]: 		K: 	grass	 V: 	default	
+[00:00:51]: 		K: 	grassgekkos	 V: 	default	
+[00:00:51]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:51]: 		K: 	has_ocean	 V: 	true	
+[00:00:51]: 		K: 	healthpenalty	 V: 	always	
+[00:00:51]: 		K: 	hound_mounds	 V: 	default	
+[00:00:51]: 		K: 	houndmound	 V: 	default	
+[00:00:51]: 		K: 	hounds	 V: 	default	
+[00:00:51]: 		K: 	hunger	 V: 	default	
+[00:00:51]: 		K: 	hunt	 V: 	default	
+[00:00:51]: 		K: 	junkyard	 V: 	default	
+[00:00:51]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:51]: 		K: 	klaus	 V: 	default	
+[00:00:51]: 		K: 	krampus	 V: 	default	
+[00:00:51]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:51]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:51]: 		K: 	liefs	 V: 	default	
+[00:00:51]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:51]: 		K: 	lightning	 V: 	default	
+[00:00:51]: 		K: 	lightninggoat	 V: 	default	
+[00:00:51]: 		K: 	loop	 V: 	default	
+[00:00:51]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:51]: 		K: 	lureplants	 V: 	default	
+[00:00:51]: 		K: 	malbatross	 V: 	default	
+[00:00:51]: 		K: 	marshbush	 V: 	default	
+[00:00:51]: 		K: 	merm	 V: 	default	
+[00:00:51]: 		K: 	merms	 V: 	default	
+[00:00:51]: 		K: 	meteorshowers	 V: 	default	
+[00:00:51]: 		K: 	meteorspawner	 V: 	default	
+[00:00:51]: 		K: 	moles	 V: 	default	
+[00:00:51]: 		K: 	moles_setting	 V: 	default	
+[00:00:51]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:51]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:51]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:51]: 		K: 	moon_carrot	 V: 	default	
+[00:00:51]: 		K: 	moon_fissure	 V: 	default	
+[00:00:51]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:51]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:51]: 		K: 	moon_rock	 V: 	default	
+[00:00:51]: 		K: 	moon_sapling	 V: 	default	
+[00:00:51]: 		K: 	moon_spider	 V: 	default	
+[00:00:51]: 		K: 	moon_spiders	 V: 	default	
+[00:00:51]: 		K: 	moon_starfish	 V: 	default	
+[00:00:51]: 		K: 	moon_tree	 V: 	default	
+[00:00:51]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:51]: 		K: 	mosquitos	 V: 	default	
+[00:00:51]: 		K: 	mushroom	 V: 	default	
+[00:00:51]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:51]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:51]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:51]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:51]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:51]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:51]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:51]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:51]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:51]: 		K: 	otters_setting	 V: 	default	
+[00:00:51]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:51]: 		K: 	palmconetree	 V: 	default	
+[00:00:51]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:51]: 		K: 	penguins	 V: 	default	
+[00:00:51]: 		K: 	penguins_moon	 V: 	default	
+[00:00:51]: 		K: 	perd	 V: 	default	
+[00:00:51]: 		K: 	petrification	 V: 	default	
+[00:00:51]: 		K: 	pigs	 V: 	default	
+[00:00:51]: 		K: 	pigs_setting	 V: 	default	
+[00:00:51]: 		K: 	pirateraids	 V: 	default	
+[00:00:51]: 		K: 	ponds	 V: 	default	
+[00:00:51]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:51]: 		K: 	portalresurection	 V: 	always	
+[00:00:51]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:51]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:51]: 		K: 	rabbits	 V: 	default	
+[00:00:51]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:51]: 		K: 	reeds	 V: 	default	
+[00:00:51]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:51]: 		K: 	regrowth	 V: 	default	
+[00:00:51]: 		K: 	resettime	 V: 	none	
+[00:00:51]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:51]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:51]: 		K: 	roads	 V: 	default	
+[00:00:51]: 		K: 	rock	 V: 	default	
+[00:00:51]: 		K: 	rock_ice	 V: 	default	
+[00:00:51]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:51]: 		K: 	sapling	 V: 	default	
+[00:00:51]: 		K: 	season_start	 V: 	default	
+[00:00:51]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:51]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:51]: 		K: 	sharkboi	 V: 	default	
+[00:00:51]: 		K: 	sharks	 V: 	default	
+[00:00:51]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:51]: 		K: 	spawnprotection	 V: 	default	
+[00:00:51]: 		K: 	specialevent	 V: 	default	
+[00:00:51]: 		K: 	spider_warriors	 V: 	default	
+[00:00:51]: 		K: 	spiderqueen	 V: 	default	
+[00:00:51]: 		K: 	spiders	 V: 	default	
+[00:00:51]: 		K: 	spiders_setting	 V: 	default	
+[00:00:51]: 		K: 	spring	 V: 	default	
+[00:00:51]: 		K: 	squid	 V: 	default	
+[00:00:51]: 		K: 	stageplays	 V: 	default	
+[00:00:51]: 		K: 	start_location	 V: 	default	
+[00:00:51]: 		K: 	summer	 V: 	default	
+[00:00:51]: 		K: 	summerhounds	 V: 	default	
+[00:00:51]: 		K: 	tallbirds	 V: 	default	
+[00:00:51]: 		K: 	task_set	 V: 	default	
+[00:00:51]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:51]: 		K: 	tentacles	 V: 	default	
+[00:00:51]: 		K: 	terrariumchest	 V: 	default	
+[00:00:51]: 		K: 	touchstone	 V: 	default	
+[00:00:51]: 		K: 	trees	 V: 	default	
+[00:00:51]: 		K: 	tumbleweed	 V: 	default	
+[00:00:51]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:51]: 		K: 	walrus	 V: 	default	
+[00:00:51]: 		K: 	walrus_setting	 V: 	default	
+[00:00:51]: 		K: 	wasps	 V: 	default	
+[00:00:51]: 		K: 	weather	 V: 	default	
+[00:00:51]: 		K: 	wildfires	 V: 	default	
+[00:00:51]: 		K: 	winter	 V: 	default	
+[00:00:51]: 		K: 	winterhounds	 V: 	default	
+[00:00:51]: 		K: 	winters_feast	 V: 	default	
+[00:00:51]: 		K: 	wobsters	 V: 	default	
+[00:00:51]: 		K: 	world_size	 V: 	default	
+[00:00:51]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:51]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:51]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:51]: 	K: 	playstyle	 V: 	endless	
+[00:00:51]: 	K: 	random_set_pieces	 V: 	table: 0000000018028DD0	
+[00:00:51]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:51]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:51]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:51]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:51]: 		K: 	5	 V: 	Chessy_1	
+[00:00:51]: 		K: 	6	 V: 	Chessy_2	
+[00:00:51]: 		K: 	7	 V: 	Chessy_3	
+[00:00:51]: 		K: 	8	 V: 	Chessy_4	
+[00:00:51]: 		K: 	9	 V: 	Chessy_5	
+[00:00:51]: 		K: 	10	 V: 	Chessy_6	
+[00:00:51]: 		K: 	11	 V: 	Maxwell1	
+[00:00:51]: 		K: 	12	 V: 	Maxwell2	
+[00:00:51]: 		K: 	13	 V: 	Maxwell3	
+[00:00:51]: 		K: 	14	 V: 	Maxwell4	
+[00:00:51]: 		K: 	15	 V: 	Maxwell6	
+[00:00:51]: 		K: 	16	 V: 	Maxwell7	
+[00:00:51]: 		K: 	17	 V: 	Warzone_1	
+[00:00:51]: 		K: 	18	 V: 	Warzone_2	
+[00:00:51]: 		K: 	19	 V: 	Warzone_3	
+[00:00:51]: 	K: 	required_prefabs	 V: 	table: 0000000018028F10	
+[00:00:51]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:51]: 	K: 	required_setpieces	 V: 	table: 0000000018028830	
+[00:00:51]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:51]: 		K: 	2	 V: 	Maxwell5	
+[00:00:51]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:51]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:51]: 	K: 	settings_name	 V: 	无尽	
+[00:00:51]: 	K: 	substitutes	 V: 	table: 0000000018028A10	
+[00:00:51]: 	K: 	version	 V: 	4	
+[00:00:51]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:51]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:51]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:51]: 
+#######
+#
+# Generating SURVIVAL Mode Level
+#
+#######
+	
+[00:00:51]: Prefab Swap Selection: grass gekko	
+[00:00:51]: Prefab Swap Selection: twiggy trees	
+[00:00:51]: Prefab Swap Selection: regular berries	
+[00:00:51]: Sculptures_1 added to task The hunters	
+[00:00:51]: Maxwell5 added to task Squeltch	
+[00:00:51]: Chessy_3 added to task Speak to the king	
+[00:00:51]: Chessy_2 added to task For a nice walk	
+[00:00:51]: Maxwell7 added to task Lightning Bluff	
+[00:00:51]: Warzone_2 added to task Magic meadow	
+[00:00:51]: New size:	425	default	
+[00:00:51]: Creating story...	
+[00:00:51]: [Story Gen] Generate nodes. Starting at: 'Make a pick'	
+[00:00:51]: [Story Gen] LinkNodesByKeys	
+[00:00:51]: Finding valid start task...	
+[00:00:51]:    ...picked 	Make a pick	
+[00:00:51]: Has start node	Clearing	
+[00:00:51]: Adding Background Nodes	
+[00:00:51]: [Story Gen] Adding Cove Nodes	
+[00:00:51]: [Ocean] Processing ocean fake room content.	
+[00:00:51]: [WorldSimActual::WorldGen_InitializeNodePoints]
+[00:00:51]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:51]: GenerateVoronoiMap [100]:
+[00:00:52]: ...Done.
+[00:00:52]: [Story Gen] Finding nodes on mainland to connect a region to.	
+[00:00:52]: [Story Gen] Generate nodes. Starting at: 'MoonIsland_IslandShards'	
+[00:00:52]: [Story Gen] RestrictNodesByKey	
+[00:00:52]: [Story Gen] Adding Cove Nodes	
+[00:00:52]: [WorldSimActual::WorldGen_AddNewPositions]
+[00:00:52]: [WorldSimActual::WorldGen_VoronoiPass]
+[00:00:52]: GenerateVoronoiMap [50]:
+[00:00:52]: ...Done.
+[00:00:52]: ... story created	
+[00:00:52]: Baking map...	425	
+[00:00:52]: [WorldSimActual::WorldGen_Commit] worldgen success.
+[00:00:52]: [WorldSimActual::ConvertToTileMap]
+[00:00:52]: [ConvertToTileMap]
+[00:00:52]: [WorldSimActual::ConvertToTileMap] complete
+[00:00:52]: [WorldSimActual::SeparateIslands]
+[00:00:52]: [SeparateIslands]
+[00:00:52]: [WorldSimActual::SeparateIslands] complete
+[00:00:52]: Map Baked!	
+[00:00:52]: [WorldSimActual::ForceConnectivity]
+[00:00:52]: [GenerateLandmasses]
+[00:00:52]: [GenerateLandmasses] islands: 11
+[00:00:52]: [MergeConnectedLandmasses] false
+[00:00:52]: [WorldSimActual::ForceConnectivity] complete
+[00:00:52]: [WorldSimActual::DrawRoads]
+[00:00:52]: [DrawRoads]
+[00:00:52]: [WorldSimActual::DrawRoads] complete
+[00:00:52]: Encoding...	
+[00:00:52]: [WorldSimActual::CreateNodeIdTileMap]
+[00:00:52]: Encoding... DONE	
+[00:00:52]: Checking Tags	
+[00:00:52]: Populating voronoi...	
+[00:00:53]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:53]: [ReplaceSingleNonLandTiles] Replaced 6 tiles.
+[00:00:53]: Not checking for disconnected tiles.	
+[00:00:53]: [Ocean] Placing ocean set pieces.	
+[00:00:53]: [Ocean] Placed 11 of 11 ocean set pieces.	
+[00:00:53]: [Ocean] Convert impassible to water...	
+[00:00:53]: [Ocean]  Square fill...	
+[00:00:54]: [Ocean]  Ground fill...	
+[00:00:54]: [Ocean]  Noise...	
+[00:00:54]: [Ocean]  Blend...	
+[00:00:54]: [Ocean]  Adding shoreline...	
+[00:00:55]: [Ocean] Void Outline...	
+[00:00:55]: [Ocean] Populating the ocean with lots of fun things to do...	
+[00:00:55]: [Ocean] Placing ocean set pieces.	
+[00:00:55]: [Ocean] Placed 9 of 9 ocean set pieces.	
+[00:00:55]: [Ocean] Placing ocean set pieces.	
+[00:00:55]: [Ocean] Placed 3 of 3 ocean set pieces.	
+[00:00:55]: [Ocean] Placing ocean set pieces.	
+[00:00:55]: [Ocean] Placed 2 of 2 ocean set pieces.	
+[00:00:55]: Checking Required Prefab moon_altar_rock_glass has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab sculpture_bishop has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab pigking has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab moon_fissure has at least 2 instances (96 found).	
+[00:00:55]: Checking Required Prefab monkeyqueen has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab terrariumchest has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab gravestone has at least 1 instances (23 found).	
+[00:00:55]: Checking Required Prefab statueglommer has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab waterplant has at least 1 instances (169 found).	
+[00:00:55]: Checking Required Prefab sculpture_rook has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab hermithouse_construction1 has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab sculpture_knight has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab statueharp_hedgespawner has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab crabking_spawner has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab moon_altar_rock_idol has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab moon_altar_rock_seed has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab junk_pile_big has at least 1 instances (1 found).	
+[00:00:55]: Checking Required Prefab charlie_stage_post has at least 1 instances (1 found).	
+[00:00:55]: [ReplaceSingleNonLandTiles] Validating...
+[00:00:55]: [ReplaceSingleNonLandTiles] Replaced 0 tiles.
+[00:00:55]: Done forest map gen!	
+[00:00:55]: Checking map...	
+[00:00:55]: Generation complete, injecting world entities.	
+[00:00:55]: Injected world entities.	
+[00:00:55]: WorldSim::SimThread::Main() complete
+[00:00:55]: Serializing world: session/781B72EB40E09974/0000000002
+[00:00:55]: Klump load on boot started.	
+[00:00:55]: Klump files loaded: 	0	
+[00:00:55]: 	Unload FE	
+[00:00:55]: 	Unload FE done	
+[00:01:05]: 	LOAD BE	
+[00:01:16]: 	LOAD BE: done	
+[00:01:16]: Begin Session: 781B72EB40E09974
+[00:01:16]: saving to server_temp/server_save	
+[00:01:16]: OVERRIDE: setting	healthpenalty	to	always	
+[00:01:16]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:01:16]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:01:16]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:01:16]: Loading 19 new character(s)	
+[00:01:17]: Total 19 character(s) loaded	
+[00:01:18]: Loading Nav Grid	
+[00:01:18]: World generated on build 647923 with save version: 5.151, using seed: 756062723	
+[00:01:18]: OVERRIDE: setting	ghostenabled	to	always	
+[00:01:18]: OVERRIDE: setting	resettime	to	none	
+[00:01:18]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:01:18]: OVERRIDE: setting	portalresurection	to	always	
+[00:01:18]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:01:18]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:01:20]: Reconstructing topology	
+[00:01:20]: 	...Sorting points	
+[00:01:20]: 	...Sorting edges	
+[00:01:20]: 	...Connecting nodes	
+[00:01:20]: 	...Validating connections	
+[00:01:21]: 	...Housekeeping	
+[00:01:21]: 	...Done!	
+[00:01:21]: [Special Event] Setting up winters_feast	
+[00:01:21]: 1 uploads added to server. From server_temp
+[00:01:21]: About to start a shard with these settings:
+[00:01:21]:   ShardName: [SHDMASTER]
+[00:01:21]:   ShardID: 1
+[00:01:21]:   ShardRole: MASTER
+[00:01:21]:   MasterHost: (null)
+[00:01:21]:   MasterBind: 127.0.0.1
+[00:01:21]:   MasterPort: 10888
+[00:01:21]: [Shard] Starting master server
+[00:01:21]: [Warning] Could not confirm port 10888 is open in the firewall. 
+[00:01:21]: [Shard] Shard server started on port: 10888
+[00:01:21]: [IPC] Signal 'DST_Master_Ready' opened  #0000000000000990
+[00:01:21]: [IPC] Sending signal... #0000000000000990
+[00:01:21]: Telling Client our new session identifier: 781B72EB40E09974
+[00:01:21]: Validating portal[1] <-> <nil>[1] (inactive)	
+[00:01:21]: Validating portal[2] <-> <nil>[2] (inactive)	
+[00:01:21]: Validating portal[3] <-> <nil>[3] (inactive)	
+[00:01:21]: Validating portal[4] <-> <nil>[4] (inactive)	
+[00:01:21]: Validating portal[5] <-> <nil>[5] (inactive)	
+[00:01:21]: Validating portal[6] <-> <nil>[6] (inactive)	
+[00:01:21]: Validating portal[7] <-> <nil>[7] (inactive)	
+[00:01:21]: Validating portal[8] <-> <nil>[8] (inactive)	
+[00:01:21]: Validating portal[9] <-> <nil>[9] (inactive)	
+[00:01:21]: Validating portal[10] <-> <nil>[10] (inactive)	
+[00:01:22]: Server registered via geo DNS in ap-southeast-1
+[00:01:22]: Sim paused
+[00:01:23]: [Shard] Secondary shard Caves(4054761588) connected: [LAN] 127.0.0.1
+[00:01:25]: [Shard] Secondary Caves(4054761588) ready!
+[00:01:25]: World 4054761588 is now connected	
+[00:01:25]: [SyncWorldSettings] Sending master world option ghostsanitydrain = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[00:01:25]: Validating portal[1] <-> 4054761588[1] (disabled)	
+[00:01:25]: Validating portal[2] <-> 4054761588[2] (disabled)	
+[00:01:25]: Validating portal[3] <-> 4054761588[3] (disabled)	
+[00:01:25]: Validating portal[4] <-> 4054761588[4] (disabled)	
+[00:01:25]: Validating portal[5] <-> 4054761588[5] (disabled)	
+[00:01:25]: Validating portal[6] <-> 4054761588[6] (disabled)	
+[00:01:25]: Validating portal[7] <-> 4054761588[7] (disabled)	
+[00:01:25]: Validating portal[8] <-> 4054761588[8] (disabled)	
+[00:01:25]: Validating portal[9] <-> 4054761588[9] (disabled)	
+[00:01:25]: Validating portal[10] <-> 4054761588[10] (disabled)	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option resettime = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option portalresurection = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[00:01:29]: New incoming connection 127.0.0.1|52203 <4234815187886648986>
+[00:01:29]: Client connected from [LAN] 127.0.0.1|52203 <4234815187886648986>
+[00:01:29]: ValidateGameSessionToken GUID<4234815187886648986>
+[00:01:30]: Client authenticated: (KU_66iaM7Lu) jmw
+[00:01:30]: [Steam] Authenticated host '76561199182181803'
+[00:01:31]: There is no active event to validate against.
+[00:01:31]: [Shard] Read save location file for (KU_66iaM7Lu)
+[00:01:59]: Resuming user: session/781B72EB40E09974/A7GODCI5GTBO
+[00:02:40]: Spawn request: woodie from jmw
+[00:02:40]: Skin request: () () () () ()
+[00:02:40]: Skill Selection request: 121632896
+[00:02:40]: Spawning player at: [Fixed] (210.00, 0.00, 286.00)	
+[00:02:40]: Serializing user: session/781B72EB40E09974/A7GODCI5GTBO/0000000003
+[00:02:40]: Sim unpaused
+[00:03:11]: Server Autopaused	
+[00:03:12]: Server Unpaused	
+[00:05:32]: Server Autopaused	
+[00:05:33]: Server Unpaused	
+[00:06:00]: Server Autopaused	
+[00:06:03]: Server Unpaused	
+[00:06:04]: [Steam] SendUserDisconnect for '76561199182181803'
+[00:06:04]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[00:06:04]: [IPC] Received shutdown signal.
+[00:06:04]: Available disk space for save files: 23609 MB
+[00:06:05]: Serializing user: session/781B72EB40E09974/A7GODCI5GTBO/0000000003
+[00:06:05]: Serializing world: session/781B72EB40E09974/0000000003
+[00:06:05]: Removing server from lobby
+[00:06:05]: [Shard] Stopping shard mode
+[00:06:05]: [Steam] SendUserDisconnect for ''
+[00:06:05]: Collecting garbage...
+[00:06:05]: lua_gc took 0.27 seconds
+[00:06:05]: ~ShardLuaProxy()
+[00:06:05]: ~cEventLeaderboardProxy()
+[00:06:05]: ~ItemServerLuaProxy()
+[00:06:05]: ~InventoryLuaProxy()
+[00:06:05]: ~NetworkLuaProxy()
+[00:06:05]: ~SimLuaProxy()
+[00:06:05]: Cancelling LuaQueryCallback handle [5]
+[00:06:06]: lua_close took 0.30 seconds
+[00:06:06]: CurlRequestManager::ClientThread::Main() complete
+[00:06:06]: HttpClient2 discarded 0 callbacks.
+[00:06:06]: Shutting down

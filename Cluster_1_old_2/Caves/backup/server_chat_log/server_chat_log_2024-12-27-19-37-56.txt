@@ -1,0 +1,15 @@
+[00:00:54]: [Join Announcement] 吴茂进
+[00:04:15]: [Join Announcement] 巴巴爸222
+[00:43:57]: [Skin Announcement] 巴巴爸222 webber_beard_bat
+[02:03:20]: [Leave Announcement] 巴巴爸222
+[02:04:27]: [Join Announcement] 巴巴爸222
+[02:14:10]: [Skin Announcement] 巴巴爸222 mysterybox_ice_4
+[03:21:53]: [Skin Announcement] 巴巴爸222 feet_wendy_gladiator
+[05:11:43]: [Death Announcement] 吴茂进 死于： 青年座狼。他变成了可怕的鬼魂！
+[05:11:51]: [Death Announcement] 巴巴爸222 死于： 蓝色猎犬。他变成了可怕的鬼魂！
+[05:12:46]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[05:13:04]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[05:47:39]: [Skin Announcement] 巴巴爸222 legs_wurt_nature
+[06:10:17]: [Death Announcement] 巴巴爸222 死于： 洞穴蝙蝠。他变成了可怕的鬼魂！
+[06:10:24]: [Resurrect Announcement] 巴巴爸222 复活自： 重生护符.
+[06:19:28]: [Leave Announcement] 吴茂进

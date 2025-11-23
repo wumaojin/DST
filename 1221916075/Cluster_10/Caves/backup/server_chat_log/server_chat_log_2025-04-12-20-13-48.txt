@@ -1,0 +1,4 @@
+[00:01:03]: [Join Announcement] jmw
+[00:36:19]: [Skin Announcement] jmw hand_longgloves_green_hunters
+[01:29:50]: [Skin Announcement] jmw body_trimmed_blouse_blue_sky
+[01:33:19]: [Leave Announcement] jmw

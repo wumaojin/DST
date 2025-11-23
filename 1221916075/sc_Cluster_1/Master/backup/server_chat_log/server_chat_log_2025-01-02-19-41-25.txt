@@ -1,0 +1,28 @@
+[00:02:43]: [Join Announcement] 巴巴爸222
+[00:05:30]: [Leave Announcement] 吴茂进
+[00:07:29]: [Leave Announcement] 吴茂进
+[00:16:51]: [Join Announcement] 吴茂进
+[00:23:57]: [Death Announcement] 吴茂进 死于： 怪物肉。他变成了可怕的鬼魂！
+[00:27:13]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:43:26]: [Death Announcement] 吴茂进 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[01:45:30]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:54:27]: [Death Announcement] 巴巴爸222 死于： 蛞蝓龟。他变成了可怕的鬼魂！
+[01:55:00]: [Resurrect Announcement] 巴巴爸222 复活自： 重生护符.
+[02:19:06]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[02:23:01]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[02:46:17]: [Leave Announcement] 吴茂进
+[02:47:03]: [Join Announcement] 吴茂进
+[03:26:31]: [Leave Announcement] 吴茂进
+[03:38:15]: [Join Announcement] 吴茂进
+[03:46:20]: [Death Announcement] 巴巴爸222 死于： 洞穴蝙蝠。他变成了可怕的鬼魂！
+[03:50:31]: [Resurrect Announcement] 巴巴爸222 复活自： 试金石.
+[04:22:49]: [Leave Announcement] 吴茂进
+[04:56:03]: [Death Announcement] 巴巴爸222 死于： 蜘蛛女王。他变成了可怕的鬼魂！
+[04:58:16]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[05:01:09]: [Death Announcement] 巴巴爸222 死于： 独眼巨鹿。他变成了可怕的鬼魂！
+[05:01:45]: [Leave Announcement] 巴巴爸222
+[05:03:32]: [Join Announcement] 吴茂进
+[05:04:04]: [Death Announcement] 吴茂进 死于： 独眼巨鹿。他变成了可怕的鬼魂！
+[05:04:24]: [Vote Announcement] rollback passed
+[05:05:23]: [Leave Announcement] 吴茂进
+[05:06:49]: [Join Announcement] 巴巴爸222

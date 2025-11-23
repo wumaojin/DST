@@ -1,0 +1,8 @@
+[00:02:36]: [Join Announcement] jmw
+[00:03:21]: [Join Announcement] 巴巴爸222
+[01:26:49]: [Leave Announcement] jmw
+[01:27:03]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:32:04]: [Join Announcement] jmw
+[01:33:28]: [Say] (KU_66iaM7Lu) jmw: 你不在了吗
+[01:40:15]: [Leave Announcement] 巴巴爸222
+[01:40:25]: [Leave Announcement] jmw

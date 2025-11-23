@@ -1,0 +1,17 @@
+[00:02:09]: [Join Announcement] jmw
+[00:02:32]: [Vote Announcement] rollback passed
+[00:03:23]: [Leave Announcement] 梁志超的爷爷
+[00:05:02]: [Vote Announcement] rollback passed
+[00:05:51]: [Vote Announcement] rollback passed
+[00:06:41]: [Vote Announcement] rollback passed
+[00:08:11]: [Join Announcement] 梁志超的爷爷
+[00:18:10]: [Death Announcement] jmw 死于： 中暑。他变成了可怕的鬼魂！
+[00:18:17]: [Vote Announcement] rollback passed
+[00:19:07]: [Join Announcement] 梁志超的爷爷
+[00:28:21]: [Death Announcement] 梁志超的爷爷 死于： 饥饿。他变成了可怕的鬼魂！
+[00:33:21]: [Resurrect Announcement] 梁志超的爷爷 复活自： 绚丽之门.
+[00:42:00]: [Join Announcement] 巴巴爸222
+[00:48:09]: [Death Announcement] 巴巴爸222 死于： 饥饿。她变成了可怕的鬼魂！
+[00:51:29]: [Leave Announcement] 巴巴爸222
+[00:51:58]: [Leave Announcement] jmw
+[00:52:02]: [Leave Announcement] 梁志超的爷爷

@@ -1,0 +1,245 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 65%
+	Available Physical Memory: 5577m/16235m
+	Available Page File: 8124m/22891m
+	Available Virtual Memory: 134213453m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 36m
+	Working Set Size: 36m
+	Quota Peak Page Pool Usage: 259k
+	Quota Page Pool Usage: 257k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 665003
+[00:00:00]: Current time: Fri May 30 14:06:26 2025
+
+[00:00:00]: Don't Starve Together: 665003 WIN32_STEAM
+[00:00:00]: Build Date: 3244
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 18136769
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1221916075/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (16476)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.34
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: THREAD - started 'IC' (18480)
+[00:00:00]: Texture Streaming: ENABLED
+[00:00:00]: Texture Streaming: DISABLED
+[00:00:00]: Threaded Renderer: ENABLED
+[00:00:00]: THREAD - started 'SimUpdateThread' (21548)
+[00:00:00]: THREAD - started 'RenderThread' (11088)
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: [Warning] Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is not setup in the firewall.
+[00:00:00]: [Warning] Add failed: 0x80070005
+[00:00:00]: THREAD - started 'StreamInput' (23364)
+[00:00:00]: loaded ping_cache
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: Cached userid loaded:
+[00:00:00]: SteamID: 76561199182181803
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 ÂÆ∂Â∫≠‰∏≠ÊñáÁâà Insider Preview
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 ‰Ωç
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 ÁßçÈ¢úËâ≤
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (23356)
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (7000)
+[00:00:00]: WindowManager::Initialize
+[00:00:00]: CreateWindow: Requesting 1920,991 - 5/6/5 - -1/-1/-1 - 0
+[00:00:00]: CreateEGLContext: 12 configs found
+[00:00:00]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:00]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:00]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:00]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:00]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:00]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:00]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:00]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:00]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:00]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:00]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:00]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:00]: RestoreWindowPosition
+[00:00:00]:    Saved Client Pos (0 x 29)
+[00:00:00]:    Adjusted Window Pos (-9 x -9)
+[00:00:00]: EnsureWindowOnScreen
+[00:00:00]:    All good.
+[00:00:00]: GLInfo
+[00:00:00]: ~~~~~~
+[00:00:00]: GL_VENDOR: Google Inc.
+[00:00:00]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+[00:00:00]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:00]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:00]: OpenGL extensions (19, 19):
+[00:00:00]: GL_ANGLE_depth_texture
+[00:00:00]: GL_ANGLE_framebuffer_blit
+[00:00:00]: GL_ANGLE_framebuffer_multisample
+[00:00:00]: GL_ANGLE_instanced_arrays
+[00:00:00]: GL_ANGLE_pack_reverse_row_order
+[00:00:00]: GL_ANGLE_texture_compression_dxt3
+[00:00:00]: GL_ANGLE_texture_compression_dxt5
+[00:00:00]: GL_ANGLE_texture_usage
+[00:00:00]: GL_ANGLE_translated_shader_source
+[00:00:00]: GL_EXT_read_format_bgra
+[00:00:00]: GL_EXT_robustness
+[00:00:00]: GL_EXT_texture_compression_dxt1
+[00:00:00]: GL_EXT_texture_format_BGRA8888
+[00:00:00]: GL_EXT_texture_storage
+[00:00:00]: GL_OES_get_program_binary
+[00:00:00]: GL_OES_packed_depth_stencil
+[00:00:00]: GL_OES_rgb8_rgba8
+[00:00:00]: GL_OES_standard_derivatives
+[00:00:00]: GL_OES_texture_npot
+[00:00:00]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:00]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:00]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:00]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:00]: GL_MAX_VARYING_VECTORS = 10
+[00:00:00]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:00]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:00]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:00]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:00]: THREAD - started 'WindowsInputManager' (11748)
+[00:00:00]: 4 compressed texture formats
+[00:00:00]: texture format 0x83f0
+[00:00:00]: texture format 0x83f1
+[00:00:00]: texture format 0x83f2
+[00:00:00]: texture format 0x83f3
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x64
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:03]:   taskgrouplist:	default	ËÅîÊú∫Áâà	
+[00:00:03]:   taskgrouplist:	classic	ÁªèÂÖ∏	
+[00:00:03]:   taskgrouplist:	cave_default	Âú∞‰∏ã	
+[00:00:03]:   taskgrouplist:	lavaarena_taskset	ÁÜîÁÇâ	
+[00:00:03]:   taskgrouplist:	quagmire_taskset	Êö¥È£ü	
+[00:00:03]: Running main.lua
+	
+[00:00:03]: loaded modindex	
+[00:00:03]: WARNING loading modinfo.lua: wumaojin_and_lianhaoxing_mod does not specify if it is compatible with Don't Starve Together. It may not work properly.	
+[00:00:03]: Error loading modinfo.lua. These fields are required: author	
+[00:00:03]: WARNING: icon paths for mod workshop-3025319554 (Êó†ËßÜmodËøáÊúü) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:03]: ModIndex: Beginning normal load sequence.
+	
+[00:00:03]: WARNING loading modinfo.lua: wumaojin_and_lianhaoxing_mod does not specify if it is compatible with Don't Starve Together. It may not work properly.	
+[00:00:03]: Error loading modinfo.lua. These fields are required: author	
+[00:00:03]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:05]: LOADING LUA SUCCESS
+[00:00:06]: PlayerDeaths loaded morgue	6732	
+[00:00:06]: PlayerHistory loaded player_history (v2) len:238	
+[00:00:06]: ServerPreferences loaded server_preferences	2	
+[00:00:06]: ConsoleScreenSettings loaded consolescreen	948	
+[00:00:06]: bloom_enabled	true	
+[00:00:06]: EnableShadeRenderer: 	true	
+[00:00:06]: loaded shardsaveindex	
+[00:00:06]: OnFilesLoaded()	
+[00:00:06]: OnUpdatePurchaseStateComplete	
+[00:00:06]: Klump load on boot started.	
+[00:00:06]: Klump files loaded: 	0	
+[00:00:08]: 	Load FE	
+[00:00:08]: 	Load FE: done	
+[00:00:08]: THREAD - started 'FilesExistAsyncThread' (20360)
+[00:00:08]: FilesExistAsyncThread started (26628 files)...
+[00:00:08]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:08]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:08]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:08]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=US&lang=schinese&version=665003	
+[00:00:08]: Check for write access: TRUE
+[00:00:08]: Check for read access: TRUE
+[00:00:08]: Available disk space for save files: 23057 MB
+[00:00:08]: ModIndex: Load sequence finished successfully.	
+[00:00:08]: Reset() returning
+[00:00:08]: Do AutoLogin	
+[00:00:08]: [Steam] Auth Session Ticket requested...
+[00:00:09]: [MOTD] Done Loading.	
+[00:00:09]: [Steam] Got Auth Session Ticket
+[00:00:10]: ... FilesExistAsyncThread complete
+[00:00:13]: [200] Account Communication Success (3)
+[00:00:13]: Logging in as KU_66iaM7Lu
+[00:00:34]: CURL ERROR: (items.kleientertainment.com) [7]Failed to connect to items.kleientertainment.com port 443: Timed out
+[00:00:34]: Error retrieving validating skins data.
+[00:00:35]: [Workshop] ItemQuery got this many results: 45, matching: 45
+[00:00:35]: [Workshop] ModQuery got 45 results
+[00:00:35]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:35]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1780226102 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:35]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:35]: [Workshop] ItemQuery finished downloading everything
+[00:00:39]: WARNING loading modinfo.lua: wumaojin_and_lianhaoxing_mod does not specify if it is compatible with Don't Starve Together. It may not work properly.	
+[00:00:39]: Error loading modinfo.lua. These fields are required: author	
+[00:00:39]: Getting top mod details...
+[00:00:40]: WARNING loading modinfo.lua: wumaojin_and_lianhaoxing_mod does not specify if it is compatible with Don't Starve Together. It may not work properly.	
+[00:00:40]: Error loading modinfo.lua. These fields are required: author	
+[00:00:40]: ../mods/dst_minimal_mod/modicon.png - Hã√Hã\$0HÉƒ _√ÃÃÃÃÃÃÃÃÃÃHâ\$WHÉÏ Hç˜R is not a valid Klei texture.
+[00:00:40]: Could not load texture ../mods/dst_minimal_mod/modicon.png
+[00:00:40]: APP:Klei//DoNotStarveTogether/donotstarvetogether_client.dmp written.
+[00:00:40]: [C](-1): LoadPrefabs
+
+[00:00:40]: [string "scripts/widgets/redux/modstab.lua"](1376): ReloadModInfoPrefabs
+
+[00:00:40]: [string "scripts/widgets/redux/modstab.lua"](848): UpdateForWorkshop
+
+[00:00:40]: [string "scripts/widgets/redux/modstab.lua"](655): StartWorkshopUpdate
+
+[00:00:40]: [string "scripts/widgets/redux/modstab.lua"](1439): OnBecomeActive
+
+[00:00:40]: [string "scripts/screens/redux/modsscreen.lua"](188): OnBecomeActive
+
+[00:00:40]: [string "scripts/frontend.lua"](986): PushScreen
+
+[00:00:40]: [string "scripts/frontend.lua"](1059): cb
+
+[00:00:40]: [string "scripts/frontend.lua"](679): DoFadingUpdate
+
+[00:00:40]: [string "scripts/frontend.lua"](747): Update
+
+[00:00:40]: [string "scripts/update.lua"](95): ?
+

@@ -1,0 +1,12 @@
+[00:01:09]: [Join Announcement] 吴茂进
+[00:04:22]: [Join Announcement] 巴巴爸222
+[02:48:32]: [Leave Announcement] 巴巴爸222
+[02:49:38]: [Join Announcement] 巴巴爸222
+[05:50:00]: [Death Announcement] 巴巴爸222 死于： 穴居悬蛛。他变成了可怕的鬼魂！
+[05:54:23]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[05:59:05]: [Death Announcement] 吴茂进 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[06:00:09]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[06:06:58]: [Death Announcement] 吴茂进 死于： 蜘蛛。他变成了可怕的鬼魂！
+[06:07:52]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[06:19:13]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[06:19:54]: [Leave Announcement] 吴茂进

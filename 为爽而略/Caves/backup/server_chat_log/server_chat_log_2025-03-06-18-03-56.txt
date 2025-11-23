@@ -1,0 +1,8 @@
+[00:13:17]: [Join Announcement] jmw
+[00:14:56]: [Leave Announcement] jmw
+[00:16:11]: [Join Announcement] 巴巴爸222
+[00:18:04]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:18:41]: [Join Announcement] jmw
+[00:20:01]: [Vote Announcement] rollback passed
+[00:22:15]: [Vote Announcement] rollback passed
+[00:24:33]: [Vote Announcement] regenerate passed

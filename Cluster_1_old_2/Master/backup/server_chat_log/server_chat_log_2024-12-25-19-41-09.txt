@@ -1,0 +1,47 @@
+[00:00:51]: [Join Announcement] 吴茂进
+[00:02:21]: [Join Announcement] 巴巴爸222
+[00:04:05]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:12:41]: [Death Announcement] 吴茂进 死于： 饥饿。他变成了可怕的鬼魂！
+[00:12:46]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:13:11]: [Death Announcement] 巴巴爸222 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[00:13:20]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:15:19]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:15:37]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:16:35]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[00:16:52]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:17:41]: [Skin Announcement] 巴巴爸222 wilson_beard_masquerade
+[00:23:10]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[00:28:53]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:33:27]: [Death Announcement] 巴巴爸222 死于： 洞穴蝙蝠。他变成了可怕的鬼魂！
+[00:34:34]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:38:32]: [Death Announcement] 吴茂进 死于： 红色猎犬。他变成了可怕的鬼魂！
+[00:40:01]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:40:34]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[00:40:36]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[00:40:48]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:40:59]: [Death Announcement] 吴茂进 死于： 红色猎犬。他变成了可怕的鬼魂！
+[00:41:54]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:41:59]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:42:03]: [Death Announcement] 巴巴爸222 死于： 红色猎犬。他变成了可怕的鬼魂！
+[00:42:09]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:42:20]: [Death Announcement] 巴巴爸222 死于： 红色猎犬。他变成了可怕的鬼魂！
+[00:42:24]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:44:38]: [Death Announcement] 吴茂进 死于： 眼球草。他变成了可怕的鬼魂！
+[00:44:52]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:49:43]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[00:49:50]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:53:03]: [Death Announcement] 吴茂进 死于： 皮弗娄牛。他变成了可怕的鬼魂！
+[00:55:30]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:56:18]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[00:56:37]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:56:41]: [Death Announcement] 吴茂进 死于： 青年座狼。他变成了可怕的鬼魂！
+[00:56:52]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:03:12]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:03:24]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:05:24]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:05:28]: [Death Announcement] 吴茂进 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:05:55]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:06:38]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:12:38]: [Death Announcement] 巴巴爸222 死于： 熊獾。他变成了可怕的鬼魂！
+[01:12:49]: [Leave Announcement] 吴茂进
+[01:12:49]: [Leave Announcement] 巴巴爸222

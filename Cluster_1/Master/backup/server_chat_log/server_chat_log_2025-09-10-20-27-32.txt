@@ -1,0 +1,19 @@
+[00:02:00]: [Join Announcement] jmw
+[00:03:32]: [Join Announcement] 巴巴爸222
+[00:04:05]: [Say] (KU_LI3oFQ30) 巴巴爸222: 哈哈哈
+[00:04:24]: [Say] (KU_LI3oFQ30) 巴巴爸222: 有延迟
+[00:04:47]: [Say] (KU_LI3oFQ30) 巴巴爸222: 昨天都不会‘
+[00:06:37]: [Say] (KU_LI3oFQ30) 巴巴爸222: 不会是巨鹿吧
+[00:08:02]: [Say] (KU_LI3oFQ30) 巴巴爸222: 太卡了l
+[00:08:58]: [Say] (KU_LI3oFQ30) 巴巴爸222: 自助餐
+[00:09:09]: [Say] (KU_LI3oFQ30) 巴巴爸222: buzhidao
+[00:09:21]: [Say] (KU_LI3oFQ30) 巴巴爸222: 回档吧
+[00:10:40]: [Death Announcement] 巴巴爸222 死于： 熊獾。他变成了可怕的鬼魂！
+[00:10:54]: [Say] (KU_LI3oFQ30) 巴巴爸222: 非常好玩、
+[00:11:08]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[00:11:22]: [Death Announcement] 巴巴爸222 死于： 熊獾。他变成了可怕的鬼魂！
+[00:12:04]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[00:13:23]: [Death Announcement] jmw 死于： 熊獾。他变成了可怕的鬼魂！
+[00:13:25]: [Say] (KU_LI3oFQ30) 巴巴爸222: 这也太卡了吧
+[00:14:06]: [Leave Announcement] jmw
+[00:14:21]: [Leave Announcement] 巴巴爸222

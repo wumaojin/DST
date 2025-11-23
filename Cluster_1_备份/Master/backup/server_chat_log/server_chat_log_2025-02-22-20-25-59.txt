@@ -1,0 +1,39 @@
+[00:06:12]: [Join Announcement] 巴巴爸222
+[00:08:19]: [Join Announcement] jmw
+[00:43:41]: [Skin Announcement] jmw hand_shortgloves_black_scribble
+[00:54:10]: [Vote Announcement] rollback passed
+[00:56:45]: [Death Announcement] jmw 死于： 恶液。他变成了可怕的鬼魂！
+[00:56:54]: [Vote Announcement] rollback passed
+[00:58:51]: [Skin Announcement] 巴巴爸222 webber_lunar
+[00:59:06]: [Death Announcement] jmw 死于： 恶液。他变成了可怕的鬼魂！
+[00:59:18]: [Vote Announcement] rollback passed
+[00:59:46]: [Death Announcement] 巴巴爸222 死于： 恶液。他变成了可怕的鬼魂！
+[01:34:40]: [Leave Announcement] 巴巴爸222
+[01:34:54]: [Leave Announcement] jmw
+[02:48:25]: [Join Announcement] 巴巴爸222
+[02:55:54]: [Join Announcement] jmw
+[03:22:08]: [Skin Announcement] 巴巴爸222 hand_shortgloves_purple_violet
+[04:12:45]: [Death Announcement] jmw 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[04:13:41]: [Resurrect Announcement] jmw 复活自： 天体传送门.
+[04:13:54]: [Announcement] 本房间将于 5 秒后清理！
+[04:13:59]: [Announcement] 清理中...
+[04:13:59]: [Announcement] 清理了   蜘蛛巢(spiderden)   44   4   40
+[04:13:59]: [Announcement] 清理了   蜘蛛(spider)   12   2   10
+[04:13:59]: [Announcement] 清理了   石化树(rock_petrified_tree)   297   147   150
+[04:13:59]: [Announcement] 清理了   鸟粪(guano)   9   8   1
+[04:13:59]: [Announcement] 清理了   女王雕塑草图(sketch)   2   1   1
+[04:13:59]: [Announcement] 清理了   MISSING NAME(flies)   34   24   10
+[04:13:59]: [Announcement] 清理了   皮弗娄牛(beefalo)   54   4   50
+[04:13:59]: [Announcement] 清理了   燧石(flint)   61   11   50
+[04:13:59]: [Announcement] 清理了   蜘蛛丝(silk)   14   4   10
+[04:13:59]: [Announcement] 清理了   种子(seeds)   37   34   3
+[04:13:59]: [Announcement] 清理了   多枝树(twiggytree)   397   247   150
+[04:13:59]: [Announcement] 清理了   树枝(twigs)   106   56   50
+[04:13:59]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   12   2   10
+[04:13:59]: [Announcement] 清理了   粪肥(poop)   27   22   5
+[04:13:59]: [Announcement] 清理了   MISSING NAME(burntground)   182   177   5
+[04:13:59]: [Announcement] 清理了   斧头(axe)   5   2   3
+[04:13:59]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   282   132   150
+[04:21:16]: [Skin Announcement] 巴巴爸222 hand_wickerbottom_lunar
+[04:24:00]: [Leave Announcement] jmw
+[04:24:00]: [Leave Announcement] 巴巴爸222

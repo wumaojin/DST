@@ -1,0 +1,670 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 72%
+	Available Physical Memory: 4526m/16235m
+	Available Page File: 7767m/22891m
+	Available Virtual Memory: 134213453m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 36m
+	Working Set Size: 36m
+	Quota Peak Page Pool Usage: 259k
+	Quota Page Pool Usage: 257k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 665003
+[00:00:00]: Current time: Thu May 29 14:23:10 2025
+
+[00:00:00]: Don't Starve Together: 665003 WIN32_STEAM
+[00:00:00]: Build Date: 3244
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 18136769
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1221916075/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (17880)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.38
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: THREAD - started 'IC' (20688)
+[00:00:00]: Texture Streaming: ENABLED
+[00:00:00]: Texture Streaming: DISABLED
+[00:00:00]: Threaded Renderer: ENABLED
+[00:00:00]: THREAD - started 'SimUpdateThread' (20692)
+[00:00:00]: THREAD - started 'RenderThread' (20856)
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: [Warning] Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is not setup in the firewall.
+[00:00:00]: [Warning] Add failed: 0x80070005
+[00:00:00]: THREAD - started 'StreamInput' (20768)
+[00:00:00]: loaded ping_cache
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: Cached userid loaded:
+[00:00:00]: SteamID: 76561199182181803
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (20656)
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (20584)
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版 Insider Preview
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: WindowManager::Initialize
+[00:00:00]: CreateWindow: Requesting 1920,991 - 5/6/5 - -1/-1/-1 - 0
+[00:00:00]: CreateEGLContext: 12 configs found
+[00:00:00]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:00]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:00]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:00]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:00]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:00]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:00]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:00]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:00]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:00]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:00]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:00]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:00]: RestoreWindowPosition
+[00:00:00]:    Saved Client Pos (0 x 42)
+[00:00:00]:    Adjusted Window Pos (-9 x 4)
+[00:00:00]: EnsureWindowOnScreen
+[00:00:00]:    It's not...
+[00:00:00]:    Monitor Work Area (0 x 0)
+[00:00:00]: GLInfo
+[00:00:00]: ~~~~~~
+[00:00:00]: GL_VENDOR: Google Inc.
+[00:00:00]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+[00:00:00]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:00]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:00]: OpenGL extensions (19, 19):
+[00:00:00]: GL_ANGLE_depth_texture
+[00:00:00]: GL_ANGLE_framebuffer_blit
+[00:00:00]: GL_ANGLE_framebuffer_multisample
+[00:00:00]: GL_ANGLE_instanced_arrays
+[00:00:00]: GL_ANGLE_pack_reverse_row_order
+[00:00:00]: GL_ANGLE_texture_compression_dxt3
+[00:00:00]: GL_ANGLE_texture_compression_dxt5
+[00:00:00]: GL_ANGLE_texture_usage
+[00:00:00]: GL_ANGLE_translated_shader_source
+[00:00:00]: GL_EXT_read_format_bgra
+[00:00:00]: GL_EXT_robustness
+[00:00:00]: GL_EXT_texture_compression_dxt1
+[00:00:00]: GL_EXT_texture_format_BGRA8888
+[00:00:00]: GL_EXT_texture_storage
+[00:00:00]: GL_OES_get_program_binary
+[00:00:00]: GL_OES_packed_depth_stencil
+[00:00:00]: GL_OES_rgb8_rgba8
+[00:00:00]: GL_OES_standard_derivatives
+[00:00:00]: GL_OES_texture_npot
+[00:00:00]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:00]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:00]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:00]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:00]: GL_MAX_VARYING_VECTORS = 10
+[00:00:00]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:00]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:00]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:00]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:00]: THREAD - started 'WindowsInputManager' (14824)
+[00:00:00]: 4 compressed texture formats
+[00:00:00]: texture format 0x83f0
+[00:00:00]: texture format 0x83f1
+[00:00:00]: texture format 0x83f2
+[00:00:00]: texture format 0x83f3
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x64
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:03]:   taskgrouplist:	default	联机版	
+[00:00:03]:   taskgrouplist:	classic	经典	
+[00:00:03]:   taskgrouplist:	cave_default	地下	
+[00:00:03]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:03]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:03]: Running main.lua
+	
+[00:00:03]: loaded modindex	
+[00:00:03]: WARNING: icon paths for mod workshop-3025319554 (无视mod过期) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:03]: ModIndex: Beginning normal load sequence.
+	
+[00:00:03]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:06]: LOADING LUA SUCCESS
+[00:00:06]: PlayerDeaths loaded morgue	6732	
+[00:00:06]: PlayerHistory loaded player_history (v2) len:232	
+[00:00:06]: ServerPreferences loaded server_preferences	2	
+[00:00:06]: ConsoleScreenSettings loaded consolescreen	948	
+[00:00:06]: bloom_enabled	true	
+[00:00:06]: EnableShadeRenderer: 	true	
+[00:00:06]: loaded shardsaveindex	
+[00:00:06]: OnFilesLoaded()	
+[00:00:06]: OnUpdatePurchaseStateComplete	
+[00:00:06]: Klump load on boot started.	
+[00:00:06]: Klump files loaded: 	0	
+[00:00:08]: 	Load FE	
+[00:00:08]: 	Load FE: done	
+[00:00:08]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:08]: THREAD - started 'FilesExistAsyncThread' (9204)
+[00:00:08]: FilesExistAsyncThread started (26628 files)...
+[00:00:08]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:08]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:08]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=665003	
+[00:00:08]: Check for write access: TRUE
+[00:00:08]: Check for read access: TRUE
+[00:00:08]: Available disk space for save files: 11417 MB
+[00:00:08]: ModIndex: Load sequence finished successfully.	
+[00:00:08]: Reset() returning
+[00:00:09]: Do AutoLogin	
+[00:00:09]: [Steam] Auth Session Ticket requested...
+[00:00:09]: [Steam] Got Auth Session Ticket
+[00:00:09]: [MOTD] Done Loading.	
+[00:00:11]: ... FilesExistAsyncThread complete
+[00:00:13]: [200] Account Communication Success (3)
+[00:00:13]: Logging in as KU_66iaM7Lu
+[00:00:14]: There is no active event to get the status of.
+[00:00:14]: could not load pending_keyvalues_prod
+[00:00:15]: loaded inventory_cache_prod
+[00:00:15]: using inventory state token from cached file
+[00:00:16]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:00:16]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:00:17]: [Workshop] ItemQuery got this many results: 45, matching: 45
+[00:00:17]: [Workshop] ModQuery got 45 results
+[00:00:17]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:17]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1780226102 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:17]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:17]: [Workshop] ItemQuery finished downloading everything
+[00:02:05]: [Workshop] CancelDownloads for all pending downloads
+[00:02:06]: Friends are currently playing in 0 games(s)!
+[00:02:06]: You belong to 0 clan(s)!
+[00:02:06]: Downloaded server listings - chunk 4 (us-east-1): 875 filtered completed: 533
+[00:02:06]: Downloaded server listings - chunk 3 (ap-east-1): 919 filtered completed: 1101
+[00:02:06]: Downloaded server listings - chunk 2 (eu-central-1): 1544 filtered completed: 2461
+[00:02:08]: Downloaded server listings - chunk 1 (ap-southeast-1): 11711 filtered completed: 11917
+[00:02:31]: [Connect] Got new join server request from lua
+[00:02:31]: [Connect] Init client connection to (S) <3865898008676095819>
+[00:02:31]: [Connect] PendingConnection::Reset(true)
+[00:02:31]: [Workshop] CancelDownloads for all pending downloads
+[00:02:31]: [Connect] InternalInitClient <4279318583886275910>
+[00:02:31]: [Shard] Starting shard mode as player
+[00:02:31]: [Connect] Starting online connection to 39.144.156.7|55432
+[00:02:31]: [Connect] Server name: 有连在此，饱荒变饥荒
+[00:02:33]: [200] Account Communication Success (13)
+[00:02:33]: [Connect] Sending ping(s)...
+[00:02:33]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:33]: [P2P] Create session: 160.238.175.247|1 '90267848744798214'
+[00:02:33]: [Connect] Punchthrough address is 160.238.175.247|1.
+[00:02:33]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:33]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:33]: [P2P] Sent to 160.238.175.247|1 '90267848744798214'
+[00:02:33]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:33]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:33]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:33]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:33]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:33]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:34]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:34]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:34]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:34]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:34]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:34]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:34]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:34]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:34]: [Connect] DirectConnect Ping 39.144.156.7|55432
+[00:02:34]: [Connect] Punchthrough Ping 160.238.175.247|1
+[00:02:37]: [P2P] Received from 160.238.175.247|1 '90267848744798214'
+[00:02:37]: [Connect] Ping response from 160.238.175.247|1
+[00:02:37]: [Connect] Joining server from ping response (silent)...
+[00:02:37]: [Connect] PendingConnectionDoConnect to 160.238.175.247|1
+[00:02:37]: [Connect] DirectConnect to 160.238.175.247|1
+[00:02:37]: Connection accepted to 160.238.175.247|1 <3865898008676095819>
+[00:02:37]: Network external address discovered: 143.90.148.48|1
+[00:02:37]: SendClientHandShakePacket to <3865898008676095819>
+[00:02:39]: DeserializeHandShakeServerListing
+[00:02:39]: Network tick rate: U=10(3), D=15
+[00:02:39]: Platform: 1
+[00:02:39]: Version: 665003
+[00:02:39]: [Steam] Game Connection initiated
+[00:02:39]: SendClientInventoryHandShakePacket to <3865898008676095819>
+[00:02:40]: Begin Session: 56225840A109203A
+[00:02:40]: Done Downloading Client Object Data
+[00:02:40]: DownloadMods and temp disable	
+[00:02:40]: We now have the required mods, enable them for server	
+[00:02:40]: Temp Enabling workshop-1207269058	
+[00:02:40]: Temp Enabling workshop-2510473186	
+[00:02:40]: Temp Enabling workshop-2287303119	
+[00:02:40]: Temp Enabling workshop-3044756151	
+[00:02:40]: Temp Enabling workshop-2764346098	
+[00:02:40]: Temp Enabling workshop-2512988342	
+[00:02:40]: ModIndex:SetTempModConfigData	
+[00:02:40]: Setting temp mod config for mod 	workshop-1207269058	
+[00:02:40]: Setting temp mod config for mod 	workshop-2512988342	
+[00:02:40]: Setting temp mod config for mod 	workshop-2510473186	
+[00:02:40]: Setting temp mod config for mod 	workshop-2764346098	
+[00:02:40]: Setting temp mod config for mod 	workshop-3044756151	
+[00:02:40]: Setting temp mod config for mod 	workshop-2287303119	
+[00:02:40]: Mods are setup for server, save the mod index and proceed.	
+[00:02:40]: Downloading [0] From: server_temp
+[00:02:40]: 0 (39%) 1/1 server_temp/server_save 114000b / 285859b
+[00:02:40]: 0 (79%) 1/1 server_temp/server_save 228000b / 285859b
+[00:02:40]: 0 (100%) 1/1 server_temp/server_save 285859b / 285859b
+[00:02:40]: Download complete[0] Files: 1 Size: 285859
+[00:02:41]: Collecting garbage...
+[00:02:41]: lua_gc took 0.11 seconds
+[00:02:41]: ~ShardLuaProxy()
+[00:02:41]: ~cEventLeaderboardProxy()
+[00:02:41]: ~ItemServerLuaProxy()
+[00:02:41]: ~InventoryLuaProxy()
+[00:02:41]: ~NetworkLuaProxy()
+[00:02:41]: ~SimLuaProxy()
+[00:02:41]: Cancelling LuaQueryCallback handle [5]
+[00:02:41]: [Workshop] CancelDownloads for all pending downloads
+[00:02:41]: lua_close took 0.12 seconds
+[00:02:41]: ReleaseAll
+[00:02:41]: ReleaseAll Finished
+[00:02:41]: cGame::StartPlaying
+[00:02:41]: AppVersion::GetArchitecture() x64
+[00:02:41]: LOADING LUA
+[00:02:41]: DoLuaFile scripts/main.lua
+[00:02:41]: DoLuaFile loading buffer scripts/main.lua
+[00:02:41]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:02:42]:   taskgrouplist:	default	联机版	
+[00:02:42]:   taskgrouplist:	classic	经典	
+[00:02:42]:   taskgrouplist:	cave_default	地下	
+[00:02:42]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:02:42]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:02:42]: Running main.lua
+	
+[00:02:42]: loaded modindex	
+[00:02:42]: WARNING: icon paths for mod workshop-3025319554 (无视mod过期) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:02:43]: ModIndex: Beginning normal load sequence.
+	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2764346098	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:02:43]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1207269058	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:02:43]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:02:43]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:02:43]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:02:43]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:02:43]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:02:43]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:02:43]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:02:43]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:02:43]: ShowMe version:	0.59.9.7	
+[00:02:43]: show_food_units	-1	-1	-1	
+[00:02:43]: show_uses	-1	-1	-1	
+[00:02:43]: Detected language for ShowMe: 	auto	zh	
+[00:02:43]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:02:43]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:02:43]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:02:43]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:02:43]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:02:43]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:02:43]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:02:43]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:02:43]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:02:43]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:02:43]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:02:43]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:02:43]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:43]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:02:43]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:02:43]: LOADING LUA SUCCESS
+[00:02:43]: Registering Server mod namespace "workshop-1207269058"
+[00:02:43]: Registering Server mod namespace "showmeshint"
+[00:02:43]: Registering Server mod namespace "buffmanager"
+[00:02:43]: Registering Server mod namespace "showme"
+[00:02:43]: PlayerDeaths loaded morgue	6732	
+[00:02:43]: PlayerHistory loaded player_history (v2) len:232	
+[00:02:43]: ServerPreferences loaded server_preferences	2	
+[00:02:43]: ConsoleScreenSettings loaded consolescreen	948	
+[00:02:43]: bloom_enabled	true	
+[00:02:43]: EnableShadeRenderer: 	true	
+[00:02:43]: OnFilesLoaded()	
+[00:02:43]: OnUpdatePurchaseStateComplete	
+[00:02:43]: Loading world: client_temp/server_save	
+[00:02:43]: Save file is at version 5.155	
+[00:02:43]: Klump load on boot started.	
+[00:02:43]: Klump files loaded: 	0	
+[00:02:43]: 	Unload FE	
+[00:02:43]: 	Unload FE done	
+[00:02:45]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:02:45]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:02:45]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:02:45]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:02:45]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:02:45]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:02:45]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:02:45]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:02:45]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:02:45]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:02:45]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:02:45]: 	LOAD BE	
+[00:02:55]: 	LOAD BE: done	
+[00:02:55]: Adding extra World Event: hallowed_nights	
+[00:02:55]: Adding extra World Event: crow_carnival	
+[00:02:55]: Adding extra World Event: year_of_the_snake	
+[00:02:55]: Adding extra World Event: year_of_the_carrat	
+[00:02:55]: Adding extra World Event: year_of_the_pig	
+[00:02:55]: Adding extra World Event: year_of_the_gobbler	
+[00:02:55]: Adding extra World Event: year_of_the_dragonfly	
+[00:02:55]: Adding extra World Event: year_of_the_beefalo	
+[00:02:55]: Adding extra World Event: year_of_the_varg	
+[00:02:55]: Adding extra World Event: winters_feast	
+[00:02:55]: Adding extra World Event: year_of_the_bunnyman	
+[00:02:55]: Adding extra World Event: year_of_the_catcoon	
+[00:02:55]: OVERRIDE: setting	healthpenalty	to	always	
+[00:02:55]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:02:55]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:02:55]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:02:55]: Loading 19 new character(s)	
+[00:02:56]: Total 19 character(s) loaded	
+[00:02:56]: World generated on build 639083 with save version: 5.151, using seed: 	
+[00:02:56]: OVERRIDE: setting	ghostenabled	to	always	
+[00:02:56]: OVERRIDE: setting	resettime	to	none	
+[00:02:56]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:02:56]: OVERRIDE: setting	portalresurection	to	always	
+[00:02:56]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:02:56]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:02:56]: Reconstructing topology	
+[00:02:56]: 	...Sorting points	
+[00:02:56]: 	...Sorting edges	
+[00:02:56]: 	...Connecting nodes	
+[00:02:56]: 	...Validating connections	
+[00:02:56]: 	...Housekeeping	
+[00:02:56]: 	...Done!	
+[00:02:56]: Check for write access: TRUE
+[00:02:56]: Check for read access: TRUE
+[00:02:56]: Available disk space for save files: 11434 MB
+[00:02:56]: ModIndex: Load sequence finished successfully.	
+[00:02:56]: Reset() returning
+[00:03:08]: Attempting to send resume request
+[00:03:08]: ReceiveResumeNotification
+[00:03:08]: Deserializing tile data (425 x 425)
+[00:03:08]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:06:43]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:07:10]: ERROR: Unsupported Storage Multi key 922FD015
+[00:07:10]: ERROR: Unsupported Storage Multi key BB9C0F55
+[00:11:19]: Could not find anim [FROMNUM] in bank [wintersfeast_oven]
+[00:11:47]: ERROR: Unsupported Storage Multi key 48EDDAB7
+[00:11:47]: ERROR: Unsupported Storage Multi key B2D1D9B7
+[00:11:47]: ERROR: Unsupported Storage Multi key BAE00C77
+[00:11:47]: ERROR: Unsupported Storage Multi key BE322D07
+[00:14:43]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:22:44]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:30:01]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_66iaM7Lu","Modified":1748501592.1854842,"ItemID":145607667494566023}
+
+[00:30:01]: [200] Account Communication Success (6)
+[00:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:30:45]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:32:59]: ERROR: Unsupported Storage Multi key 279EB14D
+[00:35:34]: Server Paused	
+[00:35:35]: Server Unpaused	
+[00:35:39]: DoRestart:	true	
+[00:35:40]: Serializing user: session/56225840A109203A/A7GODCI5GTBO/0000000001
+[00:35:40]: [Steam] Game Connection terminated (663788551|55432)
+[00:35:40]: [Shard] Stopping shard mode
+[00:35:40]: [Workshop] CancelDownloads for all pending downloads
+[00:35:41]: Collecting garbage...
+[00:35:41]: lua_gc took 0.12 seconds
+[00:35:41]: ~ShardLuaProxy()
+[00:35:41]: ~cEventLeaderboardProxy()
+[00:35:41]: ~ItemServerLuaProxy()
+[00:35:41]: ~InventoryLuaProxy()
+[00:35:41]: ~NetworkLuaProxy()
+[00:35:41]: ~SimLuaProxy()
+[00:35:41]: [Workshop] CancelDownloads for all pending downloads
+[00:35:41]: lua_close took 0.11 seconds
+[00:35:41]: ReleaseAll
+[00:35:41]: ReleaseAll Finished
+[00:35:41]: cGame::StartPlaying
+[00:35:41]: AppVersion::GetArchitecture() x64
+[00:35:41]: LOADING LUA
+[00:35:41]: DoLuaFile scripts/main.lua
+[00:35:41]: DoLuaFile loading buffer scripts/main.lua
+[00:35:41]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:35:42]:   taskgrouplist:	default	联机版	
+[00:35:42]:   taskgrouplist:	classic	经典	
+[00:35:42]:   taskgrouplist:	cave_default	地下	
+[00:35:42]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:35:42]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:35:43]: Running main.lua
+	
+[00:35:43]: unloading prefabs for mod workshop-2287303119 (Show Me (中文))	
+[00:35:43]: unloading prefabs for mod workshop-3044756151 (防卡两招_新)	
+[00:35:43]: unloading prefabs for mod workshop-2512988342 (Hounds attack predictor)	
+[00:35:43]: unloading prefabs for mod workshop-2510473186 (Boss预测器)	
+[00:35:43]: unloading prefabs for mod workshop-2764346098 (BUFF计时器)	
+[00:35:43]: unloading prefabs for mod workshop-1207269058 ( Simple Health Bar DST)	
+[00:35:43]: loaded modindex	
+[00:35:43]: WARNING: icon paths for mod workshop-3025319554 (无视mod过期) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:35:43]: ModIndex: Beginning normal load sequence.
+	
+[00:35:43]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:35:43]: LOADING LUA SUCCESS
+[00:35:43]: PlayerDeaths loaded morgue	6732	
+[00:35:43]: PlayerHistory loaded player_history (v2) len:238	
+[00:35:43]: ServerPreferences loaded server_preferences	2	
+[00:35:43]: ConsoleScreenSettings loaded consolescreen	948	
+[00:35:43]: bloom_enabled	true	
+[00:35:43]: EnableShadeRenderer: 	true	
+[00:35:43]: loaded shardsaveindex	
+[00:35:43]: OnFilesLoaded()	
+[00:35:43]: OnUpdatePurchaseStateComplete	
+[00:35:43]: Klump load on boot started.	
+[00:35:43]: Klump files loaded: 	0	
+[00:35:43]: 	Unload characters	
+[00:35:43]: 	Unload BE	
+[00:35:43]: 	Unload BE done	
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (shadowmeteor)
+[00:35:43]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:35:43]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:35:43]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:35:43]: Could not unload undefined prefab (moon_altar_break)
+[00:35:43]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:35:43]: Could not unload undefined prefab (burntground)
+[00:35:43]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:35:43]: Could not unload undefined prefab (construction_container)
+[00:35:43]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:35:43]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:35:43]: Could not unload undefined prefab (moon_altar_break)
+[00:35:43]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:35:43]: Could not unload undefined prefab (burntground)
+[00:35:43]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:35:43]: Could not unload undefined prefab (construction_container)
+[00:35:43]: Could not unload undefined prefab (ash)
+[00:35:43]: Could not unload undefined prefab (campfirefire)
+[00:35:43]: Could not unload undefined prefab (ash)
+[00:35:43]: Could not unload undefined prefab (campfirefire)
+[00:35:43]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (splash_ocean)
+[00:35:43]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med1)
+[00:35:43]: Could not unload undefined prefab (ocean_splash_med2)
+[00:35:43]: Could not unload undefined prefab (splash_ocean)
+[00:35:45]: 	Load FE	
+[00:35:45]: 	Load FE: done	
+[00:35:45]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:35:45]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:35:45]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:35:45]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=665003	
+[00:35:45]: Check for write access: TRUE
+[00:35:45]: Check for read access: TRUE
+[00:35:45]: Available disk space for save files: 11401 MB
+[00:35:45]: ModIndex: Load sequence finished successfully.	
+[00:35:45]: Reset() returning
+[00:35:45]: Do AutoLogin	
+[00:35:46]: [MOTD] Done Loading.	
+[00:35:47]: [200] Account Communication Success (6)
+[00:35:47]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:35:47]: [Steam] Auth Session Ticket requested...
+[00:35:47]: [Steam] Got Auth Session Ticket
+[00:35:48]: There is no active event to get the status of.
+[00:35:48]: could not load pending_keyvalues_prod
+[00:35:49]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_scrapbook5_prod
+[00:35:49]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_scrapbook7_prod
+[00:35:49]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_scrapbook13_prod
+[00:35:49]: loaded inventory_cache_prod
+[00:35:49]: using inventory state token from cached file
+[00:35:50]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:35:50]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:35:51]: [Workshop] ItemQuery got this many results: 45, matching: 45
+[00:35:51]: [Workshop] ModQuery got 45 results
+[00:35:51]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:35:51]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1780226102 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:35:51]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:35:51]: [Workshop] ItemQuery finished downloading everything
+[01:05:47]: [200] Account Communication Success (6)
+[01:05:47]: Received (KU_66iaM7Lu) from TokenPurpose
+[01:05:47]: [Steam] Auth Session Ticket requested...
+[01:05:48]: [Steam] Got Auth Session Ticket
+[01:35:47]: [200] Account Communication Success (6)
+[01:35:47]: Received (KU_66iaM7Lu) from TokenPurpose
+[01:35:47]: [Steam] Auth Session Ticket requested...
+[01:35:48]: [Steam] Got Auth Session Ticket
+[02:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[02:05:46]: [0] Account Failed (6): ""
+[02:05:46]: [Warning] Empty error code received, dumping response:
+[02:05:46]: 
+[02:05:46]: [Connect] PendingConnection::Reset(true)
+[02:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[02:35:46]: [0] Account Failed (6): ""
+[02:35:46]: [Warning] Empty error code received, dumping response:
+[02:35:46]: 
+[02:35:46]: [Connect] PendingConnection::Reset(true)
+[03:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[03:05:46]: [0] Account Failed (6): ""
+[03:05:46]: [Warning] Empty error code received, dumping response:
+[03:05:46]: 
+[03:05:46]: [Connect] PendingConnection::Reset(true)
+[03:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[03:35:46]: [0] Account Failed (6): ""
+[03:35:46]: [Warning] Empty error code received, dumping response:
+[03:35:46]: 
+[03:35:46]: [Connect] PendingConnection::Reset(true)
+[04:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[04:05:46]: [0] Account Failed (6): ""
+[04:05:46]: [Warning] Empty error code received, dumping response:
+[04:05:46]: 
+[04:05:46]: [Connect] PendingConnection::Reset(true)
+[04:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[04:35:46]: [0] Account Failed (6): ""
+[04:35:46]: [Warning] Empty error code received, dumping response:
+[04:35:46]: 
+[04:35:46]: [Connect] PendingConnection::Reset(true)
+[05:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[05:05:46]: [0] Account Failed (6): ""
+[05:05:46]: [Warning] Empty error code received, dumping response:
+[05:05:46]: 
+[05:05:46]: [Connect] PendingConnection::Reset(true)
+[05:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[05:35:46]: [0] Account Failed (6): ""
+[05:35:46]: [Warning] Empty error code received, dumping response:
+[05:35:46]: 
+[05:35:46]: [Connect] PendingConnection::Reset(true)
+[06:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[06:05:46]: [0] Account Failed (6): ""
+[06:05:46]: [Warning] Empty error code received, dumping response:
+[06:05:46]: 
+[06:05:46]: [Connect] PendingConnection::Reset(true)
+[06:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[06:35:46]: [0] Account Failed (6): ""
+[06:35:46]: [Warning] Empty error code received, dumping response:
+[06:35:46]: 
+[06:35:46]: [Connect] PendingConnection::Reset(true)
+[07:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[07:05:46]: [0] Account Failed (6): ""
+[07:05:46]: [Warning] Empty error code received, dumping response:
+[07:05:46]: 
+[07:05:46]: [Connect] PendingConnection::Reset(true)
+[07:35:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[07:35:46]: [0] Account Failed (6): ""
+[07:35:46]: [Warning] Empty error code received, dumping response:
+[07:35:46]: 
+[07:35:46]: [Connect] PendingConnection::Reset(true)
+[08:05:46]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[08:05:46]: [0] Account Failed (6): ""
+[08:05:46]: [Warning] Empty error code received, dumping response:
+[08:05:46]: 
+[08:05:46]: [Connect] PendingConnection::Reset(true)

@@ -1,0 +1,12 @@
+[00:02:04]: [Join Announcement] jmw
+[00:05:17]: [Join Announcement] 巴巴爸222
+[00:24:47]: [Leave Announcement] 巴巴爸222
+[00:25:48]: [Join Announcement] 巴巴爸222
+[00:51:48]: [Skin Announcement] jmw legs_pinstripe_pants_navy_crow
+[00:51:58]: [Skin Announcement] 巴巴爸222 hand_wortox_victorian
+[00:55:44]: [Leave Announcement] jmw
+[00:57:33]: [Join Announcement] jmw
+[00:59:51]: [Leave Announcement] 巴巴爸222
+[01:01:30]: [Join Announcement] 巴巴爸222
+[01:14:58]: [Leave Announcement] jmw
+[01:15:11]: [Leave Announcement] 巴巴爸222

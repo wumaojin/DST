@@ -1,0 +1,6 @@
+[00:02:43]: [Join Announcement] jmw
+[00:03:39]: [Leave Announcement] jmw
+[00:04:14]: [Join Announcement] 巴巴爸222
+[00:04:32]: [Join Announcement] jmw
+[00:18:23]: [Say] (KU_LI3oFQ30) 巴巴爸222: y
+[00:40:25]: [Roll Announcement] (KU_66iaM7Lu) jmw 90 (1-100)

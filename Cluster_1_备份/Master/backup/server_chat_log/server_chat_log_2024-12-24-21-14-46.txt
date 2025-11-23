@@ -1,0 +1,6 @@
+[00:01:15]: [Join Announcement] 吴茂进
+[00:03:25]: [Join Announcement] 巴巴爸222
+[00:03:46]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:03:52]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:08:53]: [Leave Announcement] 吴茂进
+[00:08:53]: [Leave Announcement] 巴巴爸222

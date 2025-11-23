@@ -1,0 +1,1157 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 58%
+	Available Physical Memory: 6682m/16235m
+	Available Page File: 6560m/21099m
+	Available Virtual Memory: 134213479m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 222k
+	Quota Page Pool Usage: 219k
+	Quota Peak Non Paged Pool Usage:14k
+	Quota Non Paged Pool Usage: 14k
+	Page File Usage: 5m
+	Peak Page File Usage: 5m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/1221916075/Cluster_1/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 647923
+[00:00:00]: Current time: Tue Jan 14 15:36:52 2025
+
+[00:00:00]: Don't Starve Together: 647923 WIN32
+[00:00:00]: Build Date: 3002
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -monitor_parent_process 34364 -persistent_storage_root APP:Klei/ -conf_dir DoNotStarveTogether -cluster Cluster_1 -fo -ownernetid 76561199182181803 -ownerdir 1221916075 -clouddir 1221916075 -backup_log_count 25 -backup_log_period 0 -ugc_directory D:\\Steam\\steamapps\\workshop -shard Master -secondary_log_prefix master -sigprefix DST_Master -token *********************************************************************************** 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (20868)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.73
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe is enabled in the firewall.
+[00:00:00]: WindowsFirewall - Application already authorized
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:00]: THREAD - started 'StreamInput' (40084)
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:00]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26120
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: Renderer initialize: Okay
+[00:00:00]: AnimManager initialize: Okay
+[00:00:00]: Buffers initialize: Okay
+[00:00:00]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:00]: GameSpecific initialize: Okay
+[00:00:00]: cGame::StartPlaying
+[00:00:00]: AppVersion::GetArchitecture() x64
+[00:00:00]: LOADING LUA
+[00:00:00]: DoLuaFile scripts/main.lua
+[00:00:00]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:02]:   taskgrouplist:	default	联机版	
+[00:00:02]:   taskgrouplist:	classic	经典	
+[00:00:02]:   taskgrouplist:	cave_default	地下	
+[00:00:02]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:02]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:02]: Running main.lua
+	
+[00:00:02]: loaded modindex	
+[00:00:02]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:04]: [Workshop] Item query page 0, size: 7, total size: 7
+[00:00:04]: [Workshop] Item query queued IDs: 2287303119 1207269058 2510473186 2512988342 2764346098 3044756151 661253977
+[00:00:04]: [Workshop] Item query sent
+[00:00:04]: [Workshop] ItemQuery got this many results: 7, matching: 7
+[00:00:04]: [Workshop] ModQuery got 7 results
+[00:00:04]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:04]: [Workshop] ModQuery already have IDs: {0.59.9.5,2287303119} {2.16,1207269058} {2.3.12,2510473186} {1.1.0,2512988342} {1.4.1,2764346098} {1.17,3044756151} {11:15 2020-08-10,661253977}
+[00:00:04]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:04]: [Workshop] ItemQuery finished downloading everything
+[00:00:04]: SUCCESS: Loaded modoverrides.lua	
+[00:00:04]: modoverrides.lua enabling workshop-1207269058	
+[00:00:04]: modoverrides.lua enabling workshop-2512988342	
+[00:00:04]: modoverrides.lua enabling workshop-2510473186	
+[00:00:04]: modoverrides.lua enabling workshop-2764346098	
+[00:00:04]: modoverrides.lua enabling workshop-661253977	
+[00:00:04]: modoverrides.lua enabling workshop-3044756151	
+[00:00:04]: modoverrides.lua enabling workshop-2287303119	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2287303119	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2512988342	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2510473186	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2764346098	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-3044756151	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-661253977_CLIENT	
+[00:00:04]: Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:00:04]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.5	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:00:04]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:00:04]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:00:04]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:00:04]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:00:04]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[00:00:04]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[00:00:04]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[00:00:04]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[00:00:04]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[00:00:04]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[00:00:04]: Overriding mod workshop-2512988342's option null with value 0	
+[00:00:04]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:04]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:04]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:04]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:04]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:04]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:04]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:04]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:04]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:04]: Overriding mod workshop-661253977's option nillots with value 0	
+[00:00:04]: Overriding mod workshop-661253977's option baodiao with value 1	
+[00:00:04]: Overriding mod workshop-661253977's option amudiao with value true	
+[00:00:04]: Overriding mod workshop-661253977's option zbdiao with value true	
+[00:00:04]: Overriding mod workshop-661253977's option kong with value 0	
+[00:00:04]: Overriding mod workshop-661253977's option rendiao with value 2	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:04]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:04]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:04]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:04]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:04]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:04]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:04]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:04]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:04]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[00:00:04]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:04]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:04]: Overriding mod workshop-2287303119's option chestR with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option food_style with value 0	
+[00:00:04]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[00:00:04]: Overriding mod workshop-2287303119's option food_order with value 0	
+[00:00:04]: Overriding mod workshop-2287303119's option chestG with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option Show_range with value false	
+[00:00:04]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[00:00:04]: Overriding mod workshop-2287303119's option T_crop with value true	
+[00:00:04]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[00:00:04]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[00:00:04]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[00:00:04]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[00:00:04]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[00:00:04]: Overriding mod workshop-2287303119's option chestB with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[00:00:04]: Overriding mod workshop-2287303119's option lang with value auto	
+[00:00:04]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[00:00:04]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:00:04]: ShowMe version:	0.59.9.5	
+[00:00:04]: show_food_units	-1	-1	-1	
+[00:00:04]: show_uses	-1	-1	-1	
+[00:00:04]: Detected language for ShowMe: 	auto	zh	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:04]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:04]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:04]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:04]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:05]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:05]: LOADING LUA SUCCESS
+[00:00:05]: Registering Server mod namespace "workshop-1207269058"
+[00:00:05]: Registering Server mod namespace "showmeshint"
+[00:00:05]: Registering Server mod namespace "buffmanager"
+[00:00:05]: Registering Server mod namespace "showme"
+[00:00:05]: PlayerDeaths could not load morgue	
+[00:00:05]: PlayerHistory could not load player_history	
+[00:00:05]: ServerPreferences could not load server_preferences	
+[00:00:05]: ConsoleScreenSettings could not load consolescreen	
+[00:00:05]: bloom_enabled	true	
+[00:00:05]: OnFilesLoaded()	
+[00:00:05]: OnUpdatePurchaseStateComplete	
+[00:00:05]: Klump load on boot started.	
+[00:00:05]: Klump files loaded: 	0	
+[00:00:07]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:00:07]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:00:07]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:00:07]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:07]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-661253977 ( Don't Drop Everything)	Registering prefabs	
+[00:00:07]: Mod: workshop-661253977 ( Don't Drop Everything)	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:00:07]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:07]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:08]: 	Load FE	
+[00:00:08]: 	Load FE: done	
+[00:00:08]: THREAD - started 'FilesExistAsyncThread' (33944)
+[00:00:08]: FilesExistAsyncThread started (25311 files)...
+[00:00:08]: Check for write access: TRUE
+[00:00:08]: Check for read access: TRUE
+[00:00:08]: Available disk space for save files: 34451 MB
+[00:00:08]: ModIndex: Load sequence finished successfully.	
+[00:00:08]: Reset() returning
+[00:00:08]: [IPC] Signal 'DST_Master_Kill' opened  #0000000000000AA4
+[00:00:08]: [IPC] Registering handler for signal #0000000000000AA4
+[00:00:08]: [IPC] Handle #0000000000000AA4 added to the Eventhandles
+[00:00:08]: [IPC] Signal 'DST_Master_ShutdownNoSave' opened  #00000000000009C0
+[00:00:08]: [IPC] Registering handler for signal #00000000000009C0
+[00:00:08]: [IPC] Handle #00000000000009C0 added to the Eventhandles
+[00:00:08]: [IPC] Signal 'DST_Master_Starting' opened  #0000000000000A88
+[00:00:08]: [IPC] Sending signal... #0000000000000A88
+[00:00:09]: [200] Account Communication Success (6)
+[00:00:09]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/1221916075/Cluster_1/Master/save/cached_userid
+[00:00:09]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:00:09]: Starting Dedicated Server Game	
+[00:00:09]: Network tick rate: U=15(2), D=0
+[00:00:09]: About to start a server with the following settings:
+[00:00:09]:   Dedicated: true
+[00:00:09]:   Online: true
+[00:00:09]:   Passworded: true
+[00:00:09]:   ServerPort: 10999
+[00:00:09]:   SteamAuthPort: 8766
+[00:00:09]:   SteamMasterServerPort: 27016
+[00:00:09]:   ClanID: false
+[00:00:09]:   ClanOnly: false
+[00:00:09]:   ClanAdmin: false
+[00:00:09]:   LanOnly: false
+[00:00:09]:   FriendsOnly: true
+[00:00:09]:   EnableAutosaver: true
+[00:00:09]:   EncodeUserPath: true
+[00:00:09]:   PVP: false
+[00:00:09]:   MaxPlayers: 6
+[00:00:09]:   GameMode: survival
+[00:00:09]:   OverridenDNS: 
+[00:00:09]:   PauseWhenEmpty: true
+[00:00:09]:   IdleTimeout: 1800s
+[00:00:09]:   VoteEnabled: false
+[00:00:09]:   InternetBroadcasting: true
+[00:00:09]: [Warning] Could not confirm port 10999 is open in the firewall. 
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:09]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:09]: Online Server Started on port: 10999
+[00:00:09]: SUCCESS: Loaded modoverrides.lua	
+[00:00:09]: Found a level data override file with these contents:	
+[00:00:09]: 	K: 	desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:09]: 	K: 	hideminimap	 V: 	false	
+[00:00:09]: 	K: 	id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	location	 V: 	forest	
+[00:00:09]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:09]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:09]: 	K: 	name	 V: 	无尽	
+[00:00:09]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:09]: 	K: 	override_level_string	 V: 	false	
+[00:00:09]: 	K: 	overrides	 V: 	table: 0000000019116650	
+[00:00:09]: 		K: 	alternatehunt	 V: 	default	
+[00:00:09]: 		K: 	angrybees	 V: 	default	
+[00:00:09]: 		K: 	antliontribute	 V: 	default	
+[00:00:09]: 		K: 	autumn	 V: 	default	
+[00:00:09]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:09]: 		K: 	basicresource_regrowth	 V: 	always	
+[00:00:09]: 		K: 	bats_setting	 V: 	default	
+[00:00:09]: 		K: 	bearger	 V: 	default	
+[00:00:09]: 		K: 	beefalo	 V: 	default	
+[00:00:09]: 		K: 	beefaloheat	 V: 	default	
+[00:00:09]: 		K: 	beequeen	 V: 	default	
+[00:00:09]: 		K: 	bees	 V: 	default	
+[00:00:09]: 		K: 	bees_setting	 V: 	default	
+[00:00:09]: 		K: 	berrybush	 V: 	default	
+[00:00:09]: 		K: 	birds	 V: 	default	
+[00:00:09]: 		K: 	boons	 V: 	default	
+[00:00:09]: 		K: 	branching	 V: 	default	
+[00:00:09]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:09]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:09]: 		K: 	butterfly	 V: 	default	
+[00:00:09]: 		K: 	buzzard	 V: 	default	
+[00:00:09]: 		K: 	cactus	 V: 	default	
+[00:00:09]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:09]: 		K: 	carrot	 V: 	default	
+[00:00:09]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:09]: 		K: 	catcoon	 V: 	default	
+[00:00:09]: 		K: 	catcoons	 V: 	default	
+[00:00:09]: 		K: 	chess	 V: 	default	
+[00:00:09]: 		K: 	cookiecutters	 V: 	default	
+[00:00:09]: 		K: 	crabking	 V: 	default	
+[00:00:09]: 		K: 	crow_carnival	 V: 	default	
+[00:00:09]: 		K: 	darkness	 V: 	default	
+[00:00:09]: 		K: 	day	 V: 	default	
+[00:00:09]: 		K: 	daywalker2	 V: 	default	
+[00:00:09]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:09]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	deerclops	 V: 	default	
+[00:00:09]: 		K: 	dragonfly	 V: 	default	
+[00:00:09]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:09]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:09]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:09]: 		K: 	eyeofterror	 V: 	default	
+[00:00:09]: 		K: 	fishschools	 V: 	default	
+[00:00:09]: 		K: 	flint	 V: 	default	
+[00:00:09]: 		K: 	flowers	 V: 	default	
+[00:00:09]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:09]: 		K: 	frograin	 V: 	default	
+[00:00:09]: 		K: 	frogs	 V: 	default	
+[00:00:09]: 		K: 	fruitfly	 V: 	default	
+[00:00:09]: 		K: 	ghostenabled	 V: 	always	
+[00:00:09]: 		K: 	ghostsanitydrain	 V: 	none	
+[00:00:09]: 		K: 	gnarwail	 V: 	default	
+[00:00:09]: 		K: 	goosemoose	 V: 	default	
+[00:00:09]: 		K: 	grass	 V: 	default	
+[00:00:09]: 		K: 	grassgekkos	 V: 	default	
+[00:00:09]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:09]: 		K: 	has_ocean	 V: 	true	
+[00:00:09]: 		K: 	healthpenalty	 V: 	always	
+[00:00:09]: 		K: 	hound_mounds	 V: 	default	
+[00:00:09]: 		K: 	houndmound	 V: 	default	
+[00:00:09]: 		K: 	hounds	 V: 	default	
+[00:00:09]: 		K: 	hunger	 V: 	default	
+[00:00:09]: 		K: 	hunt	 V: 	default	
+[00:00:09]: 		K: 	junkyard	 V: 	default	
+[00:00:09]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:09]: 		K: 	klaus	 V: 	default	
+[00:00:09]: 		K: 	krampus	 V: 	default	
+[00:00:09]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:09]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:09]: 		K: 	liefs	 V: 	default	
+[00:00:09]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:09]: 		K: 	lightning	 V: 	default	
+[00:00:09]: 		K: 	lightninggoat	 V: 	default	
+[00:00:09]: 		K: 	loop	 V: 	default	
+[00:00:09]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:09]: 		K: 	lureplants	 V: 	default	
+[00:00:09]: 		K: 	malbatross	 V: 	default	
+[00:00:09]: 		K: 	marshbush	 V: 	default	
+[00:00:09]: 		K: 	merm	 V: 	default	
+[00:00:09]: 		K: 	merms	 V: 	default	
+[00:00:09]: 		K: 	meteorshowers	 V: 	default	
+[00:00:09]: 		K: 	meteorspawner	 V: 	default	
+[00:00:09]: 		K: 	moles	 V: 	default	
+[00:00:09]: 		K: 	moles_setting	 V: 	default	
+[00:00:09]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:09]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:09]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:09]: 		K: 	moon_carrot	 V: 	default	
+[00:00:09]: 		K: 	moon_fissure	 V: 	default	
+[00:00:09]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:09]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:09]: 		K: 	moon_rock	 V: 	default	
+[00:00:09]: 		K: 	moon_sapling	 V: 	default	
+[00:00:09]: 		K: 	moon_spider	 V: 	default	
+[00:00:09]: 		K: 	moon_spiders	 V: 	default	
+[00:00:09]: 		K: 	moon_starfish	 V: 	default	
+[00:00:09]: 		K: 	moon_tree	 V: 	default	
+[00:00:09]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	mosquitos	 V: 	default	
+[00:00:09]: 		K: 	mushroom	 V: 	default	
+[00:00:09]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:09]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:09]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:09]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:09]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:09]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:09]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:09]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:09]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:09]: 		K: 	otters_setting	 V: 	default	
+[00:00:09]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:09]: 		K: 	palmconetree	 V: 	default	
+[00:00:09]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:09]: 		K: 	penguins	 V: 	default	
+[00:00:09]: 		K: 	penguins_moon	 V: 	default	
+[00:00:09]: 		K: 	perd	 V: 	default	
+[00:00:09]: 		K: 	petrification	 V: 	default	
+[00:00:09]: 		K: 	pigs	 V: 	default	
+[00:00:09]: 		K: 	pigs_setting	 V: 	default	
+[00:00:09]: 		K: 	pirateraids	 V: 	default	
+[00:00:09]: 		K: 	ponds	 V: 	default	
+[00:00:09]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:09]: 		K: 	portalresurection	 V: 	always	
+[00:00:09]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:09]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:09]: 		K: 	rabbits	 V: 	default	
+[00:00:09]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:09]: 		K: 	reeds	 V: 	default	
+[00:00:09]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:09]: 		K: 	regrowth	 V: 	default	
+[00:00:09]: 		K: 	resettime	 V: 	none	
+[00:00:09]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:09]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:09]: 		K: 	roads	 V: 	default	
+[00:00:09]: 		K: 	rock	 V: 	default	
+[00:00:09]: 		K: 	rock_ice	 V: 	default	
+[00:00:09]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:09]: 		K: 	sapling	 V: 	default	
+[00:00:09]: 		K: 	season_start	 V: 	default	
+[00:00:09]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:09]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:09]: 		K: 	sharkboi	 V: 	default	
+[00:00:09]: 		K: 	sharks	 V: 	default	
+[00:00:09]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:09]: 		K: 	spawnprotection	 V: 	default	
+[00:00:09]: 		K: 	specialevent	 V: 	default	
+[00:00:09]: 		K: 	spider_warriors	 V: 	default	
+[00:00:09]: 		K: 	spiderqueen	 V: 	default	
+[00:00:09]: 		K: 	spiders	 V: 	default	
+[00:00:09]: 		K: 	spiders_setting	 V: 	default	
+[00:00:09]: 		K: 	spring	 V: 	default	
+[00:00:09]: 		K: 	squid	 V: 	default	
+[00:00:09]: 		K: 	stageplays	 V: 	default	
+[00:00:09]: 		K: 	start_location	 V: 	default	
+[00:00:09]: 		K: 	summer	 V: 	default	
+[00:00:09]: 		K: 	summerhounds	 V: 	default	
+[00:00:09]: 		K: 	tallbirds	 V: 	default	
+[00:00:09]: 		K: 	task_set	 V: 	default	
+[00:00:09]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:09]: 		K: 	tentacles	 V: 	default	
+[00:00:09]: 		K: 	terrariumchest	 V: 	default	
+[00:00:09]: 		K: 	touchstone	 V: 	default	
+[00:00:09]: 		K: 	trees	 V: 	default	
+[00:00:09]: 		K: 	tumbleweed	 V: 	default	
+[00:00:09]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:09]: 		K: 	walrus	 V: 	default	
+[00:00:09]: 		K: 	walrus_setting	 V: 	default	
+[00:00:09]: 		K: 	wasps	 V: 	default	
+[00:00:09]: 		K: 	weather	 V: 	default	
+[00:00:09]: 		K: 	wildfires	 V: 	default	
+[00:00:09]: 		K: 	winter	 V: 	default	
+[00:00:09]: 		K: 	winterhounds	 V: 	default	
+[00:00:09]: 		K: 	winters_feast	 V: 	default	
+[00:00:09]: 		K: 	wobsters	 V: 	default	
+[00:00:09]: 		K: 	world_size	 V: 	default	
+[00:00:09]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:09]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:09]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:09]: 	K: 	playstyle	 V: 	endless	
+[00:00:09]: 	K: 	random_set_pieces	 V: 	table: 0000000019115F20	
+[00:00:09]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:09]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:09]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:09]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:09]: 		K: 	5	 V: 	Chessy_1	
+[00:00:09]: 		K: 	6	 V: 	Chessy_2	
+[00:00:09]: 		K: 	7	 V: 	Chessy_3	
+[00:00:09]: 		K: 	8	 V: 	Chessy_4	
+[00:00:09]: 		K: 	9	 V: 	Chessy_5	
+[00:00:09]: 		K: 	10	 V: 	Chessy_6	
+[00:00:09]: 		K: 	11	 V: 	Maxwell1	
+[00:00:09]: 		K: 	12	 V: 	Maxwell2	
+[00:00:09]: 		K: 	13	 V: 	Maxwell3	
+[00:00:09]: 		K: 	14	 V: 	Maxwell4	
+[00:00:09]: 		K: 	15	 V: 	Maxwell6	
+[00:00:09]: 		K: 	16	 V: 	Maxwell7	
+[00:00:09]: 		K: 	17	 V: 	Warzone_1	
+[00:00:09]: 		K: 	18	 V: 	Warzone_2	
+[00:00:09]: 		K: 	19	 V: 	Warzone_3	
+[00:00:09]: 	K: 	required_prefabs	 V: 	table: 0000000019116C40	
+[00:00:09]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:09]: 	K: 	required_setpieces	 V: 	table: 0000000019115ED0	
+[00:00:09]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:09]: 		K: 	2	 V: 	Maxwell5	
+[00:00:09]: 	K: 	settings_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:09]: 	K: 	settings_id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	settings_name	 V: 	无尽	
+[00:00:09]: 	K: 	substitutes	 V: 	table: 00000000191166A0	
+[00:00:09]: 	K: 	version	 V: 	4	
+[00:00:09]: 	K: 	worldgen_desc	 V: 	永不结束的饥荒沙盒模式。
+永远可以在绚丽之门复活。	
+[00:00:09]: 	K: 	worldgen_id	 V: 	ENDLESS	
+[00:00:09]: 	K: 	worldgen_name	 V: 	无尽	
+[00:00:09]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:09]: Overwriting savedata with level data file.	
+[00:00:09]: Not applying world gen overrides.	
+[00:00:09]: Collecting garbage...
+[00:00:09]: lua_gc took 0.08 seconds
+[00:00:09]: ~ShardLuaProxy()
+[00:00:09]: ~cEventLeaderboardProxy()
+[00:00:09]: ~ItemServerLuaProxy()
+[00:00:09]: ~InventoryLuaProxy()
+[00:00:09]: ~NetworkLuaProxy()
+[00:00:09]: ~SimLuaProxy()
+[00:00:09]: FilesExistAsyncThread aborted.
+[00:00:09]: ... FilesExistAsyncThread complete
+[00:00:09]: lua_close took 0.09 seconds
+[00:00:09]: ReleaseAll
+[00:00:09]: ReleaseAll Finished
+[00:00:09]: cGame::StartPlaying
+[00:00:09]: AppVersion::GetArchitecture() x64
+[00:00:09]: LOADING LUA
+[00:00:09]: DoLuaFile scripts/main.lua
+[00:00:09]: DoLuaFile loading buffer scripts/main.lua
+[00:00:09]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:11]:   taskgrouplist:	default	联机版	
+[00:00:11]:   taskgrouplist:	classic	经典	
+[00:00:11]:   taskgrouplist:	cave_default	地下	
+[00:00:11]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:11]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:11]: Running main.lua
+	
+[00:00:11]: loaded modindex	
+[00:00:11]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:11]: SUCCESS: Loaded modoverrides.lua	
+[00:00:11]: modoverrides.lua enabling workshop-1207269058	
+[00:00:11]: modoverrides.lua enabling workshop-2512988342	
+[00:00:11]: modoverrides.lua enabling workshop-2510473186	
+[00:00:11]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:11]: modoverrides.lua enabling workshop-2764346098	
+[00:00:11]: modoverrides.lua enabling workshop-661253977	
+[00:00:11]: modoverrides.lua enabling workshop-3044756151	
+[00:00:11]: modoverrides.lua enabling workshop-2287303119	
+[00:00:11]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2512988342	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2510473186	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2764346098	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2287303119	
+[00:00:11]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-3044756151	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-661253977	
+[00:00:11]: Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:11]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2512988342	
+[00:00:11]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:11]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:11]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2287303119	
+[00:00:11]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.5	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:11]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[00:00:11]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[00:00:11]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[00:00:11]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[00:00:11]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[00:00:11]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[00:00:11]: Overriding mod workshop-2512988342's option null with value 0	
+[00:00:11]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:11]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:11]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:11]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:11]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:11]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:11]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:11]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:11]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:11]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:11]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:11]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:11]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:11]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:11]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:11]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:11]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:11]: Overriding mod workshop-661253977's option nillots with value 0	
+[00:00:11]: Overriding mod workshop-661253977's option baodiao with value 1	
+[00:00:11]: Overriding mod workshop-661253977's option amudiao with value true	
+[00:00:11]: Overriding mod workshop-661253977's option zbdiao with value true	
+[00:00:11]: Overriding mod workshop-661253977's option kong with value 0	
+[00:00:11]: Overriding mod workshop-661253977's option rendiao with value 2	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:11]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:11]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:11]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:11]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:11]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:11]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:11]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:11]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:11]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:11]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:11]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:11]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:11]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:11]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:11]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:11]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:11]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:11]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:11]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:11]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:11]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:11]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:11]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:11]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:11]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[00:00:11]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:11]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:11]: Overriding mod workshop-2287303119's option chestR with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option food_style with value 0	
+[00:00:11]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[00:00:11]: Overriding mod workshop-2287303119's option food_order with value 0	
+[00:00:11]: Overriding mod workshop-2287303119's option chestG with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option Show_range with value false	
+[00:00:11]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[00:00:11]: Overriding mod workshop-2287303119's option T_crop with value true	
+[00:00:11]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[00:00:11]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[00:00:11]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[00:00:11]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[00:00:11]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[00:00:11]: Overriding mod workshop-2287303119's option chestB with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[00:00:11]: Overriding mod workshop-2287303119's option lang with value auto	
+[00:00:11]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[00:00:11]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:00:11]: ShowMe version:	0.59.9.5	
+[00:00:11]: show_food_units	-1	-1	-1	
+[00:00:11]: show_uses	-1	-1	-1	
+[00:00:11]: Detected language for ShowMe: 	auto	zh	
+[00:00:11]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:11]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:11]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:11]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:11]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:00:11]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:11]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:11]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:11]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:11]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:11]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:11]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modmain.lua	
+[00:00:11]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:11]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:11]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:12]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:12]: LOADING LUA SUCCESS
+[00:00:12]: Registering Server mod namespace "workshop-1207269058"
+[00:00:12]: Registering Server mod namespace "showmeshint"
+[00:00:12]: Registering Server mod namespace "buffmanager"
+[00:00:12]: Registering Server mod namespace "showme"
+[00:00:12]: PlayerDeaths could not load morgue	
+[00:00:12]: PlayerHistory could not load player_history	
+[00:00:12]: ServerPreferences could not load server_preferences	
+[00:00:12]: ConsoleScreenSettings could not load consolescreen	
+[00:00:12]: bloom_enabled	true	
+[00:00:12]: OnFilesLoaded()	
+[00:00:12]: OnUpdatePurchaseStateComplete	
+[00:00:12]: Loading world: session/7C731798E31976E6/0000000025	
+[00:00:12]: Save file is at version 5.151	
+[00:00:12]: Klump load on boot started.	
+[00:00:12]: Klump files loaded: 	0	
+[00:00:12]: 	Unload FE	
+[00:00:12]: 	Unload FE done	
+[00:00:13]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:00:13]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:00:13]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:00:13]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:13]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-661253977 ( Don't Drop Everything)	Registering prefabs	
+[00:00:13]: Mod: workshop-661253977 ( Don't Drop Everything)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:00:13]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:13]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:14]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:14]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:14]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:14]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:14]: 	LOAD BE	
+[00:00:23]: 	LOAD BE: done	
+[00:00:23]: Begin Session: 7C731798E31976E6
+[00:00:23]: saving to server_temp/server_save	
+[00:00:23]: OVERRIDE: setting	healthpenalty	to	always	
+[00:00:23]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:00:24]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:24]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:24]: Loading 19 new character(s)	
+[00:00:24]: Total 19 character(s) loaded	
+[00:00:25]: Loading Nav Grid	
+[00:00:25]: World generated on build 647923 with save version: 5.151, using seed: 32800110	
+[00:00:25]: setting 	summerlength	15	
+[00:00:25]: setting 	cavemoonphase	quarter	
+[00:00:25]: setting 	iscavefullmoon	false	
+[00:00:25]: setting 	isnightmaredawn	false	
+[00:00:25]: setting 	elapseddaysinseason	19	
+[00:00:25]: setting 	isfullmoon	false	
+[00:00:25]: setting 	moisture	3767.5837402344	
+[00:00:25]: setting 	springlength	20	
+[00:00:25]: setting 	islunarhailing	false	
+[00:00:25]: setting 	isnightmarewild	false	
+[00:00:25]: setting 	nightmaretimeinphase	0	
+[00:00:25]: setting 	precipitationrate	0	
+[00:00:25]: setting 	iswet	false	
+[00:00:25]: setting 	isnewmoon	false	
+[00:00:25]: setting 	israining	false	
+[00:00:25]: setting 	iswinter	false	
+[00:00:25]: setting 	isnightmarewarn	false	
+[00:00:25]: setting 	precipitation	none	
+[00:00:25]: setting 	iscavewaxingmoon	false	
+[00:00:25]: setting 	isacidraining	false	
+[00:00:25]: setting 	moonphase	quarter	
+[00:00:25]: setting 	remainingdaysinseason	1	
+[00:00:25]: setting 	temperature	10.161689223505	
+[00:00:25]: setting 	wetness	0	
+[00:00:25]: setting 	cycles	19	
+[00:00:25]: setting 	moistureceil	4624.2397460938	
+[00:00:25]: setting 	isday	true	
+[00:00:25]: setting 	winterlength	15	
+[00:00:25]: setting 	season	autumn	
+[00:00:25]: setting 	iswaxingmoon	false	
+[00:00:25]: setting 	isalterawake	false	
+[00:00:25]: setting 	isnightmarecalm	false	
+[00:00:25]: setting 	isnight	false	
+[00:00:25]: setting 	isdusk	false	
+[00:00:25]: setting 	isspring	false	
+[00:00:25]: setting 	isautumn	true	
+[00:00:25]: setting 	iscaveday	true	
+[00:00:25]: setting 	lunarhaillevel	0	
+[00:00:25]: setting 	pop	0.80386480788384	
+[00:00:25]: setting 	snowlevel	0	
+[00:00:25]: setting 	issnowcovered	false	
+[00:00:25]: setting 	autumnlength	20	
+[00:00:25]: setting 	phase	day	
+[00:00:25]: setting 	nightmaretime	0	
+[00:00:25]: setting 	issnowing	false	
+[00:00:25]: setting 	iscavedusk	false	
+[00:00:25]: setting 	nightmarephase	none	
+[00:00:25]: setting 	timeinphase	0.19504706973121	
+[00:00:25]: setting 	seasonprogress	0.975	
+[00:00:25]: setting 	iscavenight	false	
+[00:00:25]: setting 	iscavenewmoon	false	
+[00:00:25]: setting 	issummer	false	
+[00:00:25]: setting 	cavephase	day	
+[00:00:25]: setting 	time	0.085333093007406	
+[00:00:25]: OVERRIDE: setting	ghostenabled	to	always	
+[00:00:25]: OVERRIDE: setting	resettime	to	none	
+[00:00:25]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:00:25]: OVERRIDE: setting	portalresurection	to	always	
+[00:00:25]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:00:25]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:00:30]: Reconstructing topology	
+[00:00:30]: 	...Sorting points	
+[00:00:30]: 	...Sorting edges	
+[00:00:30]: 	...Connecting nodes	
+[00:00:30]: 	...Validating connections	
+[00:00:30]: 	...Housekeeping	
+[00:00:30]: 	...Done!	
+[00:00:30]: 1 uploads added to server. From server_temp
+[00:00:30]: About to start a shard with these settings:
+[00:00:30]:   ShardName: [SHDMASTER]
+[00:00:30]:   ShardID: 1
+[00:00:30]:   ShardRole: MASTER
+[00:00:30]:   MasterHost: (null)
+[00:00:30]:   MasterBind: 127.0.0.1
+[00:00:30]:   MasterPort: 10888
+[00:00:30]: [Shard] Starting master server
+[00:00:30]: [Warning] Could not confirm port 10888 is open in the firewall. 
+[00:00:30]: [Shard] Shard server started on port: 10888
+[00:00:30]: [IPC] Signal 'DST_Master_Ready' opened  #0000000000000B9C
+[00:00:30]: [IPC] Sending signal... #0000000000000B9C
+[00:00:30]: Telling Client our new session identifier: 7C731798E31976E6
+[00:00:30]: Check for write access: TRUE
+[00:00:30]: Check for read access: TRUE
+[00:00:30]: Available disk space for save files: 34443 MB
+[00:00:30]: ModIndex: Load sequence finished successfully.	
+[00:00:30]: Reset() returning
+[00:00:31]: Validating portal[10] <-> 620889841[10] (inactive)	
+[00:00:31]: Validating portal[7] <-> 620889841[7] (inactive)	
+[00:00:31]: Validating portal[1] <-> 620889841[1] (inactive)	
+[00:00:31]: Validating portal[3] <-> 620889841[3] (inactive)	
+[00:00:31]: Validating portal[4] <-> 620889841[4] (inactive)	
+[00:00:31]: Validating portal[5] <-> 620889841[5] (inactive)	
+[00:00:31]: Validating portal[8] <-> 620889841[8] (inactive)	
+[00:00:31]: Validating portal[2] <-> 620889841[2] (inactive)	
+[00:00:31]: Validating portal[6] <-> 620889841[6] (inactive)	
+[00:00:31]: Validating portal[9] <-> 620889841[9] (inactive)	
+[00:00:31]: Server registered via geo DNS in ap-southeast-1
+[00:00:31]: Sim paused
+[00:00:31]: [Shard] Secondary shard Caves(620889841) connected: [LAN] 127.0.0.1
+[00:00:32]: [Shard] Secondary Caves(620889841) ready!
+[00:00:32]: World 620889841 is now connected	
+[00:00:32]: [SyncWorldSettings] Sending master world option ghostsanitydrain = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option resettime = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option portalresurection = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option basicresource_regrowth = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[00:00:32]: Validating portal[10] <-> 620889841[10] (disabled)	
+[00:00:32]: Validating portal[7] <-> 620889841[7] (disabled)	
+[00:00:32]: Validating portal[1] <-> 620889841[1] (active)	
+[00:00:32]: Validating portal[3] <-> 620889841[3] (active)	
+[00:00:32]: Validating portal[4] <-> 620889841[4] (active)	
+[00:00:32]: Validating portal[5] <-> 620889841[5] (disabled)	
+[00:00:32]: Validating portal[8] <-> 620889841[8] (disabled)	
+[00:00:32]: Validating portal[2] <-> 620889841[2] (disabled)	
+[00:00:32]: Validating portal[6] <-> 620889841[6] (disabled)	
+[00:00:32]: Validating portal[9] <-> 620889841[9] (disabled)	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option resettime = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option portalresurection = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = always to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[00:00:32]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[00:00:34]: New incoming connection 127.0.0.1|57908 <4976301395677862789>
+[00:00:34]: Client connected from [LAN] 127.0.0.1|57908 <4976301395677862789>
+[00:00:34]: ValidateGameSessionToken GUID<4976301395677862789>
+[00:00:34]: Client authenticated: (KU_66iaM7Lu) jmw
+[00:00:34]: [Steam] Authenticated host '76561199182181803'
+[00:00:35]: There is no active event to validate against.
+[00:00:35]: [Shard] Read save location file for (KU_66iaM7Lu)
+[00:01:00]: Resuming user: session/7C731798E31976E6/A7GODCI5GTBO/0000000025
+[00:01:00]: Spawning player at: [Load] (180.22, 0.00, -47.99)	
+[00:01:00]: Sim unpaused
+[00:02:18]: KU_66iaM7Lu	running text command:	dance	true	
+[00:03:45]: Server Autopaused	
+[00:03:46]: Server Unpaused	
+[00:04:34]: Server Autopaused	
+[00:04:36]: Server Unpaused	
+[00:05:38]: Server Autopaused	
+[00:05:38]: Server Unpaused	
+[00:06:03]: Server Autopaused	
+[00:06:04]: Server Unpaused	
+[00:06:55]: Server Autopaused	
+[00:06:56]: Server Unpaused	
+[00:07:04]: Server Autopaused	
+[00:07:05]: Server Unpaused	
+[00:07:20]: KU_66iaM7Lu	running text command:	dance	true	
+[00:07:48]: KU_66iaM7Lu	running text command:	dance	true	
+[00:08:26]: Available disk space for save files: 34430 MB
+[00:08:26]: Serializing user: session/7C731798E31976E6/A7GODCI5GTBO/0000000026
+[00:08:26]: Missing reference:	101415 - beef_bell	->	101417	101417 - beefalo	
+[00:08:27]: Serializing world: session/7C731798E31976E6/0000000026
+[00:09:01]: Server Autopaused	
+[00:09:01]: Server Unpaused	
+[00:09:19]: Server Autopaused	
+[00:09:27]: Server Unpaused	
+[00:09:54]: Server Autopaused	
+[00:09:59]: Server Unpaused	
+[00:10:16]: Server Autopaused	
+[00:10:17]: Server Unpaused	
+[00:10:20]: Server Autopaused	
+[00:10:21]: Server Unpaused	
+[00:10:29]: Server Autopaused	
+[00:10:29]: Server Unpaused	
+[00:10:44]: Server Autopaused	
+[00:10:51]: Server Unpaused	
+[00:16:51]: Available disk space for save files: 34404 MB
+[00:16:51]: Serializing user: session/7C731798E31976E6/A7GODCI5GTBO/0000000027
+[00:16:51]: Missing reference:	101415 - beef_bell	->	101417	101417 - beefalo	
+[00:16:51]: Serializing world: session/7C731798E31976E6/0000000027
+[00:17:04]: KU_66iaM7Lu	running text command:	dance	true	
+[00:17:09]: Server Autopaused	
+[00:17:19]: Server Unpaused	
+[00:17:28]: Server Autopaused	
+[00:17:29]: Server Unpaused	
+[00:17:30]: [Steam] SendUserDisconnect for '76561199182181803'
+[00:17:30]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[00:17:30]: [IPC] Received shutdown signal.
+[00:17:30]: Available disk space for save files: 34400 MB
+[00:17:31]: Serializing user: session/7C731798E31976E6/A7GODCI5GTBO/0000000028
+[00:17:31]: Missing reference:	101415 - beef_bell	->	101417	101417 - beefalo	
+[00:17:31]: Serializing world: session/7C731798E31976E6/0000000028
+[00:17:31]: Truncating to snapshot #28...
+[00:17:31]:  - session/7C731798E31976E6/0000000020
+[00:17:31]:  - session/7C731798E31976E6/0000000021
+[00:17:31]:  - session/7C731798E31976E6/0000000022
+[00:17:31]:  - session/7C731798E31976E6/A7GODCI5GTBO/0000000022
+[00:17:31]:  - session/7C731798E31976E6/A7GODCI5GTBO/0000000021
+[00:17:31]:  - session/7C731798E31976E6/A7GODCI5GTBO/0000000020
+[00:17:31]:    6 file(s) removed
+[00:17:31]: Removing server from lobby
+[00:17:31]: [Shard] Stopping shard mode
+[00:17:31]: [Steam] SendUserDisconnect for ''
+[00:17:31]: Collecting garbage...
+[00:17:31]: lua_gc took 0.31 seconds
+[00:17:31]: ~ShardLuaProxy()
+[00:17:31]: ~cEventLeaderboardProxy()
+[00:17:31]: ~ItemServerLuaProxy()
+[00:17:31]: ~InventoryLuaProxy()
+[00:17:31]: ~NetworkLuaProxy()
+[00:17:31]: ~SimLuaProxy()
+[00:17:31]: Cancelling LuaQueryCallback handle [14]
+[00:17:32]: lua_close took 0.40 seconds
+[00:17:32]: CurlRequestManager::ClientThread::Main() complete
+[00:17:32]: HttpClient2 discarded 0 callbacks.
+[00:17:32]: Shutting down

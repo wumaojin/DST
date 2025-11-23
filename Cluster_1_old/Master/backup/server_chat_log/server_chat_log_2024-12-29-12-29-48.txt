@@ -1,0 +1,17 @@
+[00:00:55]: [Join Announcement] 吴茂进
+[00:01:18]: [Roll Announcement] (KU_66iaM7Lu) 吴茂进 95 (1-100)
+[00:03:12]: [Join Announcement] 巴巴爸222
+[00:46:26]: [Death Announcement] 吴茂进 死于： 中暑。他变成了可怕的鬼魂！
+[00:47:01]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:11:29]: [Skin Announcement] 巴巴爸222 mysterybox_ice_4
+[01:46:23]: [Death Announcement] 吴茂进 死于： 兔人。他变成了可怕的鬼魂！
+[01:49:34]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[02:25:12]: [Death Announcement] 吴茂进 死于： 暴戾兔王。他变成了可怕的鬼魂！
+[02:27:36]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[02:29:07]: [Death Announcement] 吴茂进 死于： 青年座狼。他变成了可怕的鬼魂！
+[02:29:53]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[02:32:57]: [Skin Announcement] 巴巴爸222 legs_webber_lunar
+[03:38:35]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[03:42:09]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[03:42:31]: [Leave Announcement] 巴巴爸222
+[03:46:19]: [Leave Announcement] 吴茂进

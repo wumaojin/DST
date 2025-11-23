@@ -1,0 +1,7 @@
+[00:04:22]: [Join Announcement] 巴巴爸222
+[00:04:54]: [Join Announcement] jmw
+[00:43:13]: [Death Announcement] jmw 死于： 远古织影者。他变成了可怕的鬼魂！
+[00:43:27]: [Death Announcement] 巴巴爸222 死于： 远古织影者。他变成了可怕的鬼魂！
+[00:43:33]: [Vote Announcement] rollback passed
+[00:45:12]: [Vote Announcement] rollback passed
+[00:46:44]: [Vote Announcement] rollback passed

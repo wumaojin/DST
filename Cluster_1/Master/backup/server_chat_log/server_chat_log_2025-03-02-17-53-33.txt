@@ -1,0 +1,9 @@
+[00:02:11]: [Join Announcement] jmw
+[00:02:33]: [Join Announcement] 巴巴爸222
+[00:03:01]: [Vote Announcement] rollback passed
+[00:03:48]: [Vote Announcement] rollback passed
+[00:05:40]: [Resurrect Announcement] 巴巴爸222 复活自： 天体传送门.
+[01:17:03]: [Leave Announcement] 巴巴爸222
+[01:18:01]: [Join Announcement] 巴巴爸222
+[01:57:33]: [Leave Announcement] jmw
+[02:00:02]: [Leave Announcement] 巴巴爸222

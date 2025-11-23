@@ -1,0 +1,17 @@
+[00:01:17]: [Join Announcement] 吴茂进
+[00:03:23]: [Join Announcement] 巴巴爸222
+[00:54:33]: [Death Announcement] 巴巴爸222 死于： 触手。他变成了可怕的鬼魂！
+[00:54:40]: [Resurrect Announcement] 巴巴爸222 复活自： 重生护符.
+[00:54:46]: [Death Announcement] 巴巴爸222 死于： 触手。他变成了可怕的鬼魂！
+[00:57:20]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[00:58:57]: [Death Announcement] 吴茂进 死于： 皮弗娄牛。他变成了可怕的鬼魂！
+[00:59:04]: [Resurrect Announcement] 吴茂进 复活自： 重生护符.
+[01:05:08]: [Skin Announcement] 巴巴爸222 legs_wortox_masquerade
+[02:28:48]: [Death Announcement] 吴茂进 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[02:30:39]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[02:33:39]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[02:35:28]: [Resurrect Announcement] 巴巴爸222 复活自： 试金石.
+[03:23:07]: [Death Announcement] 吴茂进 死于： 梦魇尖喙。他变成了可怕的鬼魂！
+[03:25:56]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[03:28:43]: [Leave Announcement] 吴茂进
+[03:28:44]: [Leave Announcement] 巴巴爸222

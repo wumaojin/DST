@@ -1,0 +1,5 @@
+[00:01:13]: [Join Announcement] jmw
+[00:02:39]: [Death Announcement] jmw 死于： 月岩企鸥。他变成了可怕的鬼魂！
+[00:06:02]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[00:57:47]: [Skin Announcement] jmw body_wendy_survivorp
+[01:21:05]: [Leave Announcement] jmw

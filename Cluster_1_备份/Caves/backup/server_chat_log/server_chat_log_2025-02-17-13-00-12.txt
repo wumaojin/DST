@@ -1,0 +1,68 @@
+[00:04:22]: [Join Announcement] jmw
+[00:06:19]: [Leave Announcement] jmw
+[00:48:58]: [Join Announcement] 巴巴爸222
+[00:53:06]: [Join Announcement] jmw
+[01:14:25]: [Leave Announcement] jmw
+[01:15:19]: [Join Announcement] jmw
+[01:28:00]: [Leave Announcement] jmw
+[01:32:30]: [Join Announcement] jmw
+[02:11:26]: [Skin Announcement] 巴巴爸222 hand_winona_ice
+[02:11:47]: [Skin Announcement] jmw body_tshirt_orange_pumpkin
+[02:48:07]: [Announcement] 本房间将于 5 秒后清理！
+[02:48:11]: [Announcement] 本房间将于 5 秒后清理！
+[02:48:12]: [Announcement] 清理中...
+[02:48:12]: [Announcement] 清理了   蜘蛛(spider)   13   3   10
+[02:48:12]: [Announcement] 清理了   鹤嘴锄(pickaxe)   6   3   3
+[02:48:12]: [Announcement] 清理了   兔绒(manrabbit_tail)   21   1   20
+[02:48:12]: [Announcement] 清理了   鸟粪(guano)   30   29   1
+[02:48:12]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   27   25   2
+[02:48:12]: [Announcement] 清理了   骷髅(skeleton_player)   23   3   20
+[02:48:12]: [Announcement] 清理了   李子布丁(winter_food6)   8   6   2
+[02:48:12]: [Announcement] 清理了   小姜饼(winter_food1)   8   6   2
+[02:48:12]: [Announcement] 清理了   锤子(hammer)   4   1   3
+[02:48:12]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   17   15   2
+[02:48:12]: [Announcement] 清理了   石头(rocks)   99   49   50
+[02:48:12]: [Announcement] 清理了   拐杖糖(winter_food3)   7   5   2
+[02:48:12]: [Announcement] 清理了   MISSING NAME(flies)   44   34   10
+[02:48:12]: [Announcement] 清理了   燧石(flint)   90   40   50
+[02:48:12]: [Announcement] 清理了   蜘蛛丝(silk)   25   15   10
+[02:48:12]: [Announcement] 清理了   蜘蛛腺(spidergland)   28   18   10
+[02:48:12]: [Announcement] 清理了   腐烂物(spoiled_food)   21   19   2
+[02:48:12]: [Announcement] 清理了   多枝树(twiggytree)   166   16   150
+[02:48:12]: [Announcement] 清理了   美味的蛋酒(winter_food9)   5   3   2
+[02:48:12]: [Announcement] 清理了   热可可(winter_food8)   6   4   2
+[02:48:12]: [Announcement] 清理了   苹果酒(winter_food7)   8   6   2
+[02:48:12]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   12   10   2
+[02:48:12]: [Announcement] 清理了   糖曲奇饼(winter_food2)   11   9   2
+[02:48:12]: [Announcement] 清理了   石虾(rocky)   22   2   20
+[02:48:12]: [Announcement] 清理了   硝石(nitre)   56   6   50
+[02:48:12]: [Announcement] 清理了   粪肥(poop)   29   24   5
+[02:48:12]: [Announcement] 清理了   烂电线(trinket_6)   3   1   2
+[02:48:16]: [Announcement] 清理中...
+[02:48:16]: [Announcement] 清理了   蜘蛛巢(spiderden)   41   1   40
+[02:48:16]: [Announcement] 清理了   石化树(rock_petrified_tree)   292   142   150
+[02:48:16]: [Announcement] 清理了   鸟粪(guano)   12   11   1
+[02:48:16]: [Announcement] 清理了   骷髅(skeleton_player)   21   1   20
+[02:48:16]: [Announcement] 清理了   李子布丁(winter_food6)   3   1   2
+[02:48:16]: [Announcement] 清理了   蜜蜂(bee)   95   85   10
+[02:48:16]: [Announcement] 清理了   黑色羽毛(feather_crow)   3   1   2
+[02:48:16]: [Announcement] 清理了   拐杖糖(winter_food3)   4   2   2
+[02:48:16]: [Announcement] 清理了   MISSING NAME(flies)   31   21   10
+[02:48:16]: [Announcement] 清理了   皮弗娄牛(beefalo)   74   24   50
+[02:48:16]: [Announcement] 清理了   燧石(flint)   75   25   50
+[02:48:16]: [Announcement] 清理了   蜘蛛丝(silk)   11   1   10
+[02:48:16]: [Announcement] 清理了   青蛙(frog)   29   9   20
+[02:48:16]: [Announcement] 清理了   种子(seeds)   31   28   3
+[02:48:16]: [Announcement] 清理了   蜘蛛腺(spidergland)   12   2   10
+[02:48:16]: [Announcement] 清理了   腐烂物(spoiled_food)   8   6   2
+[02:48:16]: [Announcement] 清理了   多枝树(twiggytree)   747   597   150
+[02:48:16]: [Announcement] 清理了   树枝(twigs)   301   251   50
+[02:48:16]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   11   1   10
+[02:48:16]: [Announcement] 清理了   苹果酒(winter_food7)   3   1   2
+[02:48:16]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   4   2   2
+[02:48:16]: [Announcement] 清理了   糖曲奇饼(winter_food2)   4   2   2
+[02:48:16]: [Announcement] 清理了   粪肥(poop)   25   20   5
+[02:48:16]: [Announcement] 清理了   MISSING NAME(burntground)   19   14   5
+[02:48:16]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   324   174   150
+[03:04:42]: [Leave Announcement] jmw
+[03:08:00]: [Leave Announcement] 巴巴爸222

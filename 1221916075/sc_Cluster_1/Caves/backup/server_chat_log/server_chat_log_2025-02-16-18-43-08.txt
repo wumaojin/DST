@@ -1,0 +1,138 @@
+[01:28:34]: [Join Announcement] 巴巴爸222
+[01:29:15]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:36:01]: [Death Announcement] 巴巴爸222 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[01:36:16]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:43:22]: [Death Announcement] 巴巴爸222 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[01:43:58]: [Leave Announcement] 巴巴爸222
+[01:45:57]: [Join Announcement] 巴巴爸222
+[01:48:39]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:49:27]: [Death Announcement] 巴巴爸222 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[01:49:36]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:50:06]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:50:16]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:50:34]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:50:44]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:51:01]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:51:11]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:51:30]: [Death Announcement] 巴巴爸222 死于： 蜘蛛战士。他变成了可怕的鬼魂！
+[01:51:40]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:51:57]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:52:08]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:52:28]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
+[01:52:39]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:53:40]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:53:55]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:54:06]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:54:09]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:54:19]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:54:23]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:54:35]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:54:38]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:54:50]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[01:54:53]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:57:31]: [Skin Announcement] 巴巴爸222 legs_warly_yule
+[01:58:40]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[01:58:45]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:58:52]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[01:58:57]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:59:06]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[01:59:11]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[01:59:34]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[01:59:51]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:01:44]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:02:01]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:02:12]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:02:16]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:02:26]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:02:29]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:02:40]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:02:48]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:02:59]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:03:15]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:09:28]: [Death Announcement] 巴巴爸222 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
+[02:09:35]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:09:45]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:09:48]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:09:59]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:10:08]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:10:20]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:10:23]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:10:34]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:10:54]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[02:22:00]: [Join Announcement] 吴茂进
+[02:24:37]: [Death Announcement] 巴巴爸222 死于： 梦魇疯猪。他变成了可怕的鬼魂！
+[02:25:15]: [Vote Announcement] rollback passed
+[02:25:19]: [Death Announcement] 吴茂进 死于： 黑暗。他变成了可怕的鬼魂！
+[02:33:24]: [Vote Announcement] rollback passed
+[02:36:21]: [Death Announcement] 巴巴爸222 死于： 梦魇疯猪。他变成了可怕的鬼魂！
+[02:36:26]: [Vote Announcement] rollback passed
+[03:35:19]: [Skin Announcement] 巴巴爸222 webber_beard_ice
+[04:11:18]: [Death Announcement] 巴巴爸222 死于： 损坏的发条主教。他变成了可怕的鬼魂！
+[04:19:17]: [Death Announcement] 吴茂进 死于： 穴居悬蛛。他变成了可怕的鬼魂！
+[04:20:06]: [Leave Announcement] 吴茂进
+[04:20:57]: [Resurrect Announcement] 巴巴爸222 复活自： 绚丽之门.
+[04:36:52]: [Announcement] 本房间将于 5 秒后清理！
+[04:36:57]: [Announcement] 清理中...
+[04:36:57]: [Announcement] 清理了   蜘蛛巢(spiderden)   41   1   40
+[04:36:57]: [Announcement] 清理了   石化树(rock_petrified_tree)   153   3   150
+[04:36:57]: [Announcement] 清理了   鸟粪(guano)   6   5   1
+[04:36:57]: [Announcement] 清理了   小姜饼(winter_food1)   3   1   2
+[04:36:57]: [Announcement] 清理了   蜜蜂(bee)   64   54   10
+[04:36:57]: [Announcement] 清理了   黑色羽毛(feather_crow)   3   1   2
+[04:36:57]: [Announcement] 清理了   MISSING NAME(flies)   27   17   10
+[04:36:57]: [Announcement] 清理了   燧石(flint)   74   24   50
+[04:36:57]: [Announcement] 清理了   腐烂鸟蛋(rottenegg)   3   1   2
+[04:36:57]: [Announcement] 清理了   种子(seeds)   8   5   3
+[04:36:57]: [Announcement] 清理了   多枝树(twiggytree)   569   419   150
+[04:36:57]: [Announcement] 清理了   树枝(twigs)   68   18   50
+[04:36:57]: [Announcement] 清理了   热可可(winter_food8)   3   1   2
+[04:36:57]: [Announcement] 清理了   格罗姆的黏液(glommerfuel)   12   2   10
+[04:36:57]: [Announcement] 清理了   糖曲奇饼(winter_food2)   3   1   2
+[04:36:57]: [Announcement] 清理了   粪肥(poop)   19   14   5
+[04:36:57]: [Announcement] 清理了   MISSING NAME(burntground)   136   131   5
+[04:36:57]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   215   65   150
+[04:37:03]: [Announcement] 本房间将于 5 秒后清理！
+[04:37:08]: [Announcement] 清理中...
+[04:37:08]: [Announcement] 清理了   蜘蛛(spider)   15   5   10
+[04:37:08]: [Announcement] 清理了   鹤嘴锄(pickaxe)   4   1   3
+[04:37:08]: [Announcement] 清理了   兔绒(manrabbit_tail)   21   1   20
+[04:37:08]: [Announcement] 清理了   鸟粪(guano)   29   28   1
+[04:37:08]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   20   18   2
+[04:37:08]: [Announcement] 清理了   骷髅(skeleton_player)   23   3   20
+[04:37:08]: [Announcement] 清理了   李子布丁(winter_food6)   7   5   2
+[04:37:08]: [Announcement] 清理了   小姜饼(winter_food1)   7   5   2
+[04:37:08]: [Announcement] 清理了   锤子(hammer)   4   1   3
+[04:37:08]: [Announcement] 清理了   永远的水果蛋糕(winter_food4)   11   9   2
+[04:37:08]: [Announcement] 清理了   石头(rocks)   82   32   50
+[04:37:08]: [Announcement] 清理了   拐杖糖(winter_food3)   8   6   2
+[04:37:08]: [Announcement] 清理了   MISSING NAME(flies)   34   24   10
+[04:37:08]: [Announcement] 清理了   燧石(flint)   81   31   50
+[04:37:08]: [Announcement] 清理了   蜘蛛丝(silk)   24   14   10
+[04:37:08]: [Announcement] 清理了   蜘蛛腺(spidergland)   24   14   10
+[04:37:08]: [Announcement] 清理了   腐烂物(spoiled_food)   7   5   2
+[04:37:08]: [Announcement] 清理了   多枝树(twiggytree)   159   9   150
+[04:37:08]: [Announcement] 清理了   美味的蛋酒(winter_food9)   7   5   2
+[04:37:08]: [Announcement] 清理了   热可可(winter_food8)   7   5   2
+[04:37:08]: [Announcement] 清理了   苹果酒(winter_food7)   9   7   2
+[04:37:08]: [Announcement] 清理了   巧克力原木蛋糕(winter_food5)   11   9   2
+[04:37:08]: [Announcement] 清理了   糖曲奇饼(winter_food2)   12   10   2
+[04:37:08]: [Announcement] 清理了   蛞蝓龟(slurtle)   6   1   5
+[04:37:08]: [Announcement] 清理了   石虾(rocky)   22   2   20
+[04:37:08]: [Announcement] 清理了   硝石(nitre)   53   3   50
+[04:37:08]: [Announcement] 清理了   粪肥(poop)   11   6   5
+[04:37:08]: [Announcement] 清理了   烂电线(trinket_6)   3   1   2
+[04:42:51]: [Leave Announcement] 巴巴爸222
+[05:42:59]: [Join Announcement] 吴茂进
+[05:43:14]: [Vote Announcement] rollback passed
+[05:44:04]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[05:45:04]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[05:55:04]: [Vote Announcement] rollback passed
+[06:02:02]: [Leave Announcement] 巴巴爸222
+[06:04:27]: [Join Announcement] 巴巴爸222
+[06:07:05]: [Death Announcement] 吴茂进 死于： 触手。他变成了可怕的鬼魂！
+[06:07:26]: [Resurrect Announcement] 吴茂进 复活自： 天体传送门.
+[06:27:34]: [Skin Announcement] 巴巴爸222 mysterybox_ice_4
+[06:46:06]: [Leave Announcement] 吴茂进
+[07:19:01]: [Join Announcement] 吴茂进
+[07:37:28]: [Leave Announcement] 吴茂进
+[07:55:51]: [Leave Announcement] 巴巴爸222

@@ -1,0 +1,7 @@
+KLEI     1 return {
+  btnotherdir={  },
+  deathrollback={
+    KU_66iaM7Lu={ cycles=13, deathtimes=4, time_of_day=235.45481109619 },
+    KU_LI3oFQ30={ cycles=13, deathtimes=3, time_of_day=201.62186908722 } 
+  } 
+}

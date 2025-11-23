@@ -1,0 +1,9 @@
+[00:03:45]: [Join Announcement] jmw
+[00:57:53]: [Skin Announcement] jmw body_polo_pink_hibiscus
+[01:24:04]: [Death Announcement] jmw 死于： 毒。他变成了可怕的鬼魂！
+[01:24:25]: [Vote Announcement] rollback passed
+[01:39:07]: [Death Announcement] jmw 死于： 毒。他变成了可怕的鬼魂！
+[01:39:11]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:01:04]: [Death Announcement] jmw 死于： 鳄狗。他变成了可怕的鬼魂！
+[02:01:20]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[02:03:16]: [Leave Announcement] jmw

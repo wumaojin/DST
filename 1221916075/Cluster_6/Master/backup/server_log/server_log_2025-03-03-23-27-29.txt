@@ -1,0 +1,2437 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 51%
+	Available Physical Memory: 7897m/16235m
+	Available Page File: 4238m/19340m
+	Available Virtual Memory: 134213477m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 226k
+	Quota Page Pool Usage: 222k
+	Quota Peak Non Paged Pool Usage:15k
+	Quota Non Paged Pool Usage: 14k
+	Page File Usage: 5m
+	Peak Page File Usage: 5m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/1221916075/Cluster_6/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 657420
+[00:00:00]: Current time: Mon Mar 03 22:02:11 2025
+
+[00:00:00]: Don't Starve Together: 657420 WIN32
+[00:00:00]: Build Date: 3122
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -monitor_parent_process 15248 -persistent_storage_root APP:Klei/ -conf_dir DoNotStarveTogether -cluster Cluster_6 -ownernetid 76561199182181803 -ownerdir 1221916075 -clouddir 1221916075 -backup_log_count 25 -backup_log_period 0 -ugc_directory D:\\Steam\\steamapps\\workshop -shard Master -secondary_log_prefix master -sigprefix DST_Master -token ************************************************************************************ 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (24560)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:2.54
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_dedicated_server_nullrenderer_x64.exe is enabled in the firewall.
+[00:00:00]: WindowsFirewall - Application already authorized
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:00]: THREAD - started 'StreamInput' (23680)
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:00]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26120
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               165
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: Renderer initialize: Okay
+[00:00:01]: AnimManager initialize: Okay
+[00:00:01]: Buffers initialize: Okay
+[00:00:01]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:01]: GameSpecific initialize: Okay
+[00:00:01]: cGame::StartPlaying
+[00:00:01]: AppVersion::GetArchitecture() x64
+[00:00:01]: LOADING LUA
+[00:00:01]: DoLuaFile scripts/main.lua
+[00:00:01]: DoLuaFile loading buffer scripts/main.lua
+[00:00:01]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:03]:   taskgrouplist:	default	联机版	
+[00:00:03]:   taskgrouplist:	classic	经典	
+[00:00:03]:   taskgrouplist:	cave_default	地下	
+[00:00:03]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:03]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:03]: Running main.lua
+	
+[00:00:03]: loaded modindex	
+[00:00:03]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:04]: [Workshop] Item query page 0, size: 7, total size: 7
+[00:00:04]: [Workshop] Item query queued IDs: 2287303119 1207269058 2510473186 2512988342 2764346098 3044756151 661253977
+[00:00:04]: [Workshop] Item query sent
+[00:00:04]: [Workshop] ItemQuery got this many results: 7, matching: 7
+[00:00:04]: [Workshop] ModQuery got 7 results
+[00:00:04]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:04]: [Workshop] ModQuery already have IDs: {0.59.9.6,2287303119} {2.16,1207269058} {2.3.12,2510473186} {1.1.0,2512988342} {1.4.1,2764346098} {1.17,3044756151} {11:15 2020-08-10,661253977}
+[00:00:04]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:04]: [Workshop] ItemQuery finished downloading everything
+[00:00:04]: SUCCESS: Loaded modoverrides.lua	
+[00:00:04]: modoverrides.lua enabling workshop-1207269058	
+[00:00:04]: modoverrides.lua enabling workshop-2510473186	
+[00:00:04]: modoverrides.lua enabling workshop-2764346098	
+[00:00:04]: modoverrides.lua enabling workshop-661253977	
+[00:00:04]: modoverrides.lua enabling workshop-3044756151	
+[00:00:04]: modoverrides.lua enabling workshop-2886753796	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2510473186	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2764346098	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2886753796	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-3044756151	
+[00:00:04]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-661253977_CLIENT	
+[00:00:04]: Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:00:04]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2764346098_CLIENT	
+[00:00:04]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-2886753796_CLIENT	
+[00:00:04]: Loading mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界) Version:2.8.11.31	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:00:04]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:04]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:00:04]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:04]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:04]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:04]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:04]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:04]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:04]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:04]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:04]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:04]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:04]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:04]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:04]: Overriding mod workshop-661253977's option nillots with value 0	
+[00:00:04]: Overriding mod workshop-661253977's option baodiao with value 1	
+[00:00:04]: Overriding mod workshop-661253977's option amudiao with value true	
+[00:00:04]: Overriding mod workshop-661253977's option zbdiao with value true	
+[00:00:04]: Overriding mod workshop-661253977's option kong with value 0	
+[00:00:04]: Overriding mod workshop-661253977's option rendiao with value 2	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:04]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:04]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:04]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:04]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:04]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:04]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:04]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:04]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:04]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:04]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:04]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:04]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:04]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:04]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:04]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:04]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:04]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:04]: applying configuration_options from modoverrides.lua to mod workshop-2886753796	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Woodie Strong Stomach Monster Meat with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wilson Skill Unlock with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_attackrange with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Harder Prototyper Recipe with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option sandstorm with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wonkey Attack Steal item with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option random_seasons with value -3	
+[00:00:04]: Overriding mod workshop-2886753796's option worldgen with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Food Memory Only Sanity with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option walrus with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option food_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Use Dock kit in Cave with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox Eat Food Normal with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Eyebrella Swell Shade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_range with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Abigail Level Protect with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Animals with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_damagetake with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option rocks_change with value 2	
+[00:00:04]: Overriding mod workshop-2886753796's option Haunt Telltale Heart To Revive with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter Ride Better with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option norunattack with value 0	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Use Perishable Weapon with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boat use shadowheart upgrade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Moongleam Weapon with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option sleepingbag with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_damage with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option antlion with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wendy with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wurt Eat Food Lead Wild Merm with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Weed Product Can Plant with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Regrow Farm Plant with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Winona Rotating Weapon Perpetual Attack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option enter gift 2 with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_damagetake2 with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Harder Prototyper Level with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Willow Fire Weapon Attack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option gestalt with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option combat with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Eat Petals Get Dark Petals with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Right Self Horticulture Abridged with value 120	
+[00:00:04]: Overriding mod workshop-2886753796's option Hat Trick with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option shadowbeak with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option Wolfgang Pause Drain When Satiated with value 100	
+[00:00:04]: Overriding mod workshop-2886753796's option Construction Amulet Repair Equip with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Food Collect with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option weather_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Resurrect Self with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Thurible Has Light with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Enlightened Crown Benefit From Spore with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option soul_wild with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option beefalo with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Rude Interlude Provide Battle Helm with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Ageless Watch Help Temperature with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option player tags limit with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option pvp_force with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option shengwuqishilu with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option moonrockidol with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_attackspeed with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Alchemy Engine Redeem Gold Nugget with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter Throw Slingshot First Attack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option haitang_curse_2 with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shieldofterror Eat Owner with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option nosrctarget with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter No Damage Lose Sanity with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option All Right Dodge with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Turf-Raiser Helm Plant Tree Cone with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_attackanim with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Items collect with value -3	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Eat Seeds Debuff with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Disable Outdate Tip with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_attackanim with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Epic Shadow Far Range with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option mannequin swap follower with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option supermonster with value 0.075	
+[00:00:04]: Overriding mod workshop-2886753796's option Woodie Full Moon Not Become with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wurt Eat Food Loyalty Follower with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Winona Hammer Drop All Loot with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_maxdamagetake with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Pipspook Give Random Ghostly Elixir with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option role_sanity with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option oceanfish_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Container Sort with value -3	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_damagetake with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_speed with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option extra_change with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter Hide Woby with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option atriumstalker with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Eat Food Double Health Sanity with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter Has Other Pet with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Right Self Backtrek with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option moonlight with value -4	
+[00:00:04]: Overriding mod workshop-2886753796's option dragonfly with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Reskin Tool Upgrade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Deck Illuminator Equip Head with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option player_tomb with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wilson Skill Points with value -6	
+[00:00:04]: Overriding mod workshop-2886753796's option Grass Gekko Regrow Grass with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Walter Right Dodge Longer with value 2	
+[00:00:04]: Overriding mod workshop-2886753796's option willow with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_attackspeed with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_notenemyregen with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Unlock Dark Sword/Armor with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox damage upgrade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Equip Balloon Summon Tornado with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wendy Share Light From Abigail with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Thorns Generate Spiny Bindweed with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_maxdamagetake with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option container_live with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Protect Creatures with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option dragonfly furnace stewer with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Glass Cutter Leap Attack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Webber Right Self Overcoming Arachnophobia with value 15	
+[00:00:04]: Overriding mod workshop-2886753796's option shadowthrall with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option New Hambat 2 with value 10	
+[00:00:04]: Overriding mod workshop-2886753796's option bearger with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wilson Right Dodge with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option Wolfgang Eat Food For Mightiness with value 0.35	
+[00:00:04]: Overriding mod workshop-2886753796's option Willow Attack Dry/Burning Enemy with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option role_battle with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Tackle Receptacle Use Fish Redeem with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Wigfrid Ride Right Dodge with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option right Lunge need ctrl with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_damagetake2 with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Manipulator Break Down Objects with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option rain_change with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option Wolfgang break Powerup/down with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option beef_bell use minotaurhorn upgrade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Terra Firma Tamper Redeem Desert Stone with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Webber Uprade SpiderDen SpiderQueen with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Start With Wonkey Disable Transform with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wilson 1 Science Bonus with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option moonisland with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wigfrid Inspiration Not Drop with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Equip Balloon Increase Speed with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_healthregen with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option wolfgang with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wickerbottom Daily Book with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option upgrade torch with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Don't Auto Drop Age with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Winona Control Chess with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood TendTo Farm Plant Reduce Grow Time with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option All dumbbell heat with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Woodie Moose Stronger Charge with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Balloon Stackable Per 50 Damage with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow World with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Free Cook Per Day with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wonkey Run Wait Time with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option Monster Harder Level with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_damage with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option wall_destroy with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wickerbottom Is Not Insomniac with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Webber Eat Switcherdoodle Switch Spider with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wathom upgrade with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Multi Tool Is Almighty Tool with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wes Right Dodge Collide Balloon with value 2	
+[00:00:04]: Overriding mod workshop-2886753796's option bee with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Use Fire To Cook with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option farm with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option klaus with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option cave_entrance with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wanda Eat Petals Get Dark Petals with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wolfgang Strong Battle Speedup with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option webber with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Glommer Eat Near Insects with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wickerbottom Use Staff with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox Auto Receive Soul with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Tackle Box Can Hold Role's Item with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option enable easy mode with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option pigman with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wurt with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wortox with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option autumn_change with value -3	
+[00:00:04]: Overriding mod workshop-2886753796's option winter_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option animal_change with value 8	
+[00:00:04]: Overriding mod workshop-2886753796's option wickerbottom with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Woodie Right Self Close Transform with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option oceanlife with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Prestihatitator Redeem shadowmagic Tag with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option warg with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option wanda with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Right Self Sleepytime Stories with value 30	
+[00:00:04]: Overriding mod workshop-2886753796's option walter with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option townportal use sandstone activate with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option toadstool with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option tentacle with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Role Gym with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Mermking Won't Hungry with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option temperature_change with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option plant_change with value 8	
+[00:00:04]: Overriding mod workshop-2886753796's option nutrient with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option spider with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option ancient_altar with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option World lose with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option shengwuqishilu2 with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option shark with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option shadowleech with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option otter with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option shadowchesspieces with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option role_hunger with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wendy SkillTree with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wonkey Night Version with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option role_easy with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Winona Right Self Hide Structures with value 15	
+[00:00:04]: Overriding mod workshop-2886753796's option role_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option right self need ctrl with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Wigfrid Right Self Reprise with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option death_curse with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option summer_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option pickup irreplaceable item with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Right Self To Hide with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_ocean with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Scalemail Parry Freezable with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option deerclops with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Thulecite Equip Parry with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option oceanshadow with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Epic Far Range with value 200	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_speed with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_ocean with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_healthregen with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option notboss_health with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option moveattack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option moonbase_change with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option eyeofterror with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option cooking_change with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option monkey with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option minotaur with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option malbatross with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option crawlingshadow with value -2	
+[00:00:04]: Overriding mod workshop-2886753796's option leif with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Right Lunge with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option lunarthrall_plant with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wes Normal Data Attack Work with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wickerbottom Read Book Less Use with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option koalefant with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option ignore client error with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Regen Period with value 240	
+[00:00:04]: Overriding mod workshop-2886753796's option hivehat with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option cheap_wrap with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox Free Blink with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Harder Distilled Knowledge with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option fruitfly with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option fooddata_change with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option flyingattack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Bone Helm No Remove with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option farm_plant_change with value 2	
+[00:00:04]: Overriding mod workshop-2886753796's option epic_armor_5 with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option enable hard mode with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wx-78 with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option dusk_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Webber Murder Spider Get Switcherdoodle with value 75	
+[00:00:04]: Overriding mod workshop-2886753796's option delay_leave with value 15	
+[00:00:04]: Overriding mod workshop-2886753796's option Spider Help Work with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Eat Food Normal with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option right Wrapback need ctrl with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Wilson Right Self Everything Encyclopedia with value 30	
+[00:00:04]: Overriding mod workshop-2886753796's option Wonkey Remove Curse with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option avoidselfdmg with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option legion_shield with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option monster_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Woodie Hunger Wereness with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option chess with value -1	
+[00:00:04]: Overriding mod workshop-2886753796's option ancient_statue with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option calmfire with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Attacked Disappear with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Language In Game with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option other_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_health with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_notfreezable with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_notsleeper with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Trade Fish with Merm with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option boss_attackrange with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option birds_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option ban op with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option ctrl disable right with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Spider Gland Can Heal Monster Meat with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option aoespell change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option wigfrid with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Eat Rewards Equip with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Harder Level with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option WX-78 Safe Remove Module with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option shengwuqishilu3 with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Cartographer's Desk Make Blueprint with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wendy Share Debuff From Abigail with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option WX-78 Eat Gears InCrease Data with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Science Machine Refine Materials with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option alterguardian with value -3	
+[00:00:04]: Overriding mod workshop-2886753796's option action_change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Help Self with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox Use Soul Attack with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wortox Has No Soul Limit with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Startling Soliloquy Provide Battle Spear with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Random Sized with value 1	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Soul Heal Soil with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wormwood Photosynthesis with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Maxwell Normal Health with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Sleep In Tent Even Danger with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option World ecosystem with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option World Unlock with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Winona No Hungry Builder with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Prefab Setting with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wonkey Toss Poop with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Willow Right Self Pyrokinetics Explained with value 3	
+[00:00:04]: Overriding mod workshop-2886753796's option krampus with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wickerbottom No Sanity Dapperness with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Portable Crock Pot Multi with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Webber Eat Meat Lead Wild Spider with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Warly Right Self Cook with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Right Wrapfront with value false	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Damage Change with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Wanda Right Wrapback with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option WX-78 Integrated Upgrade Module Level with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Twiggy Tree Can Pickable with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Show Mod Icon In Game with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Shadow Num Limit with value 12	
+[00:00:04]: Overriding mod workshop-2886753796's option Seeds Weed Chance with value 0.8	
+[00:00:04]: Overriding mod workshop-2886753796's option Wendy Normal Attack Damage with value true	
+[00:00:04]: Overriding mod workshop-2886753796's option Make Cooking Recipe Card with value true	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:04]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:04]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:04]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:04]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modmain.lua	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:04]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:04]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/common.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/superutils.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/language2hm.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/replica.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/init/assets	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/projectile.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/curse.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/temp.lua	
+[00:00:04]: [HAPPY PATCH] Can not find mod_config_data/HappyPatchModData	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/patch.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/recipe_util.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/food_util.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/newstate.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/bugfix.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/init/hover	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/mode_easy_other.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/glommer.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/rightaction.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/rightselfaction.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/gym.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/mode_easy_role.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/wendy	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/mod.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/easy/containersort.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/shadowworld.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/ray/suijishengwuapi.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/common/hardmode.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/common.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/distilledknowledge.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/prototyper.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/prototyperlevel.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/oceanlife.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/sleep.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/moonrockidol.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/rocks.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/cheap_wrap.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/cave_entrance.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/ancient_statue.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/tech/ancient_altar.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/combat.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/health.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/sanity.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/hunger.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/pvp.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/haitang_curse_2.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/delayleave.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/norunattack.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/death.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/soul.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/legion_shield.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/willow.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/webber.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wx78.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wendy.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wolfgang.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wickerbottom.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wigfrid.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wortox.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wurt.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/wanda.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/role/walter.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/weather.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/temperature.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/rain.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/moonisland.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/sandstorm.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/summer.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/winter.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/autumn.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/seasons.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/dusk.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/weather/moonlight.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/fooddata.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/cooking.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/birds.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/oceanfish.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/container_live.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/animal.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/beefalo.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/koalefant.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/plant.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/action.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/seeds.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/farm.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/nutrient.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/food/farm_plant.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/common.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/lunarepic.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/supermonster.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/calmfire.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/wall.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/moveattack.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/flying.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/bee.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/fruitfly.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/shark.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/shadowthrall.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/lunarthrall_plant.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/hound.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/walrus.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/spider.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/pigman.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/otter.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/monkey.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/crawlingshadow.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/shadowbeak.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/shadowleech.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/oceanshadow.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/chess.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/krampus.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/monster/tentacle.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/toadstool.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/bearger.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/leif.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/minotaur.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/malbatross.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/scripts/prefabs/klaus.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/shadowchesspieces.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/antlion.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/deerclops.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/dragonfly.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/eyeofterror.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/atriumstalker.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/epic_armor.lua	
+[00:00:04]: modimport: ../mods/workshop-2886753796/epic/alterguardian.lua	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:05]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:06]: LOADING LUA SUCCESS
+[00:00:06]: Registering Server mod namespace "workshop-1207269058"
+[00:00:06]: Registering Server mod namespace "mod_hardmode"
+[00:00:06]: Registering Server mod namespace "buffmanager"
+[00:00:06]: Registering Client mod namespace "mod_hardmode"
+[00:00:06]: Registering Shard mod namespace "mod_hardmode"
+[00:00:06]: PlayerDeaths could not load morgue	
+[00:00:06]: PlayerHistory could not load player_history	
+[00:00:06]: ServerPreferences could not load server_preferences	
+[00:00:06]: ConsoleScreenSettings could not load consolescreen	
+[00:00:06]: bloom_enabled	true	
+[00:00:06]: OnFilesLoaded()	
+[00:00:06]: OnUpdatePurchaseStateComplete	
+[00:00:06]: Klump load on boot started.	
+[00:00:06]: Klump files loaded: 	0	
+[00:00:08]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:00:08]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:08]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-661253977 ( Don't Drop Everything)	Registering prefabs	
+[00:00:08]: Mod: workshop-661253977 ( Don't Drop Everything)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:00:08]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Registering prefabs	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/playertagentity2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    playertagentity2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/moonstorm_ground_lightning_fx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    moonstorm_ground_lightning_fx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/beargerrangeattackfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    beargerswipefx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mutatedbeargerswipefx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadow_teleport2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadow_teleport_in2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadow_teleport_out2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/stalker_shield2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm1	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm2	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm3	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm4	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowskittish2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowskittish2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/boatwaterfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    boatwaterfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/linefx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulelineshadow2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/bookstation2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    bookstation2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    carrot_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    corn_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pumpkin_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    eggplant_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    durian_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pomegranate_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dragonfruit_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    watermelon_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomato_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    potato_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    asparagus_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    onion_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    garlic_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pepper_dryseeds2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dryberries2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    berries_dried2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    berries_juicy_dried2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/fx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    grounddefendfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    defendfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_stafflight	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_stafflight	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_staffcoldlight	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    staffcoldlight2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    staffhotlight2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_lavae	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_lavae	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_shadow_trap	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_shadow_trap	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_shadow_pillar	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_shadow_pillar_spell	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_tumbleweed	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_tumbleweed	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_deathcursedequip	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_body	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_head	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_hands	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    deathcurselight2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/oceanshadowcreature2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    oceanhorror2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/torchfireprojectile2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    torchfireprojectile2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/moonstormmarker2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    moonstormmarker2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/malbatross_feather2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    malbatross_feather2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    goose_feather2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowhutch2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowhutch2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/devilfruits2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_fig	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_garlic	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_tomato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_berries	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pumpkin	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pepper	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_carrot	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_wormlight_lesser	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_kelp	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_asparagus	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_durian	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_watermelon	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_corn	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_red_cap	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cave_banana	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_blue_cap	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_eggplant	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pomegranate	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_dragonfruit	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cactus_meat	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cutlichen	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_rock_avocado_fruit_ripe	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_onion	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_lightbulb	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_green_cap	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_potato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_berries_juicy	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/devilplants2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush2	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pumpkin	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_bananabush	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_oceanvine	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_red_mushroom	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_oasis_cactus	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_carrot	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush_juicy	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_durian	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_potato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pomegranate	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_blue_mushroom	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pepper	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_watermelon	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_rock_avocado_bush	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_tomato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_asparagus	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_bullkelp_plant	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_dragonfruit	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_wormlight_plant	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_cactus	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_onion	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_corn	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_garlic	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_eggplant	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_green_mushroom	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/groundpoundringfx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    groundpoundring_fx2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/reticulearc	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulearc	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulearcping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/reticuleaoe	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmall	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummon	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe_1_6	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe_1d2_12	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe5line	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultvolley	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultelementalvolley	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultwakeup	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmallping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummonping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping_1_6	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping_1d2_12	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping5line	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefiretarget_1ping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeghosttarget_ping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultvolleyping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultwakeupping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoewinonaengineeringping	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoehostiletarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefriendlytarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecctarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmallhostiletarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget_1	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget_1d2	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeshadowtarget_6	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefiretarget_1	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeghosttarget	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoehostiletarget_1d25	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/pirate_stash2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pirate_stash2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowchessicon2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowchessicon2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/backpackicon2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    backpackicon2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/townportaltalisman2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    townportaltalisman2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/walrus_camp2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    walrus_camp2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_soul2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_soul2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_soul_bottle2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_soul_bottle2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_tomb2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_tomb2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_tomb2hm_placer	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/tomb_plant2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_randomseed	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_corn	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_onion	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pomegranate	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_garlic	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_tomato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_dragonfruit	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pumpkin	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pepper	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_carrot	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_durian	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_watermelon	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_eggplant	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_asparagus	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_potato	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/tomb_weed2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_ivy	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_tillweed	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_forgetmelots	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_firenettle	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dirt2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dirt2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/classified2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    classified2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/healthregenbuff2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    healthregenbuff2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/food2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    smallcandy2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowmeteor2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowmeteor2hm	
+[00:00:08]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering default mod prefab	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:09]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:09]: 	Load FE	
+[00:00:10]: 	Load FE: done	
+[00:00:10]: THREAD - started 'FilesExistAsyncThread' (16160)
+[00:00:10]: FilesExistAsyncThread started (26079 files)...
+[00:00:10]: Check for write access: TRUE
+[00:00:10]: Check for read access: TRUE
+[00:00:10]: Available disk space for save files: 38135 MB
+[00:00:10]: ModIndex: Load sequence finished successfully.	
+[00:00:10]: Reset() returning
+[00:00:10]: [IPC] Signal 'DST_Master_Kill' opened  #0000000000000A08
+[00:00:10]: [IPC] Registering handler for signal #0000000000000A08
+[00:00:10]: [IPC] Handle #0000000000000A08 added to the Eventhandles
+[00:00:10]: [IPC] Signal 'DST_Master_ShutdownNoSave' opened  #0000000000000A68
+[00:00:10]: [IPC] Registering handler for signal #0000000000000A68
+[00:00:10]: [IPC] Handle #0000000000000A68 added to the Eventhandles
+[00:00:10]: [IPC] Signal 'DST_Master_Starting' opened  #0000000000000A3C
+[00:00:10]: [IPC] Sending signal... #0000000000000A3C
+[00:00:11]: Error: Could not find file: anim/smallcandy2hm.zip
+[00:00:11]: Error: Could not find file: anim/smallcandy2hm.zip
+[00:00:11]: [200] Account Communication Success (6)
+[00:00:11]: Cached userid (null) saved to APP:Klei//DoNotStarveTogether/1221916075/Cluster_6/Master/save/cached_userid
+[00:00:11]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:00:11]: Starting Dedicated Server Game	
+[00:00:11]: Network tick rate: U=15(2), D=0
+[00:00:11]: About to start a server with the following settings:
+[00:00:11]:   Dedicated: true
+[00:00:11]:   Online: true
+[00:00:11]:   Passworded: true
+[00:00:11]:   ServerPort: 10999
+[00:00:11]:   SteamAuthPort: 8766
+[00:00:11]:   SteamMasterServerPort: 27016
+[00:00:11]:   ClanID: false
+[00:00:11]:   ClanOnly: false
+[00:00:11]:   ClanAdmin: false
+[00:00:11]:   LanOnly: false
+[00:00:11]:   FriendsOnly: false
+[00:00:11]:   EnableAutosaver: true
+[00:00:11]:   EncodeUserPath: true
+[00:00:11]:   PVP: false
+[00:00:11]:   MaxPlayers: 6
+[00:00:11]:   GameMode: survival
+[00:00:11]:   OverridenDNS: 
+[00:00:11]:   PauseWhenEmpty: true
+[00:00:11]:   IdleTimeout: 1800s
+[00:00:11]:   VoteEnabled: false
+[00:00:11]:   InternetBroadcasting: true
+[00:00:11]: [Warning] Could not confirm port 10999 is open in the firewall. 
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2886753796	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:11]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:11]: Online Server Started on port: 10999
+[00:00:11]: SUCCESS: Loaded modoverrides.lua	
+[00:00:11]: Found a level data override file with these contents:	
+[00:00:11]: 	K: 	desc	 V: 	标准《饥荒》体验。	
+[00:00:11]: 	K: 	hideminimap	 V: 	false	
+[00:00:11]: 	K: 	id	 V: 	SURVIVAL_TOGETHER	
+[00:00:11]: 	K: 	location	 V: 	forest	
+[00:00:11]: 	K: 	max_playlist_position	 V: 	999	
+[00:00:11]: 	K: 	min_playlist_position	 V: 	0	
+[00:00:11]: 	K: 	name	 V: 	生存	
+[00:00:11]: 	K: 	numrandom_set_pieces	 V: 	4	
+[00:00:11]: 	K: 	override_level_string	 V: 	false	
+[00:00:11]: 	K: 	overrides	 V: 	table: 000000001081E110	
+[00:00:11]: 		K: 	alternatehunt	 V: 	default	
+[00:00:11]: 		K: 	angrybees	 V: 	default	
+[00:00:11]: 		K: 	antliontribute	 V: 	default	
+[00:00:11]: 		K: 	autumn	 V: 	default	
+[00:00:11]: 		K: 	bananabush_portalrate	 V: 	default	
+[00:00:11]: 		K: 	basicresource_regrowth	 V: 	none	
+[00:00:11]: 		K: 	bats_setting	 V: 	default	
+[00:00:11]: 		K: 	bearger	 V: 	default	
+[00:00:11]: 		K: 	beefalo	 V: 	default	
+[00:00:11]: 		K: 	beefaloheat	 V: 	default	
+[00:00:11]: 		K: 	beequeen	 V: 	default	
+[00:00:11]: 		K: 	bees	 V: 	default	
+[00:00:11]: 		K: 	bees_setting	 V: 	default	
+[00:00:11]: 		K: 	berrybush	 V: 	default	
+[00:00:11]: 		K: 	birds	 V: 	default	
+[00:00:11]: 		K: 	boons	 V: 	default	
+[00:00:11]: 		K: 	branching	 V: 	default	
+[00:00:11]: 		K: 	brightmarecreatures	 V: 	default	
+[00:00:11]: 		K: 	bunnymen_setting	 V: 	default	
+[00:00:11]: 		K: 	butterfly	 V: 	default	
+[00:00:11]: 		K: 	buzzard	 V: 	default	
+[00:00:11]: 		K: 	cactus	 V: 	default	
+[00:00:11]: 		K: 	cactus_regrowth	 V: 	default	
+[00:00:11]: 		K: 	carrot	 V: 	default	
+[00:00:11]: 		K: 	carrots_regrowth	 V: 	default	
+[00:00:11]: 		K: 	catcoon	 V: 	default	
+[00:00:11]: 		K: 	catcoons	 V: 	default	
+[00:00:11]: 		K: 	chess	 V: 	default	
+[00:00:11]: 		K: 	cookiecutters	 V: 	default	
+[00:00:11]: 		K: 	crabking	 V: 	default	
+[00:00:11]: 		K: 	crow_carnival	 V: 	default	
+[00:00:11]: 		K: 	darkness	 V: 	default	
+[00:00:11]: 		K: 	day	 V: 	default	
+[00:00:11]: 		K: 	daywalker2	 V: 	default	
+[00:00:11]: 		K: 	deciduousmonster	 V: 	default	
+[00:00:11]: 		K: 	deciduoustree_regrowth	 V: 	default	
+[00:00:11]: 		K: 	deerclops	 V: 	default	
+[00:00:11]: 		K: 	dragonfly	 V: 	default	
+[00:00:11]: 		K: 	dropeverythingondespawn	 V: 	default	
+[00:00:11]: 		K: 	evergreen_regrowth	 V: 	default	
+[00:00:11]: 		K: 	extrastartingitems	 V: 	default	
+[00:00:11]: 		K: 	eyeofterror	 V: 	default	
+[00:00:11]: 		K: 	fishschools	 V: 	default	
+[00:00:11]: 		K: 	flint	 V: 	default	
+[00:00:11]: 		K: 	flowers	 V: 	default	
+[00:00:11]: 		K: 	flowers_regrowth	 V: 	default	
+[00:00:11]: 		K: 	frograin	 V: 	default	
+[00:00:11]: 		K: 	frogs	 V: 	default	
+[00:00:11]: 		K: 	fruitfly	 V: 	default	
+[00:00:11]: 		K: 	ghostenabled	 V: 	always	
+[00:00:11]: 		K: 	ghostsanitydrain	 V: 	always	
+[00:00:11]: 		K: 	gnarwail	 V: 	default	
+[00:00:11]: 		K: 	goosemoose	 V: 	default	
+[00:00:11]: 		K: 	grass	 V: 	default	
+[00:00:11]: 		K: 	grassgekkos	 V: 	default	
+[00:00:11]: 		K: 	hallowed_nights	 V: 	default	
+[00:00:11]: 		K: 	has_ocean	 V: 	true	
+[00:00:11]: 		K: 	healthpenalty	 V: 	always	
+[00:00:11]: 		K: 	hound_mounds	 V: 	default	
+[00:00:11]: 		K: 	houndmound	 V: 	default	
+[00:00:11]: 		K: 	hounds	 V: 	default	
+[00:00:11]: 		K: 	hunger	 V: 	default	
+[00:00:11]: 		K: 	hunt	 V: 	default	
+[00:00:11]: 		K: 	junkyard	 V: 	default	
+[00:00:11]: 		K: 	keep_disconnected_tiles	 V: 	true	
+[00:00:11]: 		K: 	klaus	 V: 	default	
+[00:00:11]: 		K: 	krampus	 V: 	default	
+[00:00:11]: 		K: 	layout_mode	 V: 	LinkNodesByKeys	
+[00:00:11]: 		K: 	lessdamagetaken	 V: 	none	
+[00:00:11]: 		K: 	liefs	 V: 	default	
+[00:00:11]: 		K: 	lightcrab_portalrate	 V: 	default	
+[00:00:11]: 		K: 	lightning	 V: 	default	
+[00:00:11]: 		K: 	lightninggoat	 V: 	default	
+[00:00:11]: 		K: 	loop	 V: 	default	
+[00:00:11]: 		K: 	lunarhail_frequency	 V: 	default	
+[00:00:11]: 		K: 	lureplants	 V: 	default	
+[00:00:11]: 		K: 	malbatross	 V: 	default	
+[00:00:11]: 		K: 	marshbush	 V: 	default	
+[00:00:11]: 		K: 	merm	 V: 	default	
+[00:00:11]: 		K: 	merms	 V: 	default	
+[00:00:11]: 		K: 	meteorshowers	 V: 	default	
+[00:00:11]: 		K: 	meteorspawner	 V: 	default	
+[00:00:11]: 		K: 	moles	 V: 	default	
+[00:00:11]: 		K: 	moles_setting	 V: 	default	
+[00:00:11]: 		K: 	monkeytail_portalrate	 V: 	default	
+[00:00:11]: 		K: 	moon_berrybush	 V: 	default	
+[00:00:11]: 		K: 	moon_bullkelp	 V: 	default	
+[00:00:11]: 		K: 	moon_carrot	 V: 	default	
+[00:00:11]: 		K: 	moon_fissure	 V: 	default	
+[00:00:11]: 		K: 	moon_fruitdragon	 V: 	default	
+[00:00:11]: 		K: 	moon_hotspring	 V: 	default	
+[00:00:11]: 		K: 	moon_rock	 V: 	default	
+[00:00:11]: 		K: 	moon_sapling	 V: 	default	
+[00:00:11]: 		K: 	moon_spider	 V: 	default	
+[00:00:11]: 		K: 	moon_spiders	 V: 	default	
+[00:00:11]: 		K: 	moon_starfish	 V: 	default	
+[00:00:11]: 		K: 	moon_tree	 V: 	default	
+[00:00:11]: 		K: 	moon_tree_regrowth	 V: 	default	
+[00:00:11]: 		K: 	mosquitos	 V: 	default	
+[00:00:11]: 		K: 	mushroom	 V: 	default	
+[00:00:11]: 		K: 	mutated_hounds	 V: 	default	
+[00:00:11]: 		K: 	no_joining_islands	 V: 	true	
+[00:00:11]: 		K: 	no_wormholes_to_disconnected_tiles	 V: 	true	
+[00:00:11]: 		K: 	ocean_bullkelp	 V: 	default	
+[00:00:11]: 		K: 	ocean_otterdens	 V: 	default	
+[00:00:11]: 		K: 	ocean_seastack	 V: 	ocean_default	
+[00:00:11]: 		K: 	ocean_shoal	 V: 	default	
+[00:00:11]: 		K: 	ocean_waterplant	 V: 	ocean_default	
+[00:00:11]: 		K: 	ocean_wobsterden	 V: 	default	
+[00:00:11]: 		K: 	otters_setting	 V: 	default	
+[00:00:11]: 		K: 	palmcone_seed_portalrate	 V: 	default	
+[00:00:11]: 		K: 	palmconetree	 V: 	default	
+[00:00:11]: 		K: 	palmconetree_regrowth	 V: 	default	
+[00:00:11]: 		K: 	penguins	 V: 	default	
+[00:00:11]: 		K: 	penguins_moon	 V: 	default	
+[00:00:11]: 		K: 	perd	 V: 	default	
+[00:00:11]: 		K: 	petrification	 V: 	default	
+[00:00:11]: 		K: 	pigs	 V: 	default	
+[00:00:11]: 		K: 	pigs_setting	 V: 	default	
+[00:00:11]: 		K: 	pirateraids	 V: 	default	
+[00:00:11]: 		K: 	ponds	 V: 	default	
+[00:00:11]: 		K: 	portal_spawnrate	 V: 	default	
+[00:00:11]: 		K: 	portalresurection	 V: 	none	
+[00:00:11]: 		K: 	powder_monkey_portalrate	 V: 	default	
+[00:00:11]: 		K: 	prefabswaps_start	 V: 	default	
+[00:00:11]: 		K: 	rabbits	 V: 	default	
+[00:00:11]: 		K: 	rabbits_setting	 V: 	default	
+[00:00:11]: 		K: 	reeds	 V: 	default	
+[00:00:11]: 		K: 	reeds_regrowth	 V: 	default	
+[00:00:11]: 		K: 	regrowth	 V: 	default	
+[00:00:11]: 		K: 	resettime	 V: 	default	
+[00:00:11]: 		K: 	rifts_enabled	 V: 	default	
+[00:00:11]: 		K: 	rifts_frequency	 V: 	default	
+[00:00:11]: 		K: 	roads	 V: 	default	
+[00:00:11]: 		K: 	rock	 V: 	default	
+[00:00:11]: 		K: 	rock_ice	 V: 	default	
+[00:00:11]: 		K: 	saltstack_regrowth	 V: 	default	
+[00:00:11]: 		K: 	sapling	 V: 	default	
+[00:00:11]: 		K: 	season_start	 V: 	default	
+[00:00:11]: 		K: 	seasonalstartingitems	 V: 	default	
+[00:00:11]: 		K: 	shadowcreatures	 V: 	default	
+[00:00:11]: 		K: 	sharkboi	 V: 	default	
+[00:00:11]: 		K: 	sharks	 V: 	default	
+[00:00:11]: 		K: 	spawnmode	 V: 	fixed	
+[00:00:11]: 		K: 	spawnprotection	 V: 	default	
+[00:00:11]: 		K: 	specialevent	 V: 	default	
+[00:00:11]: 		K: 	spider_warriors	 V: 	default	
+[00:00:11]: 		K: 	spiderqueen	 V: 	default	
+[00:00:11]: 		K: 	spiders	 V: 	default	
+[00:00:11]: 		K: 	spiders_setting	 V: 	default	
+[00:00:11]: 		K: 	spring	 V: 	default	
+[00:00:11]: 		K: 	squid	 V: 	default	
+[00:00:11]: 		K: 	stageplays	 V: 	default	
+[00:00:11]: 		K: 	start_location	 V: 	default	
+[00:00:11]: 		K: 	summer	 V: 	default	
+[00:00:11]: 		K: 	summerhounds	 V: 	default	
+[00:00:11]: 		K: 	tallbirds	 V: 	default	
+[00:00:11]: 		K: 	task_set	 V: 	default	
+[00:00:11]: 		K: 	temperaturedamage	 V: 	default	
+[00:00:11]: 		K: 	tentacles	 V: 	default	
+[00:00:11]: 		K: 	terrariumchest	 V: 	default	
+[00:00:11]: 		K: 	touchstone	 V: 	default	
+[00:00:11]: 		K: 	trees	 V: 	default	
+[00:00:11]: 		K: 	tumbleweed	 V: 	default	
+[00:00:11]: 		K: 	twiggytrees_regrowth	 V: 	default	
+[00:00:11]: 		K: 	walrus	 V: 	default	
+[00:00:11]: 		K: 	walrus_setting	 V: 	default	
+[00:00:11]: 		K: 	wasps	 V: 	default	
+[00:00:11]: 		K: 	weather	 V: 	default	
+[00:00:11]: 		K: 	wildfires	 V: 	default	
+[00:00:11]: 		K: 	winter	 V: 	default	
+[00:00:11]: 		K: 	winterhounds	 V: 	default	
+[00:00:11]: 		K: 	winters_feast	 V: 	default	
+[00:00:11]: 		K: 	wobsters	 V: 	default	
+[00:00:11]: 		K: 	world_size	 V: 	default	
+[00:00:11]: 		K: 	wormhole_prefab	 V: 	wormhole	
+[00:00:11]: 		K: 	year_of_the_beefalo	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_bunnyman	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_carrat	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_catcoon	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_dragonfly	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_gobbler	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_pig	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_snake	 V: 	default	
+[00:00:11]: 		K: 	year_of_the_varg	 V: 	default	
+[00:00:11]: 	K: 	playstyle	 V: 	survival	
+[00:00:11]: 	K: 	random_set_pieces	 V: 	table: 000000001081D6C0	
+[00:00:11]: 		K: 	1	 V: 	Sculptures_2	
+[00:00:11]: 		K: 	2	 V: 	Sculptures_3	
+[00:00:11]: 		K: 	3	 V: 	Sculptures_4	
+[00:00:11]: 		K: 	4	 V: 	Sculptures_5	
+[00:00:11]: 		K: 	5	 V: 	Chessy_1	
+[00:00:11]: 		K: 	6	 V: 	Chessy_2	
+[00:00:11]: 		K: 	7	 V: 	Chessy_3	
+[00:00:11]: 		K: 	8	 V: 	Chessy_4	
+[00:00:11]: 		K: 	9	 V: 	Chessy_5	
+[00:00:11]: 		K: 	10	 V: 	Chessy_6	
+[00:00:11]: 		K: 	11	 V: 	Maxwell1	
+[00:00:11]: 		K: 	12	 V: 	Maxwell2	
+[00:00:11]: 		K: 	13	 V: 	Maxwell3	
+[00:00:11]: 		K: 	14	 V: 	Maxwell4	
+[00:00:11]: 		K: 	15	 V: 	Maxwell6	
+[00:00:11]: 		K: 	16	 V: 	Maxwell7	
+[00:00:11]: 		K: 	17	 V: 	Warzone_1	
+[00:00:11]: 		K: 	18	 V: 	Warzone_2	
+[00:00:11]: 		K: 	19	 V: 	Warzone_3	
+[00:00:11]: 	K: 	required_prefabs	 V: 	table: 000000001081E4D0	
+[00:00:11]: 		K: 	1	 V: 	multiplayer_portal	
+[00:00:11]: 	K: 	required_setpieces	 V: 	table: 00000000108205A0	
+[00:00:11]: 		K: 	1	 V: 	Sculptures_1	
+[00:00:11]: 		K: 	2	 V: 	Maxwell5	
+[00:00:11]: 	K: 	settings_desc	 V: 	标准《饥荒》体验。	
+[00:00:11]: 	K: 	settings_id	 V: 	SURVIVAL_TOGETHER	
+[00:00:11]: 	K: 	settings_name	 V: 	生存	
+[00:00:11]: 	K: 	substitutes	 V: 	table: 0000000010820A00	
+[00:00:11]: 	K: 	version	 V: 	4	
+[00:00:11]: 	K: 	worldgen_desc	 V: 	标准《饥荒》体验。	
+[00:00:11]: 	K: 	worldgen_id	 V: 	SURVIVAL_TOGETHER	
+[00:00:11]: 	K: 	worldgen_name	 V: 	生存	
+[00:00:11]: Loaded and applied level data override from ../leveldataoverride.lua	
+[00:00:11]: Overwriting savedata with level data file.	
+[00:00:11]: Not applying world gen overrides.	
+[00:00:11]: Collecting garbage...
+[00:00:11]: lua_gc took 0.11 seconds
+[00:00:11]: ~ShardLuaProxy()
+[00:00:11]: ~cEventLeaderboardProxy()
+[00:00:11]: ~ItemServerLuaProxy()
+[00:00:11]: ~InventoryLuaProxy()
+[00:00:11]: ~NetworkLuaProxy()
+[00:00:11]: ~SimLuaProxy()
+[00:00:11]: FilesExistAsyncThread aborted.
+[00:00:11]: ... FilesExistAsyncThread complete
+[00:00:11]: lua_close took 0.12 seconds
+[00:00:11]: ReleaseAll
+[00:00:11]: ReleaseAll Finished
+[00:00:11]: cGame::StartPlaying
+[00:00:11]: AppVersion::GetArchitecture() x64
+[00:00:11]: LOADING LUA
+[00:00:11]: DoLuaFile scripts/main.lua
+[00:00:11]: DoLuaFile loading buffer scripts/main.lua
+[00:00:11]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:14]:   taskgrouplist:	default	联机版	
+[00:00:14]:   taskgrouplist:	classic	经典	
+[00:00:14]:   taskgrouplist:	cave_default	地下	
+[00:00:14]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:14]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:14]: Running main.lua
+	
+[00:00:14]: loaded modindex	
+[00:00:14]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:14]: SUCCESS: Loaded modoverrides.lua	
+[00:00:14]: modoverrides.lua enabling workshop-1207269058	
+[00:00:14]: modoverrides.lua enabling workshop-2510473186	
+[00:00:14]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:14]: modoverrides.lua enabling workshop-2764346098	
+[00:00:14]: modoverrides.lua enabling workshop-661253977	
+[00:00:14]: modoverrides.lua enabling workshop-3044756151	
+[00:00:14]: modoverrides.lua enabling workshop-2886753796	
+[00:00:14]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:14]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-3044756151	
+[00:00:14]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2510473186	
+[00:00:14]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2764346098	
+[00:00:14]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2886753796	
+[00:00:14]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1207269058	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-661253977	
+[00:00:14]: Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-3044756151	
+[00:00:14]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-2510473186	
+[00:00:14]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:00:14]: Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-2886753796	
+[00:00:14]: Loading mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界) Version:2.8.11.31	
+[00:00:14]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:00:14]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:14]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:14]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:14]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:14]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:14]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:14]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:14]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:14]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:14]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:14]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:14]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:14]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:14]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:14]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:14]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:14]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-2764346098	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:14]: Overriding mod workshop-661253977's option nillots with value 0	
+[00:00:14]: Overriding mod workshop-661253977's option baodiao with value 1	
+[00:00:14]: Overriding mod workshop-661253977's option amudiao with value true	
+[00:00:14]: Overriding mod workshop-661253977's option zbdiao with value true	
+[00:00:14]: Overriding mod workshop-661253977's option kong with value 0	
+[00:00:14]: Overriding mod workshop-661253977's option rendiao with value 2	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:14]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:14]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:14]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:14]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:14]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:14]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:14]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:14]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:14]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:14]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:14]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:14]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:14]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:14]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:14]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:14]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:14]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:14]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:14]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:14]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:14]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:14]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:14]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:14]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:14]: applying configuration_options from modoverrides.lua to mod workshop-2886753796	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option  with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Woodie Strong Stomach Monster Meat with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wilson Skill Unlock with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_attackrange with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Harder Prototyper Recipe with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option sandstorm with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wonkey Attack Steal item with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option random_seasons with value -3	
+[00:00:14]: Overriding mod workshop-2886753796's option worldgen with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Food Memory Only Sanity with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option walrus with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option food_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Use Dock kit in Cave with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox Eat Food Normal with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Eyebrella Swell Shade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_range with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Abigail Level Protect with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Animals with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_damagetake with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option rocks_change with value 2	
+[00:00:14]: Overriding mod workshop-2886753796's option Haunt Telltale Heart To Revive with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter Ride Better with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option norunattack with value 0	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Use Perishable Weapon with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boat use shadowheart upgrade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Moongleam Weapon with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option sleepingbag with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_damage with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option antlion with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wendy with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wurt Eat Food Lead Wild Merm with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Weed Product Can Plant with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Regrow Farm Plant with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Winona Rotating Weapon Perpetual Attack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option enter gift 2 with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_damagetake2 with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Harder Prototyper Level with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Willow Fire Weapon Attack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option gestalt with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option combat with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Eat Petals Get Dark Petals with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Right Self Horticulture Abridged with value 120	
+[00:00:14]: Overriding mod workshop-2886753796's option Hat Trick with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option shadowbeak with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option Wolfgang Pause Drain When Satiated with value 100	
+[00:00:14]: Overriding mod workshop-2886753796's option Construction Amulet Repair Equip with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Food Collect with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option weather_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Resurrect Self with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Thurible Has Light with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Enlightened Crown Benefit From Spore with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option soul_wild with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option beefalo with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Rude Interlude Provide Battle Helm with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Ageless Watch Help Temperature with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option player tags limit with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option pvp_force with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option shengwuqishilu with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option moonrockidol with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_attackspeed with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Alchemy Engine Redeem Gold Nugget with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter Throw Slingshot First Attack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option haitang_curse_2 with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shieldofterror Eat Owner with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option nosrctarget with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter No Damage Lose Sanity with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option All Right Dodge with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Turf-Raiser Helm Plant Tree Cone with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_attackanim with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Items collect with value -3	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Eat Seeds Debuff with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Disable Outdate Tip with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_attackanim with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Epic Shadow Far Range with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option mannequin swap follower with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option supermonster with value 0.075	
+[00:00:14]: Overriding mod workshop-2886753796's option Woodie Full Moon Not Become with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wurt Eat Food Loyalty Follower with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Winona Hammer Drop All Loot with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_maxdamagetake with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Pipspook Give Random Ghostly Elixir with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option role_sanity with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option oceanfish_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Container Sort with value -3	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_damagetake with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_speed with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option extra_change with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter Hide Woby with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option atriumstalker with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Eat Food Double Health Sanity with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter Has Other Pet with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Right Self Backtrek with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option moonlight with value -4	
+[00:00:14]: Overriding mod workshop-2886753796's option dragonfly with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Reskin Tool Upgrade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Deck Illuminator Equip Head with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option player_tomb with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wilson Skill Points with value -6	
+[00:00:14]: Overriding mod workshop-2886753796's option Grass Gekko Regrow Grass with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Walter Right Dodge Longer with value 2	
+[00:00:14]: Overriding mod workshop-2886753796's option willow with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_attackspeed with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_notenemyregen with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Unlock Dark Sword/Armor with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox damage upgrade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Equip Balloon Summon Tornado with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wendy Share Light From Abigail with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Thorns Generate Spiny Bindweed with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_maxdamagetake with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option container_live with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Protect Creatures with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option dragonfly furnace stewer with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Glass Cutter Leap Attack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Webber Right Self Overcoming Arachnophobia with value 15	
+[00:00:14]: Overriding mod workshop-2886753796's option shadowthrall with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option New Hambat 2 with value 10	
+[00:00:14]: Overriding mod workshop-2886753796's option bearger with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wilson Right Dodge with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option Wolfgang Eat Food For Mightiness with value 0.35	
+[00:00:14]: Overriding mod workshop-2886753796's option Willow Attack Dry/Burning Enemy with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option role_battle with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Tackle Receptacle Use Fish Redeem with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Wigfrid Ride Right Dodge with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option right Lunge need ctrl with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_damagetake2 with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Manipulator Break Down Objects with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option rain_change with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option Wolfgang break Powerup/down with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option beef_bell use minotaurhorn upgrade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Terra Firma Tamper Redeem Desert Stone with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Webber Uprade SpiderDen SpiderQueen with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Start With Wonkey Disable Transform with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wilson 1 Science Bonus with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option moonisland with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wigfrid Inspiration Not Drop with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Equip Balloon Increase Speed with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_healthregen with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option wolfgang with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wickerbottom Daily Book with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option upgrade torch with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Don't Auto Drop Age with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Winona Control Chess with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood TendTo Farm Plant Reduce Grow Time with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option All dumbbell heat with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Woodie Moose Stronger Charge with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Balloon Stackable Per 50 Damage with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow World with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Free Cook Per Day with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wonkey Run Wait Time with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option Monster Harder Level with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_damage with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option wall_destroy with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wickerbottom Is Not Insomniac with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Webber Eat Switcherdoodle Switch Spider with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wathom upgrade with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Multi Tool Is Almighty Tool with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wes Right Dodge Collide Balloon with value 2	
+[00:00:14]: Overriding mod workshop-2886753796's option bee with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Use Fire To Cook with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option farm with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option klaus with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option cave_entrance with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wanda Eat Petals Get Dark Petals with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wolfgang Strong Battle Speedup with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option webber with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Glommer Eat Near Insects with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wickerbottom Use Staff with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox Auto Receive Soul with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Tackle Box Can Hold Role's Item with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option enable easy mode with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option pigman with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wurt with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wortox with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option autumn_change with value -3	
+[00:00:14]: Overriding mod workshop-2886753796's option winter_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option animal_change with value 8	
+[00:00:14]: Overriding mod workshop-2886753796's option wickerbottom with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Woodie Right Self Close Transform with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option oceanlife with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Prestihatitator Redeem shadowmagic Tag with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option warg with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option wanda with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Right Self Sleepytime Stories with value 30	
+[00:00:14]: Overriding mod workshop-2886753796's option walter with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option townportal use sandstone activate with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option toadstool with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option tentacle with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Role Gym with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Mermking Won't Hungry with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option temperature_change with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option plant_change with value 8	
+[00:00:14]: Overriding mod workshop-2886753796's option nutrient with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option spider with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option ancient_altar with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option World lose with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option shengwuqishilu2 with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option shark with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option shadowleech with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option otter with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option shadowchesspieces with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option role_hunger with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wendy SkillTree with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wonkey Night Version with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option role_easy with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Winona Right Self Hide Structures with value 15	
+[00:00:14]: Overriding mod workshop-2886753796's option role_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option right self need ctrl with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Wigfrid Right Self Reprise with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option death_curse with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option summer_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option pickup irreplaceable item with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Right Self To Hide with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_ocean with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Scalemail Parry Freezable with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option deerclops with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Thulecite Equip Parry with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option oceanshadow with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Epic Far Range with value 200	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_speed with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_ocean with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_healthregen with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option notboss_health with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option moveattack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option moonbase_change with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option eyeofterror with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option cooking_change with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option monkey with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option minotaur with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option malbatross with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option crawlingshadow with value -2	
+[00:00:14]: Overriding mod workshop-2886753796's option leif with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Right Lunge with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option lunarthrall_plant with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wes Normal Data Attack Work with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wickerbottom Read Book Less Use with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option koalefant with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option ignore client error with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Regen Period with value 240	
+[00:00:14]: Overriding mod workshop-2886753796's option hivehat with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option cheap_wrap with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox Free Blink with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Harder Distilled Knowledge with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option fruitfly with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option fooddata_change with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option flyingattack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Bone Helm No Remove with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option farm_plant_change with value 2	
+[00:00:14]: Overriding mod workshop-2886753796's option epic_armor_5 with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option enable hard mode with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wx-78 with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option dusk_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Webber Murder Spider Get Switcherdoodle with value 75	
+[00:00:14]: Overriding mod workshop-2886753796's option delay_leave with value 15	
+[00:00:14]: Overriding mod workshop-2886753796's option Spider Help Work with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Eat Food Normal with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option right Wrapback need ctrl with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Wilson Right Self Everything Encyclopedia with value 30	
+[00:00:14]: Overriding mod workshop-2886753796's option Wonkey Remove Curse with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option avoidselfdmg with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option legion_shield with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option monster_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Woodie Hunger Wereness with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option chess with value -1	
+[00:00:14]: Overriding mod workshop-2886753796's option ancient_statue with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option calmfire with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Attacked Disappear with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Language In Game with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option other_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_health with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_notfreezable with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_notsleeper with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Trade Fish with Merm with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option boss_attackrange with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option birds_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option ban op with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option ctrl disable right with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Spider Gland Can Heal Monster Meat with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option aoespell change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option wigfrid with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Eat Rewards Equip with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Harder Level with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option WX-78 Safe Remove Module with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option shengwuqishilu3 with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Cartographer's Desk Make Blueprint with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wendy Share Debuff From Abigail with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option WX-78 Eat Gears InCrease Data with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Science Machine Refine Materials with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option alterguardian with value -3	
+[00:00:14]: Overriding mod workshop-2886753796's option action_change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Help Self with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox Use Soul Attack with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wortox Has No Soul Limit with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Startling Soliloquy Provide Battle Spear with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Random Sized with value 1	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Soul Heal Soil with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wormwood Photosynthesis with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Maxwell Normal Health with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Sleep In Tent Even Danger with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option World ecosystem with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option World Unlock with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Winona No Hungry Builder with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Prefab Setting with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wonkey Toss Poop with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Willow Right Self Pyrokinetics Explained with value 3	
+[00:00:14]: Overriding mod workshop-2886753796's option krampus with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wickerbottom No Sanity Dapperness with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Portable Crock Pot Multi with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Webber Eat Meat Lead Wild Spider with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Warly Right Self Cook with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Right Wrapfront with value false	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Damage Change with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Wanda Right Wrapback with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option WX-78 Integrated Upgrade Module Level with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Twiggy Tree Can Pickable with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Show Mod Icon In Game with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Shadow Num Limit with value 12	
+[00:00:14]: Overriding mod workshop-2886753796's option Seeds Weed Chance with value 0.8	
+[00:00:14]: Overriding mod workshop-2886753796's option Wendy Normal Attack Damage with value true	
+[00:00:14]: Overriding mod workshop-2886753796's option Make Cooking Recipe Card with value true	
+[00:00:14]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:14]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:14]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:14]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:14]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:14]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:14]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:14]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:14]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:14]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:14]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:14]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:14]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:14]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:14]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:00:14]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:14]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modmain.lua	
+[00:00:14]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:00:14]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:14]: Mod: workshop-2764346098 (BUFF计时器)	Loading modmain.lua	
+[00:00:14]: modimport: ../mods/workshop-2764346098/main/const.lua	
+[00:00:14]: modimport: ../mods/workshop-2764346098/main/player.lua	
+[00:00:14]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Loading modworldgenmain.lua	
+[00:00:14]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Loading modmain.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/common.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/superutils.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/language2hm.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/replica.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/init/assets	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/projectile.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/curse.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/temp.lua	
+[00:00:14]: [HAPPY PATCH] Can not find mod_config_data/HappyPatchModData	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/patch.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/recipe_util.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/food_util.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/newstate.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/bugfix.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/init/hover	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/mode_easy_other.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/food/glommer.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/rightaction.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/rightselfaction.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/gym.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/mode_easy_role.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/wendy	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/ui.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/mod.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/easy/containersort.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/shadowworld.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/ray/suijishengwuapi.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/common/hardmode.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/tech/common.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/tech/distilledknowledge.lua	
+[00:00:14]: modimport: ../mods/workshop-2886753796/tech/prototyper.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/prototyperlevel.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/oceanlife.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/sleep.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/moonrockidol.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/rocks.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/cheap_wrap.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/cave_entrance.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/ancient_statue.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/tech/ancient_altar.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/combat.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/health.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/sanity.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/hunger.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/pvp.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/haitang_curse_2.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/delayleave.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/norunattack.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/death.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/soul.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/legion_shield.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/willow.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/webber.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wx78.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wendy.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wolfgang.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wickerbottom.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wigfrid.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wortox.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wurt.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/wanda.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/role/walter.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/weather.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/temperature.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/rain.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/moonisland.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/sandstorm.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/summer.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/winter.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/autumn.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/seasons.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/dusk.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/weather/moonlight.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/fooddata.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/cooking.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/birds.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/oceanfish.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/container_live.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/animal.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/beefalo.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/koalefant.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/plant.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/action.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/seeds.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/farm.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/nutrient.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/food/farm_plant.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/common.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/lunarepic.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/supermonster.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/calmfire.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/wall.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/moveattack.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/flying.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/bee.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/fruitfly.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/shark.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/shadowthrall.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/lunarthrall_plant.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/hound.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/walrus.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/spider.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/pigman.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/otter.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/monkey.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/crawlingshadow.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/shadowbeak.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/shadowleech.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/oceanshadow.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/chess.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/krampus.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/monster/tentacle.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/toadstool.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/bearger.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/leif.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/minotaur.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/malbatross.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/scripts/prefabs/klaus.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/shadowchesspieces.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/antlion.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/deerclops.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/dragonfly.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/eyeofterror.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/atriumstalker.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/epic_armor.lua	
+[00:00:15]: modimport: ../mods/workshop-2886753796/epic/alterguardian.lua	
+[00:00:15]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:15]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:15]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:15]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:15]: LOADING LUA SUCCESS
+[00:00:15]: Registering Server mod namespace "workshop-1207269058"
+[00:00:15]: Registering Server mod namespace "mod_hardmode"
+[00:00:15]: Registering Server mod namespace "buffmanager"
+[00:00:15]: Registering Client mod namespace "mod_hardmode"
+[00:00:15]: Registering Shard mod namespace "mod_hardmode"
+[00:00:15]: PlayerDeaths could not load morgue	
+[00:00:15]: PlayerHistory could not load player_history	
+[00:00:15]: ServerPreferences could not load server_preferences	
+[00:00:15]: ConsoleScreenSettings could not load consolescreen	
+[00:00:15]: bloom_enabled	true	
+[00:00:15]: OnFilesLoaded()	
+[00:00:15]: OnUpdatePurchaseStateComplete	
+[00:00:15]: Loading world: session/41C5138A00B8AB85/0000000003	
+[00:00:16]: Save file is at version 5.151	
+[00:00:16]: Klump load on boot started.	
+[00:00:16]: Klump files loaded: 	0	
+[00:00:16]: 	Unload FE	
+[00:00:16]: 	Unload FE done	
+[00:00:18]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:00:18]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:00:18]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:18]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:18]: Mod: workshop-661253977 ( Don't Drop Everything)	Registering prefabs	
+[00:00:18]: Mod: workshop-661253977 ( Don't Drop Everything)	  Registering default mod prefab	
+[00:00:18]: Mod: workshop-2764346098 (BUFF计时器)	Registering prefabs	
+[00:00:18]: Mod: workshop-2764346098 (BUFF计时器)	  Registering default mod prefab	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	Registering prefabs	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/playertagentity2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    playertagentity2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/moonstorm_ground_lightning_fx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    moonstorm_ground_lightning_fx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/beargerrangeattackfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    beargerswipefx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mutatedbeargerswipefx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadow_teleport2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadow_teleport_in2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadow_teleport_out2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/stalker_shield2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm1	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm2	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm3	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm4	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    stalker_shield2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowskittish2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowskittish2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/boatwaterfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    boatwaterfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/linefx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulelineshadow2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/bookstation2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    bookstation2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    carrot_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    corn_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pumpkin_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    eggplant_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    durian_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pomegranate_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dragonfruit_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    watermelon_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomato_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    potato_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    asparagus_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    onion_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    garlic_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pepper_dryseeds2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dryberries2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    berries_dried2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    berries_juicy_dried2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/fx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    grounddefendfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    defendfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_stafflight	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_stafflight	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_staffcoldlight	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    staffcoldlight2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    staffhotlight2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_lavae	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_lavae	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_shadow_trap	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_shadow_trap	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_shadow_pillar	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_shadow_pillar_spell	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_tumbleweed	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_tumbleweed	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/mod_hardmode_deathcursedequip	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_body	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_head	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip_hands	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    mod_hardmode_deathcursedequip	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    deathcurselight2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/oceanshadowcreature2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    oceanhorror2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/torchfireprojectile2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    torchfireprojectile2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/moonstormmarker2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    moonstormmarker2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/malbatross_feather2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    malbatross_feather2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    goose_feather2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowhutch2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowhutch2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/devilfruits2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_fig	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_garlic	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_tomato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_berries	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pumpkin	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pepper	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_carrot	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_wormlight_lesser	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_kelp	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_asparagus	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_durian	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_watermelon	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_corn	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_red_cap	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cave_banana	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_blue_cap	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_eggplant	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_pomegranate	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_dragonfruit	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cactus_meat	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_cutlichen	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_rock_avocado_fruit_ripe	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_onion	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_lightbulb	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_green_cap	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_potato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_fruit2hm_berries_juicy	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/devilplants2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush2	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pumpkin	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_bananabush	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_oceanvine	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_red_mushroom	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_oasis_cactus	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_carrot	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush_juicy	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_durian	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_potato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_berrybush	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pomegranate	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_blue_mushroom	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_pepper	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_watermelon	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_rock_avocado_bush	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_tomato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_asparagus	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_bullkelp_plant	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_dragonfruit	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_wormlight_plant	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_cactus	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_onion	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_corn	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_garlic	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_farm_plant_eggplant	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    devil_plant2hm_green_mushroom	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/groundpoundringfx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    groundpoundring_fx2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/reticulearc	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulearc	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticulearcping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/reticuleaoe	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmall	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummon	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe_1_6	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe_1d2_12	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoe5line	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultvolley	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultelementalvolley	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultwakeup	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmallping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummonping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping_1_6	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping_1d2_12	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeping5line	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefiretarget_1ping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeghosttarget_ping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultvolleyping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecatapultwakeupping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoewinonaengineeringping	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoehostiletarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefriendlytarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoecctarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesmallhostiletarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget_1	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoesummontarget_1d2	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeshadowtarget_6	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoefiretarget_1	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoeghosttarget	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    reticuleaoehostiletarget_1d25	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/pirate_stash2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    pirate_stash2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowchessicon2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowchessicon2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/backpackicon2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    backpackicon2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/townportaltalisman2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    townportaltalisman2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/walrus_camp2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    walrus_camp2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_soul2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_soul2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_soul_bottle2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_soul_bottle2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/player_tomb2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_tomb2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    player_tomb2hm_placer	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/tomb_plant2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_randomseed	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_corn	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_onion	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pomegranate	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_garlic	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_tomato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_dragonfruit	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pumpkin	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_pepper	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_carrot	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_durian	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_watermelon	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_eggplant	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_asparagus	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_plant2hm_potato	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/tomb_weed2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_ivy	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_tillweed	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_forgetmelots	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    tomb_weed2hm_weed_firenettle	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/dirt2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    dirt2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/classified2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    classified2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/healthregenbuff2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    healthregenbuff2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/food2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    smallcandy2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering prefab file: prefabs/shadowmeteor2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	    shadowmeteor2hm	
+[00:00:18]: Mod: workshop-2886753796 (󰀩 为爽而虐/暗影世界)	  Registering default mod prefab	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Registering prefabs	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering prefab file: prefabs/dychealthbar	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_damagedisplay	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbarchild	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	    dyc_healthbar	
+[00:00:19]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Registering default mod prefab	
+[00:00:19]: 	LOAD BE	
+[00:00:33]: 	LOAD BE: done	
+[00:00:33]: Begin Session: 41C5138A00B8AB85
+[00:00:33]: saving to server_temp/server_save	
+[00:00:34]: OVERRIDE: setting	healthpenalty	to	always	
+[00:00:34]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:00:34]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:00:34]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:00:34]: MiniMapComponent::AddAtlas( ../mods/workshop-2886753796/images/map_icons/tomb_repair.xml )
+[00:00:34]: Loading 19 new character(s)	
+[00:00:36]: Total 19 character(s) loaded	
+[00:00:38]: Loading Nav Grid	
+[00:00:38]: World generated on build 657420 with save version: 5.151, using seed: 1443033183	
+[00:00:38]: setting 	summerlength	15	
+[00:00:38]: setting 	cavemoonphase	new	
+[00:00:38]: setting 	iscavefullmoon	false	
+[00:00:38]: setting 	isnightmaredawn	false	
+[00:00:38]: setting 	elapseddaysinseason	0	
+[00:00:38]: setting 	isfullmoon	false	
+[00:00:38]: setting 	moisture	3.1583471298218	
+[00:00:38]: setting 	springlength	20	
+[00:00:38]: setting 	islunarhailing	false	
+[00:00:38]: setting 	isnightmarewild	false	
+[00:00:38]: setting 	nightmaretimeinphase	0	
+[00:00:38]: setting 	precipitationrate	0	
+[00:00:38]: setting 	iswet	false	
+[00:00:38]: setting 	isnewmoon	false	
+[00:00:38]: setting 	israining	false	
+[00:00:38]: setting 	iswinter	false	
+[00:00:38]: setting 	isnightmarewarn	false	
+[00:00:38]: setting 	precipitation	none	
+[00:00:38]: setting 	iscavewaxingmoon	true	
+[00:00:38]: setting 	isacidraining	false	
+[00:00:38]: setting 	moonphase	new	
+[00:00:38]: setting 	remainingdaysinseason	20	
+[00:00:38]: setting 	temperature	33.891885084862	
+[00:00:38]: setting 	wetness	0	
+[00:00:38]: setting 	cycles	0	
+[00:00:38]: setting 	moistureceil	680.47265625	
+[00:00:38]: setting 	isday	true	
+[00:00:38]: setting 	winterlength	15	
+[00:00:38]: setting 	season	autumn	
+[00:00:38]: setting 	iswaxingmoon	true	
+[00:00:38]: setting 	isalterawake	false	
+[00:00:38]: setting 	isnightmarecalm	false	
+[00:00:38]: setting 	isnight	false	
+[00:00:38]: setting 	isdusk	false	
+[00:00:38]: setting 	isspring	false	
+[00:00:38]: setting 	isautumn	true	
+[00:00:38]: setting 	iscaveday	true	
+[00:00:38]: setting 	lunarhaillevel	0	
+[00:00:38]: setting 	pop	0.0046414019737796	
+[00:00:38]: setting 	snowlevel	0	
+[00:00:38]: setting 	issnowcovered	false	
+[00:00:38]: setting 	autumnlength	20	
+[00:00:38]: setting 	phase	day	
+[00:00:38]: setting 	nightmaretime	0	
+[00:00:38]: setting 	issnowing	false	
+[00:00:38]: setting 	iscavedusk	false	
+[00:00:38]: setting 	nightmarephase	none	
+[00:00:38]: setting 	timeinphase	0.052650133768717	
+[00:00:38]: setting 	seasonprogress	0.5	
+[00:00:38]: setting 	iscavenight	false	
+[00:00:38]: setting 	iscavenewmoon	false	
+[00:00:38]: setting 	issummer	false	
+[00:00:38]: setting 	cavephase	day	
+[00:00:38]: setting 	time	0.026325066884359	
+[00:00:38]: OVERRIDE: setting	ghostenabled	to	always	
+[00:00:38]: OVERRIDE: setting	basicresource_regrowth	to	none	
+[00:00:38]: OVERRIDE: setting	portalresurection	to	none	
+[00:00:38]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:00:38]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:00:41]: Could not find anim [idle_loop] in bank [sewing_mannequin]
+[00:00:52]: Reconstructing topology	
+[00:00:52]: 	...Sorting points	
+[00:00:52]: 	...Sorting edges	
+[00:00:52]: 	...Connecting nodes	
+[00:00:52]: 	...Validating connections	
+[00:00:52]: 	...Housekeeping	
+[00:00:52]: 	...Done!	
+[00:00:52]: 1 uploads added to server. From server_temp
+[00:00:52]: About to start a shard with these settings:
+[00:00:52]:   ShardName: [SHDMASTER]
+[00:00:52]:   ShardID: 1
+[00:00:52]:   ShardRole: MASTER
+[00:00:52]:   MasterHost: (null)
+[00:00:52]:   MasterBind: 127.0.0.1
+[00:00:52]:   MasterPort: 10888
+[00:00:52]: [Shard] Starting master server
+[00:00:52]: [Warning] Could not confirm port 10888 is open in the firewall. 
+[00:00:52]: [Shard] Shard server started on port: 10888
+[00:00:52]: [IPC] Signal 'DST_Master_Ready' opened  #0000000000000954
+[00:00:52]: [IPC] Sending signal... #0000000000000954
+[00:00:52]: Telling Client our new session identifier: 41C5138A00B8AB85
+[00:00:52]: Check for write access: TRUE
+[00:00:52]: Check for read access: TRUE
+[00:00:52]: Available disk space for save files: 38119 MB
+[00:00:52]: ModIndex: Load sequence finished successfully.	
+[00:00:52]: Reset() returning
+[00:00:54]: Validating portal[2] <-> 2684901388[2] (inactive)	
+[00:00:54]: Validating portal[8] <-> 2684901388[8] (inactive)	
+[00:00:54]: Validating portal[5] <-> 2684901388[5] (inactive)	
+[00:00:54]: Validating portal[4] <-> 2684901388[4] (inactive)	
+[00:00:55]: Validating portal[7] <-> 2684901388[7] (inactive)	
+[00:00:55]: Validating portal[3] <-> 2684901388[3] (inactive)	
+[00:00:55]: Validating portal[1] <-> 2684901388[1] (inactive)	
+[00:00:55]: Validating portal[9] <-> 2684901388[9] (inactive)	
+[00:00:55]: Validating portal[10] <-> 2684901388[10] (inactive)	
+[00:00:55]: Validating portal[6] <-> 2684901388[6] (inactive)	
+[00:00:56]: Server registered via geo DNS in ap-east-1
+[00:00:56]: Sim paused
+[00:01:03]: [Shard] Secondary shard Caves(2684901388) connected: [LAN] 127.0.0.1
+[00:01:25]: [Shard] Secondary Caves(2684901388) ready!
+[00:01:25]: World 2684901388 is now connected	
+[00:01:25]: [SyncWorldSettings] Sending master world option ghostsanitydrain = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option darkness = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option resettime = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option hunger = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option healthpenalty = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option temperaturedamage = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option spawnmode = fixed to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option shadowcreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option ghostenabled = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option brightmarecreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option lessdamagetaken = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option portalresurection = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option basicresource_regrowth = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option krampus = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Sending master world option dropeverythingondespawn = default to secondary shards.	
+[00:01:25]: Validating portal[2] <-> 2684901388[2] (disabled)	
+[00:01:25]: Validating portal[8] <-> 2684901388[8] (disabled)	
+[00:01:25]: Validating portal[5] <-> 2684901388[5] (disabled)	
+[00:01:25]: Validating portal[4] <-> 2684901388[4] (disabled)	
+[00:01:25]: Validating portal[7] <-> 2684901388[7] (disabled)	
+[00:01:25]: Validating portal[3] <-> 2684901388[3] (disabled)	
+[00:01:25]: Validating portal[1] <-> 2684901388[1] (disabled)	
+[00:01:25]: Validating portal[9] <-> 2684901388[9] (disabled)	
+[00:01:25]: Validating portal[10] <-> 2684901388[10] (disabled)	
+[00:01:25]: Validating portal[6] <-> 2684901388[6] (disabled)	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option ghostsanitydrain = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option darkness = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option resettime = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option hunger = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option healthpenalty = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option temperaturedamage = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option spawnmode = fixed to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option shadowcreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option ghostenabled = always to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option brightmarecreatures = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option lessdamagetaken = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option portalresurection = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option basicresource_regrowth = none to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option krampus = default to secondary shards.	
+[00:01:25]: [SyncWorldSettings] Resyncing master world option dropeverythingondespawn = default to secondary shards.	
+[00:01:27]: New incoming connection 127.0.0.1|59044 <4776937869640692856>
+[00:01:27]: Client connected from [LAN] 127.0.0.1|59044 <4776937869640692856>
+[00:01:27]: ValidateGameSessionToken GUID<4776937869640692856>
+[00:01:28]: Client authenticated: (KU_66iaM7Lu) jmw
+[00:01:28]: [Steam] Authenticated host '76561199182181803'
+[00:01:29]: There is no active event to validate against.
+[00:01:29]: [Shard] Read save location file for (KU_66iaM7Lu)
+[00:03:23]: Resuming user: session/41C5138A00B8AB85/A7GODCI5GTBO/0000000003
+[00:03:23]: Spawning player at: [Load] (-1166.00, 0.00, 346.00)	
+[00:03:23]: Sim unpaused
+[00:03:25]: Validating portal[2] <-> 2684901388[2] (disabled)	
+[00:03:25]: Validating portal[8] <-> 2684901388[8] (disabled)	
+[00:03:25]: Validating portal[5] <-> 2684901388[5] (disabled)	
+[00:03:25]: Validating portal[4] <-> 2684901388[4] (disabled)	
+[00:03:25]: Validating portal[7] <-> 2684901388[7] (disabled)	
+[00:03:25]: Validating portal[3] <-> 2684901388[3] (disabled)	
+[00:03:25]: Validating portal[1] <-> 2684901388[1] (disabled)	
+[00:03:25]: Validating portal[9] <-> 2684901388[9] (disabled)	
+[00:03:25]: Validating portal[10] <-> 2684901388[10] (disabled)	
+[00:03:25]: Validating portal[6] <-> 2684901388[6] (disabled)	
+[00:04:00]: [P2P] Session request for '76561199225413155'
+[00:04:15]: [P2P] Create session: 221.155.2.57|1 '76561199225413155'
+[00:04:15]: [P2P] Received from 221.155.2.57|1 '76561199225413155'
+[00:04:15]: [P2P] Sent to 221.155.2.57|1 '76561199225413155'
+[00:04:26]: Server Autopaused	
+[00:04:39]: New incoming connection 221.155.2.57|1 <8058693951213754049>
+[00:04:41]: Client connected from 221.155.2.57|1 <8058693951213754049>
+[00:04:41]: ValidateGameSessionToken GUID<8058693951213754049>
+[00:04:42]: Client authenticated: (KU_LI3oFQ30) 巴巴爸222
+[00:04:46]: [Steam] SendUserConnectAndAuthenticate for '76561199225413155'
+[00:04:46]: [Steam] Authenticated client '76561199225413155'
+[00:04:48]: There is no active event to validate against.
+[00:04:48]: [Shard] Read save location file for (KU_LI3oFQ30)
+[00:04:52]: Server Unpaused	
+[00:07:08]: Resuming user: session/41C5138A00B8AB85/A7IL43P3R860
+[00:07:18]: Spawn request: wortox from 巴巴爸222
+[00:07:18]: Skin request: (wortox_original) (body_wortox_original) (hand_wanda_formal) (legs_wortox_original) (feet_wolfgang_ice)
+[00:07:18]: Skill Selection request: 127924736
+[00:07:18]: Spawning player at: [Fixed] (-1166.00, 0.00, 346.00)	
+[00:07:18]: Serializing user: session/41C5138A00B8AB85/A7IL43P3R860/0000000004
+[00:07:18]: Warning: maxsize	1.#INF	not found in STACK_SIZE_CODES. Using default value.	
+[00:07:24]: ValidateCharacterData failed for userid KU_LI3oFQ30 as wortox: Too many allocated points for skillxp: 15 > 5.	
+[00:08:37]: Validating portal[2] <-> 2684901388[2] (disabled)	
+[00:08:37]: Validating portal[8] <-> 2684901388[8] (disabled)	
+[00:08:37]: Validating portal[5] <-> 2684901388[5] (disabled)	
+[00:08:37]: Validating portal[4] <-> 2684901388[4] (disabled)	
+[00:08:37]: Validating portal[7] <-> 2684901388[7] (disabled)	
+[00:08:37]: Validating portal[3] <-> 2684901388[3] (disabled)	
+[00:08:37]: Validating portal[1] <-> 2684901388[1] (disabled)	
+[00:08:37]: Validating portal[9] <-> 2684901388[9] (disabled)	
+[00:08:37]: Validating portal[10] <-> 2684901388[10] (disabled)	
+[00:08:37]: Validating portal[6] <-> 2684901388[6] (disabled)	
+[00:10:18]: Could not find anim [spawn] in bank [squiderp]
+[00:11:38]: Available disk space for save files: 33483 MB
+[00:11:39]: Serializing user: session/41C5138A00B8AB85/A7GODCI5GTBO/0000000004
+[00:11:39]: Serializing user: session/41C5138A00B8AB85/A7IL43P3R860/0000000004
+[00:11:40]: Serializing world: session/41C5138A00B8AB85/0000000004
+[00:13:15]: Could not find anim [death] in bank [ghost]
+[00:13:15]: Serializing user: session/41C5138A00B8AB85/A7IL43P3R860/0000000005
+[00:13:47]: [Steam] SendUserDisconnect for '76561199182181803'
+[00:13:47]: [Shard] (KU_66iaM7Lu) disconnected from [SHDMASTER](1)
+[00:13:47]: [IPC] Received shutdown signal.
+[00:13:47]: Available disk space for save files: 33454 MB
+[00:13:47]: Serializing user: session/41C5138A00B8AB85/A7GODCI5GTBO/0000000005
+[00:13:47]: Serializing user: session/41C5138A00B8AB85/A7IL43P3R860/0000000005
+[00:13:48]: Serializing world: session/41C5138A00B8AB85/0000000005
+[00:13:48]: Removing server from lobby
+[00:13:48]: [Shard] Stopping shard mode
+[00:13:48]: [Steam] SendUserDisconnect for ''
+[00:13:48]: [Steam] SendUserDisconnect for '76561199225413155'
+[00:13:48]: Collecting garbage...
+[00:13:49]: lua_gc took 0.55 seconds
+[00:13:49]: ~ShardLuaProxy()
+[00:13:49]: ~cEventLeaderboardProxy()
+[00:13:49]: ~ItemServerLuaProxy()
+[00:13:49]: ~InventoryLuaProxy()
+[00:13:49]: ~NetworkLuaProxy()
+[00:13:49]: ~SimLuaProxy()
+[00:13:49]: Cancelling LuaQueryCallback handle [12]
+[00:13:49]: Cancelling LuaQueryCallback handle [13]
+[00:13:50]: lua_close took 1.03 seconds
+[00:13:50]: CurlRequestManager::ClientThread::Main() complete
+[00:13:50]: HttpClient2 discarded 0 callbacks.
+[00:13:50]: Shutting down

@@ -1,0 +1,12 @@
+[00:01:19]: [Join Announcement] 巴巴爸222
+[00:01:45]: [Join Announcement] 巴巴爸222
+[00:02:52]: [Join Announcement] jmw
+[00:03:16]: [Leave Announcement] 巴巴爸222
+[00:04:35]: [Join Announcement] 巴巴爸222
+[00:43:47]: [Death Announcement] jmw 死于： 爬行恐惧。他变成了可怕的鬼魂！
+[00:46:18]: [Skin Announcement] 巴巴爸222 hand_longgloves_white_pure
+[00:48:31]: [Leave Announcement] jmw
+[00:57:10]: [Join Announcement] jmw
+[00:57:37]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[00:58:25]: [Leave Announcement] jmw
+[00:58:39]: [Leave Announcement] 巴巴爸222

@@ -1,0 +1,2005 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 55%
+	Available Physical Memory: 7224m/16235m
+	Available Page File: 6563m/17259m
+	Available Virtual Memory: 134213453m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 37m
+	Working Set Size: 37m
+	Quota Peak Page Pool Usage: 260k
+	Quota Page Pool Usage: 257k
+	Quota Peak Non Paged Pool Usage:19k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 677386
+[00:00:00]: Current time: Sat Jul 19 17:45:18 2025
+
+[00:00:00]: Don't Starve Together: 677386 WIN32_STEAM
+[00:00:00]: Build Date: 3402
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 19097922
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1221916075/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (19768)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:1.35
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: THREAD - started 'IC' (19620)
+[00:00:00]: Texture Streaming: ENABLED
+[00:00:00]: Texture Streaming: DISABLED
+[00:00:00]: Threaded Renderer: ENABLED
+[00:00:00]: THREAD - started 'SimUpdateThread' (4744)
+[00:00:00]: THREAD - started 'RenderThread' (14028)
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: [Warning] Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is not setup in the firewall.
+[00:00:00]: [Warning] Add failed: 0x80070005
+[00:00:00]: THREAD - started 'StreamInput' (15028)
+[00:00:00]: loaded ping_cache
+[00:00:00]: Offline user ID: OU_76561199182181803
+[00:00:00]: Cached userid loaded:
+[00:00:00]: SteamID: 76561199182181803
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (23176)
+[00:00:00]: THREAD - started 'AsynTextureLoadthread' (14040)
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版 Insider Preview
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      1920 x 1080 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               60
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: WindowManager::Initialize
+[00:00:00]: CreateWindow: Requesting 1600,811 - 5/6/5 - -1/-1/-1 - 0
+[00:00:01]: CreateEGLContext: 12 configs found
+[00:00:01]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:01]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:01]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:01]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:01]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:01]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:01]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:01]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:01]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:01]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:01]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:01]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:01]: RestoreWindowPosition
+[00:00:01]:    Saved Client Pos (0 x 29)
+[00:00:01]:    Adjusted Window Pos (-12 x -23)
+[00:00:01]: EnsureWindowOnScreen
+[00:00:01]:    All good.
+[00:00:02]: SetCommonDefaultControlMapping
+[00:00:02]:    X-pos and Y-pos available (Left Stick)
+[00:00:02]:    X-rot and Y-rot available (Right Stick)
+[00:00:02]: GLInfo
+[00:00:02]: ~~~~~~
+[00:00:02]: GL_VENDOR: Google Inc.
+[00:00:02]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+[00:00:02]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:02]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:02]: OpenGL extensions (19, 19):
+[00:00:02]: GL_ANGLE_depth_texture
+[00:00:02]: GL_ANGLE_framebuffer_blit
+[00:00:02]: GL_ANGLE_framebuffer_multisample
+[00:00:02]: GL_ANGLE_instanced_arrays
+[00:00:02]: GL_ANGLE_pack_reverse_row_order
+[00:00:02]: GL_ANGLE_texture_compression_dxt3
+[00:00:02]: GL_ANGLE_texture_compression_dxt5
+[00:00:02]: GL_ANGLE_texture_usage
+[00:00:02]: GL_ANGLE_translated_shader_source
+[00:00:02]: GL_EXT_read_format_bgra
+[00:00:02]: GL_EXT_robustness
+[00:00:02]: GL_EXT_texture_compression_dxt1
+[00:00:02]: GL_EXT_texture_format_BGRA8888
+[00:00:02]: GL_EXT_texture_storage
+[00:00:02]: GL_OES_get_program_binary
+[00:00:02]: GL_OES_packed_depth_stencil
+[00:00:02]: GL_OES_rgb8_rgba8
+[00:00:02]: GL_OES_standard_derivatives
+[00:00:02]: GL_OES_texture_npot
+[00:00:02]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:02]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:02]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:02]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:02]: GL_MAX_VARYING_VECTORS = 10
+[00:00:02]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:02]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:02]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:02]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:02]: THREAD - started 'WindowsInputManager' (6196)
+[00:00:02]: 4 compressed texture formats
+[00:00:02]: texture format 0x83f0
+[00:00:02]: texture format 0x83f1
+[00:00:02]: texture format 0x83f2
+[00:00:02]: texture format 0x83f3
+[00:00:02]: Renderer initialize: Okay
+[00:00:02]: AnimManager initialize: Okay
+[00:00:03]: Buffers initialize: Okay
+[00:00:03]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:03]: GameSpecific initialize: Okay
+[00:00:03]: cGame::StartPlaying
+[00:00:03]: AppVersion::GetArchitecture() x64
+[00:00:03]: LOADING LUA
+[00:00:03]: DoLuaFile scripts/main.lua
+[00:00:03]: DoLuaFile loading buffer scripts/main.lua
+[00:00:03]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:05]:   taskgrouplist:	default	联机版	
+[00:00:05]:   taskgrouplist:	classic	经典	
+[00:00:05]:   taskgrouplist:	cave_default	地下	
+[00:00:05]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:05]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:05]: Running main.lua
+	
+[00:00:05]: loaded modindex	
+[00:00:05]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:06]: ModIndex: Beginning normal load sequence.
+	
+[00:00:06]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:13]: LOADING LUA SUCCESS
+[00:00:13]: PlayerDeaths loaded morgue	6732	
+[00:00:13]: PlayerHistory loaded player_history (v2) len:222	
+[00:00:13]: ServerPreferences loaded server_preferences	2	
+[00:00:13]: ConsoleScreenSettings loaded consolescreen	948	
+[00:00:13]: bloom_enabled	true	
+[00:00:13]: EnableShadeRenderer: 	true	
+[00:00:13]: loaded shardsaveindex	
+[00:00:13]: OnFilesLoaded()	
+[00:00:13]: OnUpdatePurchaseStateComplete	
+[00:00:13]: Klump load on boot started.	
+[00:00:13]: Klump files loaded: 	0	
+[00:00:15]: 	Load FE	
+[00:00:17]: 	Load FE: done	
+[00:00:17]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:17]: THREAD - started 'FilesExistAsyncThread' (5172)
+[00:00:17]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:17]: FilesExistAsyncThread started (27141 files)...
+[00:00:17]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:17]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=677386	
+[00:00:17]: Check for write access: TRUE
+[00:00:17]: Check for read access: TRUE
+[00:00:17]: Available disk space for save files: 30137 MB
+[00:00:17]: ModIndex: Load sequence finished successfully.	
+[00:00:17]: Reset() returning
+[00:00:18]: Do AutoLogin	
+[00:00:18]: [Steam] Auth Session Ticket requested...
+[00:00:18]: [Steam] Got Auth Session Ticket
+[00:00:18]: [MOTD] Done Loading.	
+[00:00:18]: [MOTD] Downloading image for box7 from https://klei-motd.klei.com/dst/kfest2025/steam/schinese/wx-wicker-MOTD_31f35.tex
+[00:00:20]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box7.tex
+[00:00:20]: [200] Account Communication Success (3)
+[00:00:20]: Logging in as KU_66iaM7Lu
+[00:00:22]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/pricing_cache
+[00:00:22]: There is no active event to get the status of.
+[00:00:22]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:1:1, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:1:1, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:1:1, 981702:0
+[00:00:24]: could not load pending_keyvalues_prod
+[00:00:25]: loaded inventory_cache_prod
+[00:00:25]: using inventory state token from cached file
+[00:00:28]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:00:28]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:00:28]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:28]: [Workshop] ModQuery got 49 results
+[00:00:28]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:28]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:28]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:28]: [Workshop] ItemQuery finished downloading everything
+[00:00:41]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_66iaM7Lu","Modified":1752918358.9515011,"ItemID":109696530867764522}
+
+[00:00:58]: ... FilesExistAsyncThread complete
+[00:00:59]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:59]: [Workshop] ModQuery got 49 results
+[00:00:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:59]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:59]: [Workshop] ItemQuery finished downloading everything
+[00:02:16]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:16]: [Workshop] ModQuery got 49 results
+[00:02:16]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:16]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:16]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:16]: [Workshop] ItemQuery finished downloading everything
+[00:02:19]: Getting display mode: Querying display 1 [of 1]
+[00:02:19]: 	Failed getting settings for display 1. Trying again with default
+[00:02:19]: 	\: 32758, 331802808, 331802448
+[00:02:36]: Small Textures: DISABLED
+[00:02:36]: EnableShadeRenderer: 	true	
+[00:02:36]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:36]: [Workshop] ModQuery got 49 results
+[00:02:36]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:36]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:36]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:36]: [Workshop] ItemQuery finished downloading everything
+[00:02:59]: Getting top mod details...
+[00:02:59]: Frontend-Unloading mod 'all'.	
+[00:02:59]: GOT top mod details...50
+[00:02:59]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:59]: [Workshop] ModQuery got 49 results
+[00:02:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:59]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:59]: [Workshop] ItemQuery finished downloading everything
+[00:02:59]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:59]: [Workshop] ModQuery got 49 results
+[00:02:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:59]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:59]: [Workshop] ItemQuery finished downloading everything
+[00:03:59]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:03:59]: [Workshop] ModQuery got 49 results
+[00:03:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:03:59]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:03:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:59]: [Workshop] ItemQuery finished downloading everything
+[00:04:59]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:59]: [Workshop] ModQuery got 49 results
+[00:04:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:59]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:59]: [Workshop] ItemQuery finished downloading everything
+[00:05:09]: [Workshop] DownloadPublishedFile [5] 2886753796
+[00:05:09]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:09]: [Workshop] ModQuery got 49 results
+[00:05:09]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:09]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:09]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:09]: [Workshop] ItemQuery finished downloading everything
+[00:05:09]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:09]: [Workshop] ModQuery got 49 results
+[00:05:09]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:09]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:09]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:09]: [Workshop] ItemQuery finished downloading everything
+[00:05:11]: [Workshop] OnDownloadPublishedUGCFile [1] 2886753796
+[00:05:16]: FrontendLoadMod	workshop-2510473186	
+[00:05:16]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:05:16]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:05:16]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:05:16]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:16]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:05:16]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:21]: FrontendLoadMod	workshop-1207269058	
+[00:05:21]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:05:21]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:05:21]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:05:21]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:21]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:05:21]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:24]: FrontendLoadMod	workshop-3044756151	
+[00:05:24]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:05:24]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:05:24]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:05:24]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:24]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:05:24]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:27]: FrontendLoadMod	workshop-2764346098	
+[00:05:27]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:05:27]: Fontend-Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:05:27]: Mod: workshop-2764346098 (BUFF计时器)	Loading modservercreationmain.lua	
+[00:05:27]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:27]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:05:27]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:31]: FrontendLoadMod	workshop-661253977	
+[00:05:31]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:05:31]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:05:31]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:05:31]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:31]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:05:31]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:35]: FrontendLoadMod	workshop-1699194522	
+[00:05:35]: loaded mod_config_data/modconfiguration_workshop-1699194522	
+[00:05:35]: Fontend-Loading mod: workshop-1699194522 ([DST] 神话人物) Version:10.1	
+[00:05:35]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modservercreationmain.lua	
+[00:05:35]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:35]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modworldgenmain.lua	
+[00:05:35]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:37]: Frontend-Unloading mod 'workshop-1699194522'.	
+[00:05:38]: FrontendLoadMod	workshop-1699194522	
+[00:05:38]: loaded mod_config_data/modconfiguration_workshop-1699194522	
+[00:05:38]: Fontend-Loading mod: workshop-1699194522 ([DST] 神话人物) Version:10.1	
+[00:05:38]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modservercreationmain.lua	
+[00:05:38]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:38]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modworldgenmain.lua	
+[00:05:38]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:39]: FrontendLoadMod	workshop-1991746508	
+[00:05:39]: loaded mod_config_data/modconfiguration_workshop-1991746508	
+[00:05:39]: Fontend-Loading mod: workshop-1991746508 ([DST] 神话书说) Version:9.10.27.3	
+[00:05:39]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modservercreationmain.lua	
+[00:05:39]: Mod: workshop-1991746508 ([DST] 神话书说)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:39]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modworldgenmain.lua	
+[00:05:43]: FrontendLoadMod	workshop-2334209327	
+[00:05:43]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:43]: Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b	
+[00:05:43]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modservercreationmain.lua	
+[00:05:43]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:43]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:43]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modworldgenmain.lua	
+[00:05:43]: modimport: ../mods/workshop-2334209327/hof_init/world/hof_worldgen	
+[00:05:43]: modimport: ../mods/workshop-2334209327/hof_init/misc/hof_tuning	
+[00:05:45]: Frontend-Unloading mod 'workshop-2334209327'.	
+[00:05:45]: FrontendLoadMod	workshop-2334209327	
+[00:05:45]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:45]: Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b	
+[00:05:45]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modservercreationmain.lua	
+[00:05:45]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:45]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:05:45]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modworldgenmain.lua	
+[00:05:45]: modimport: ../mods/workshop-2334209327/hof_init/world/hof_worldgen	
+[00:05:45]: modimport: ../mods/workshop-2334209327/hof_init/misc/hof_tuning	
+[00:05:45]: [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined	
+[00:05:45]: @scripts/stacktrace.lua:130 in (global) StackTraceToLog (Lua) <129-132>
+@scripts/util.lua:794 in () ? (Lua) <794-794>
+   msg = [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined
+@=[C]:-1 in (global) assert (C) <-1--1>
+@scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+   tile_name = HOF_FIELDS
+   range = table: 000000001CA31080
+   old_static_id = 65
+@scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000001E0294B0
+   ground_tile_def = table: 000000001E0281F0
+   minimap_tile_def = table: 000000001E0282E0
+   turf_def = table: 000000001E028330
+@scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000001E0294B0
+   ground_tile_def = table: 000000001E0281F0
+   minimap_tile_def = table: 000000001E0282E0
+   turf_def = table: 000000001E028330
+@../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+   _G = table: 0000000015EDE1A0
+   require = function - ../mods/workshop-1991746508/modworldgenmain.lua:10
+   LAYOUT = table: 00000000167AB810
+   GROUND = table: 00000000167A7760
+   LOCKS = table: 000000001D4AFCB0
+   KEYS = table: 000000001D4900E0
+   LOCKS_KEYS = table: 000000001D491260
+   Layouts = table: 00000000173AE240
+   StaticLayout = table: 00000000173AE1A0
+   TheArchitectPack = nil
+   NotEnoughTurfs = nil
+@=[C]:-1 in (global) xpcall (C) <-1--1>
+@scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   fnenv = table: 000000001D3F1340
+@scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   env = table: 000000001D3F1340
+   mainfile = modworldgenmain.lua
+   safe = true
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   status = nil
+   r = nil
+@scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   initenv = table: 000000001E15A370
+   env = table: 000000001D3F1340
+   frontend_env = table: 000000001D3F6A70
+   loadmsg = Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b
+   oldpath = scripts\?.lua;scriptlibs\?.lua
+@scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+   self =
+      downloading_mods_count = 1
+      out_of_date_badge = Image - images/frontend.xml:circle_red.tex
+      parent = mods_root
+      last_server_modname = workshop-2334209327
+      currentmodname = workshop-2334209327
+      dependency_queue = table: 000000005F809360
+      detaildesc = Text - 
+      shown = true
+      enabled = true
+      updateallenabled = false
+      last_mod_click_time = 346000
+      modsorderupdatetask = PERIODIC updatemodsorder: 0.066667
+      mods_scroll_list = TrueScrollList
+      tooltip = Text - 
+      workshopupdatetask = PERIODIC updateforworkshop: 60.000000
+      updateallbutton = BUTTON
+      focus_forward = MENU
+      modnames_server = table: 0000000070BBAAA0
+      name = ModsTab
+      optionwidgets_client = userdata: 000000001D26ED98
+      detailcompatibility = Text - 与《饥荒：联机版》兼容。
+      detaildesc_empty = Text - 你没有安装server 模组。可以从Steam 创意工坊下载模组。
+      optionwidgets_server = userdata: 000000001D26E858
+      detailtitle = Text - 
+  
+[00:05:45]: stack traceback:
+	scripts/util.lua:794 in () ? (Lua) <794-794>
+	=[C]:-1 in (global) assert (C) <-1--1>
+	scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+	scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+	scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+	../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+	=[C]:-1 in (global) xpcall (C) <-1--1>
+	scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+	scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+	scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+	scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+	scripts/widgets/redux/modstab.lua:1211 in (method) EnableModDependencies (Lua) <1207-1214>
+	...
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (field) OnControl (Lua) <124-138>
+	scripts/screens/redux/servercreationscreen.lua:788 in (method) OnControl (Lua) <787-820>
+	scripts/frontend.lua:428 in (method) OnControl (Lua) <412-489>
+	scripts/input.lua:166 in (method) OnControl (Lua) <163-170>	
+[00:05:45]: MOD ERROR: workshop-2334209327 (Heap of Foods (更多料理)): Mod: workshop-2334209327 (Heap of Foods (更多料理))	
+[00:05:45]: FrontendLoadMod	workshop-2791585903	
+[00:05:45]: Could not load mod_config_data/modconfiguration_workshop-2791585903	
+[00:05:45]: Fontend-Loading mod: workshop-2791585903 (Heap of Foods CN) Version:2025.05.25	
+[00:05:45]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modservercreationmain.lua	
+[00:05:45]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:05:45]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modworldgenmain.lua	
+[00:05:45]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:05:55]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:55]: [Workshop] ModQuery got 49 results
+[00:05:55]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:55]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:55]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:55]: [Workshop] ItemQuery finished downloading everything
+[00:06:01]: FrontendLoadMod	workshop-2208128427	
+[00:06:01]: loaded mod_config_data/modconfiguration_workshop-2208128427	
+[00:06:01]: Fontend-Loading mod: workshop-2208128427 (Loot Pump) Version:1.10	
+[00:06:01]: Mod: workshop-2208128427 (Loot Pump)	Loading modservercreationmain.lua	
+[00:06:01]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:06:01]: Mod: workshop-2208128427 (Loot Pump)	Loading modworldgenmain.lua	
+[00:06:01]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:04]: FrontendLoadMod	workshop-2963181191	
+[00:06:04]: loaded mod_config_data/modconfiguration_workshop-2963181191	
+[00:06:04]: Fontend-Loading mod: workshop-2963181191 (暴食灯具(Quagmire Lamp)) Version:0.0.4	
+[00:06:04]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modservercreationmain.lua	
+[00:06:04]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:06:04]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modworldgenmain.lua	
+[00:06:04]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:09]: FrontendLoadMod	workshop-2287303119	
+[00:06:09]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:06:09]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:06:09]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:06:09]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:06:09]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:06:09]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:17]: FrontendLoadMod	workshop-3196403592	
+[00:06:17]: loaded mod_config_data/modconfiguration_workshop-3196403592	
+[00:06:17]: Fontend-Loading mod: workshop-3196403592 (神话补丁) Version:0.8	
+[00:06:17]: Mod: workshop-3196403592 (神话补丁)	Loading modservercreationmain.lua	
+[00:06:17]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:06:17]: Mod: workshop-3196403592 (神话补丁)	Loading modworldgenmain.lua	
+[00:06:17]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:06:18]: FrontendLoadMod	workshop-3014738585	
+[00:06:18]: loaded mod_config_data/modconfiguration_workshop-3014738585	
+[00:06:18]: Fontend-Loading mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂)) Version:0.0.107	
+[00:06:18]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modservercreationmain.lua	
+[00:06:18]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:06:18]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modworldgenmain.lua	
+[00:06:55]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:06:55]: [Workshop] ModQuery got 49 results
+[00:06:55]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:06:55]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:06:55]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:06:55]: [Workshop] ItemQuery finished downloading everything
+[00:07:08]: Frontend-Unloading mod 'all'.	
+[00:07:21]: Getting top mod details...
+[00:07:21]: Frontend-Unloading mod 'all'.	
+[00:07:21]: GOT top mod details...50
+[00:07:21]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:07:21]: [Workshop] ModQuery got 49 results
+[00:07:21]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:07:21]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:07:21]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:07:21]: [Workshop] ItemQuery finished downloading everything
+[00:07:21]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:07:21]: [Workshop] ModQuery got 49 results
+[00:07:21]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:07:21]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:07:21]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:07:21]: [Workshop] ItemQuery finished downloading everything
+[00:08:21]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:08:21]: [Workshop] ModQuery got 49 results
+[00:08:21]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:08:21]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:08:21]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:08:21]: [Workshop] ItemQuery finished downloading everything
+[00:08:42]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:08:42]: [Workshop] ModQuery got 49 results
+[00:08:42]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:08:42]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:08:42]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:08:42]: [Workshop] ItemQuery finished downloading everything
+[00:08:42]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:08:42]: [Workshop] ModQuery got 49 results
+[00:08:42]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:08:42]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:08:42]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:08:42]: [Workshop] ItemQuery finished downloading everything
+[00:08:46]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:08:46]: [Workshop] ModQuery got 49 results
+[00:08:46]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:08:46]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:08:46]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:08:46]: [Workshop] ItemQuery finished downloading everything
+[00:08:46]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:08:46]: [Workshop] ModQuery got 49 results
+[00:08:46]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:08:46]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:08:46]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:08:46]: [Workshop] ItemQuery finished downloading everything
+[00:08:52]: FrontendLoadMod	workshop-2510473186	
+[00:08:52]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:08:52]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:08:52]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:08:52]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:08:52]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:08:52]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:55]: FrontendLoadMod	workshop-2229630615	
+[00:08:55]: loaded mod_config_data/modconfiguration_workshop-2229630615	
+[00:08:55]: Fontend-Loading mod: workshop-2229630615 (New Boat Shapes) Version:2.5.7	
+[00:08:55]: Mod: workshop-2229630615 (New Boat Shapes)	Loading modservercreationmain.lua	
+[00:08:55]: Mod: workshop-2229630615 (New Boat Shapes)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:08:55]: Mod: workshop-2229630615 (New Boat Shapes)	Loading modworldgenmain.lua	
+[00:08:55]: Mod: workshop-2229630615 (New Boat Shapes)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:56]: FrontendLoadMod	workshop-1207269058	
+[00:08:56]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:08:56]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:08:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:08:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:08:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:08:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:58]: FrontendLoadMod	workshop-3044756151	
+[00:08:58]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:08:58]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:08:58]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:08:58]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:08:58]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:08:58]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:01]: FrontendLoadMod	workshop-661253977	
+[00:09:01]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:09:01]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:09:01]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:09:01]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:01]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:09:01]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:03]: FrontendLoadMod	workshop-1392778117	
+[00:09:03]: loaded mod_config_data/modconfiguration_workshop-1392778117	
+[00:09:03]: Fontend-Loading mod: workshop-1392778117 ([DST] 棱镜) Version:7.5.6	
+[00:09:03]: Mod: workshop-1392778117 ([DST] 棱镜)	Loading modservercreationmain.lua	
+[00:09:03]: Mod: workshop-1392778117 ([DST] 棱镜)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:03]: Mod: workshop-1392778117 ([DST] 棱镜)	Loading modworldgenmain.lua	
+[00:09:05]: FrontendLoadMod	workshop-1991746508	
+[00:09:05]: loaded mod_config_data/modconfiguration_workshop-1991746508	
+[00:09:05]: Fontend-Loading mod: workshop-1991746508 ([DST] 神话书说) Version:9.10.27.3	
+[00:09:05]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modservercreationmain.lua	
+[00:09:05]: Mod: workshop-1991746508 ([DST] 神话书说)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:05]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modworldgenmain.lua	
+[00:09:06]: FrontendLoadMod	workshop-1699194522	
+[00:09:06]: loaded mod_config_data/modconfiguration_workshop-1699194522	
+[00:09:06]: Fontend-Loading mod: workshop-1699194522 ([DST] 神话人物) Version:10.1	
+[00:09:06]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modservercreationmain.lua	
+[00:09:06]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:06]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modworldgenmain.lua	
+[00:09:06]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:09]: FrontendLoadMod	workshop-2334209327	
+[00:09:09]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:09:09]: Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b	
+[00:09:09]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modservercreationmain.lua	
+[00:09:09]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:09:09]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:09:09]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modworldgenmain.lua	
+[00:09:09]: modimport: ../mods/workshop-2334209327/hof_init/world/hof_worldgen	
+[00:09:09]: modimport: ../mods/workshop-2334209327/hof_init/misc/hof_tuning	
+[00:09:09]: [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined	
+[00:09:09]: @scripts/stacktrace.lua:130 in (global) StackTraceToLog (Lua) <129-132>
+@scripts/util.lua:794 in () ? (Lua) <794-794>
+   msg = [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined
+@=[C]:-1 in (global) assert (C) <-1--1>
+@scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+   tile_name = HOF_FIELDS
+   range = table: 000000001CA31080
+   old_static_id = 65
+@scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000005FE7A3F0
+   ground_tile_def = table: 000000005FE79FE0
+   minimap_tile_def = table: 000000005FE79EA0
+   turf_def = table: 000000005FE79BD0
+@scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000005FE7A3F0
+   ground_tile_def = table: 000000005FE79FE0
+   minimap_tile_def = table: 000000005FE79EA0
+   turf_def = table: 000000005FE79BD0
+@../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+   _G = table: 0000000015EDE1A0
+   require = function - ../mods/workshop-1991746508/modworldgenmain.lua:10
+   LAYOUT = table: 00000000167AB810
+   GROUND = table: 00000000167A7760
+   LOCKS = table: 000000001D4AFCB0
+   KEYS = table: 000000001D4900E0
+   LOCKS_KEYS = table: 000000001D491260
+   Layouts = table: 00000000173AE240
+   StaticLayout = table: 00000000173AE1A0
+   TheArchitectPack = nil
+   NotEnoughTurfs = nil
+@=[C]:-1 in (global) xpcall (C) <-1--1>
+@scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   fnenv = table: 00000000603EB3E0
+@scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   env = table: 00000000603EB3E0
+   mainfile = modworldgenmain.lua
+   safe = true
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   status = nil
+   r = nil
+@scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   initenv = table: 000000001BA0ADA0
+   env = table: 00000000603EB3E0
+   frontend_env = table: 00000000603EC240
+   loadmsg = Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b
+   oldpath = scripts\?.lua;scriptlibs\?.lua
+@scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+   self =
+      downloading_mods_count = 0
+      out_of_date_badge = Image - images/frontend.xml:circle.tex
+      shown = true
+      last_server_modname = workshop-1699194522
+      currentmodname = workshop-1699194522
+      parent = mods_root
+      detaildesc = Text - 
+      last_mod_click_time = 549000
+      enabled = true
+      updateallenabled = false
+      dependency_queue = table: 000000005CF52420
+      modsorderupdatetask = PERIODIC updatemodsorder: 0.066667
+      mods_scroll_list = TrueScrollList
+      tooltip = Text - 
+      workshopupdatetask = PERIODIC updateforworkshop: 60.000000
+      updateallbutton = BUTTON
+      focus_forward = MENU
+      currentmodtype = server
+      name = ModsTab
+      optionwidgets_client = userdata: 00000000601AAA68
+      slotnum = 100001
+      detaildesc_empty = Text - 你没有安装server 模组。可以从Steam 创意工坊下载模组。
+      optionwidgets_server = userdata: 00000000601AA318
+      modnames_server = table: 0000000070B2FEF0
+      focus_flow = table: 000000006CEB4930
+      modl
+[00:09:09]: stack traceback:
+	scripts/util.lua:794 in () ? (Lua) <794-794>
+	=[C]:-1 in (global) assert (C) <-1--1>
+	scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+	scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+	scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+	../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+	=[C]:-1 in (global) xpcall (C) <-1--1>
+	scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+	scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+	scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+	scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+	scripts/widgets/redux/modstab.lua:1056 in (method) EnableCurrent (Lua) <1017-1061>
+	...
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (field) OnControl (Lua) <124-138>
+	scripts/screens/redux/servercreationscreen.lua:788 in (method) OnControl (Lua) <787-820>
+	scripts/frontend.lua:428 in (method) OnControl (Lua) <412-489>
+	scripts/input.lua:166 in (method) OnControl (Lua) <163-170>	
+[00:09:09]: MOD ERROR: workshop-2334209327 (Heap of Foods (更多料理)): Mod: workshop-2334209327 (Heap of Foods (更多料理))	
+[00:09:09]: FrontendLoadMod	workshop-2791585903	
+[00:09:09]: Could not load mod_config_data/modconfiguration_workshop-2791585903	
+[00:09:09]: Fontend-Loading mod: workshop-2791585903 (Heap of Foods CN) Version:2025.05.25	
+[00:09:09]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modservercreationmain.lua	
+[00:09:09]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:09]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modworldgenmain.lua	
+[00:09:09]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:11]: FrontendLoadMod	workshop-2512988342	
+[00:09:11]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:09:11]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:09:11]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:09:11]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:11]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:09:11]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:13]: FrontendLoadMod	workshop-2208128427	
+[00:09:13]: loaded mod_config_data/modconfiguration_workshop-2208128427	
+[00:09:13]: Fontend-Loading mod: workshop-2208128427 (Loot Pump) Version:1.10	
+[00:09:13]: Mod: workshop-2208128427 (Loot Pump)	Loading modservercreationmain.lua	
+[00:09:13]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:13]: Mod: workshop-2208128427 (Loot Pump)	Loading modworldgenmain.lua	
+[00:09:13]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:15]: FrontendLoadMod	workshop-2963181191	
+[00:09:15]: loaded mod_config_data/modconfiguration_workshop-2963181191	
+[00:09:15]: Fontend-Loading mod: workshop-2963181191 (暴食灯具(Quagmire Lamp)) Version:0.0.4	
+[00:09:15]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modservercreationmain.lua	
+[00:09:15]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:15]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modworldgenmain.lua	
+[00:09:15]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:18]: FrontendLoadMod	workshop-2287303119	
+[00:09:18]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:09:18]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:09:18]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:09:18]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:18]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:09:18]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:22]: FrontendLoadMod	workshop-3196403592	
+[00:09:22]: loaded mod_config_data/modconfiguration_workshop-3196403592	
+[00:09:22]: Fontend-Loading mod: workshop-3196403592 (神话补丁) Version:0.8	
+[00:09:22]: Mod: workshop-3196403592 (神话补丁)	Loading modservercreationmain.lua	
+[00:09:22]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:22]: Mod: workshop-3196403592 (神话补丁)	Loading modworldgenmain.lua	
+[00:09:22]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:23]: FrontendLoadMod	workshop-3014738585	
+[00:09:23]: loaded mod_config_data/modconfiguration_workshop-3014738585	
+[00:09:23]: Fontend-Loading mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂)) Version:0.0.107	
+[00:09:23]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modservercreationmain.lua	
+[00:09:23]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:09:23]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modworldgenmain.lua	
+[00:09:46]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:09:46]: [Workshop] ModQuery got 49 results
+[00:09:46]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:09:46]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:09:46]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:46]: [Workshop] ItemQuery finished downloading everything
+[00:10:00]: Frontend-Unloading mod 'workshop-3014738585'.	
+[00:10:01]: Frontend-Unloading mod 'workshop-3196403592'.	
+[00:10:05]: Frontend-Unloading mod 'workshop-2510473186'.	
+[00:10:06]: Frontend-Unloading mod 'workshop-1207269058'.	
+[00:10:07]: Frontend-Unloading mod 'workshop-2229630615'.	
+[00:10:09]: Frontend-Unloading mod 'workshop-661253977'.	
+[00:10:10]: Frontend-Unloading mod 'workshop-1392778117'.	
+[00:10:12]: Frontend-Unloading mod 'workshop-1699194522'.	
+[00:10:13]: Frontend-Unloading mod 'workshop-1991746508'.	
+[00:10:17]: Frontend-Unloading mod 'workshop-2208128427'.	
+[00:10:18]: Frontend-Unloading mod 'workshop-2512988342'.	
+[00:10:19]: Frontend-Unloading mod 'workshop-2791585903'.	
+[00:10:21]: Frontend-Unloading mod 'workshop-2287303119'.	
+[00:10:40]: Frontend-Unloading mod 'all'.	
+[00:10:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:10:48]: [Workshop] ModQuery got 49 results
+[00:10:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:10:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:10:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:10:48]: [Workshop] ItemQuery finished downloading everything
+[00:10:56]: Getting top mod details...
+[00:10:56]: Frontend-Unloading mod 'all'.	
+[00:10:56]: GOT top mod details...50
+[00:10:56]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:10:56]: [Workshop] ModQuery got 49 results
+[00:10:56]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:10:56]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:10:56]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:10:56]: [Workshop] ItemQuery finished downloading everything
+[00:10:56]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:10:56]: [Workshop] ModQuery got 49 results
+[00:10:56]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:10:56]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:10:56]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:10:56]: [Workshop] ItemQuery finished downloading everything
+[00:11:31]: FrontendLoadMod	workshop-2510473186	
+[00:11:31]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:11:31]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:11:31]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:11:31]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:31]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:11:31]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:33]: FrontendLoadMod	workshop-2229630615	
+[00:11:33]: loaded mod_config_data/modconfiguration_workshop-2229630615	
+[00:11:33]: Fontend-Loading mod: workshop-2229630615 (New Boat Shapes) Version:2.5.7	
+[00:11:33]: Mod: workshop-2229630615 (New Boat Shapes)	Loading modservercreationmain.lua	
+[00:11:33]: Mod: workshop-2229630615 (New Boat Shapes)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:33]: Mod: workshop-2229630615 (New Boat Shapes)	Loading modworldgenmain.lua	
+[00:11:33]: Mod: workshop-2229630615 (New Boat Shapes)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:34]: FrontendLoadMod	workshop-1207269058	
+[00:11:34]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:11:34]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:11:34]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:11:34]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:34]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:11:34]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:37]: FrontendLoadMod	workshop-3044756151	
+[00:11:37]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:11:37]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:11:37]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:11:37]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:37]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:11:37]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:44]: FrontendLoadMod	workshop-661253977	
+[00:11:44]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:11:44]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:11:44]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:11:44]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:44]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:11:44]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:48]: FrontendLoadMod	workshop-2123617739	
+[00:11:48]: Could not load mod_config_data/modconfiguration_workshop-2123617739	
+[00:11:48]: Fontend-Loading mod: workshop-2123617739 (Don't Starve) Version:= v =	
+[00:11:48]: Mod: workshop-2123617739 (Don't Starve)	Loading modservercreationmain.lua	
+[00:11:48]: Mod: workshop-2123617739 (Don't Starve)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:48]: Mod: workshop-2123617739 (Don't Starve)	Loading modworldgenmain.lua	
+[00:11:48]: Mod: workshop-2123617739 (Don't Starve)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:50]: FrontendLoadMod	workshop-1991746508	
+[00:11:50]: loaded mod_config_data/modconfiguration_workshop-1991746508	
+[00:11:50]: Fontend-Loading mod: workshop-1991746508 ([DST] 神话书说) Version:9.10.27.3	
+[00:11:50]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modservercreationmain.lua	
+[00:11:50]: Mod: workshop-1991746508 ([DST] 神话书说)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:50]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modworldgenmain.lua	
+[00:11:51]: FrontendLoadMod	workshop-1699194522	
+[00:11:51]: loaded mod_config_data/modconfiguration_workshop-1699194522	
+[00:11:51]: Fontend-Loading mod: workshop-1699194522 ([DST] 神话人物) Version:10.1	
+[00:11:51]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modservercreationmain.lua	
+[00:11:51]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:51]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modworldgenmain.lua	
+[00:11:51]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:53]: FrontendLoadMod	workshop-2334209327	
+[00:11:53]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:11:53]: Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b	
+[00:11:53]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modservercreationmain.lua	
+[00:11:53]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:11:53]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:11:53]: Mod: workshop-2334209327 (Heap of Foods (更多料理))	Loading modworldgenmain.lua	
+[00:11:53]: modimport: ../mods/workshop-2334209327/hof_init/world/hof_worldgen	
+[00:11:53]: modimport: ../mods/workshop-2334209327/hof_init/misc/hof_tuning	
+[00:11:53]: [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined	
+[00:11:53]: @scripts/stacktrace.lua:130 in (global) StackTraceToLog (Lua) <129-132>
+@scripts/util.lua:794 in () ? (Lua) <794-794>
+   msg = [string "scripts/tilemanager.lua"]:137: Tile HOF_FIELDS is already defined
+@=[C]:-1 in (global) assert (C) <-1--1>
+@scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+   tile_name = HOF_FIELDS
+   range = table: 000000001CA31080
+   old_static_id = 65
+@scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000001DE789D0
+   ground_tile_def = table: 000000001DE78F20
+   minimap_tile_def = table: 000000001DE78E80
+   turf_def = table: 000000001DE79560
+@scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+   tile_name = HOF_FIELDS
+   tile_range = LAND
+   tile_data = table: 000000001DE789D0
+   ground_tile_def = table: 000000001DE78F20
+   minimap_tile_def = table: 000000001DE78E80
+   turf_def = table: 000000001DE79560
+@../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+   _G = table: 0000000015EDE1A0
+   require = function - ../mods/workshop-1991746508/modworldgenmain.lua:10
+   LAYOUT = table: 00000000167AB810
+   GROUND = table: 00000000167A7760
+   LOCKS = table: 000000001D4AFCB0
+   KEYS = table: 000000001D4900E0
+   LOCKS_KEYS = table: 000000001D491260
+   Layouts = table: 00000000173AE240
+   StaticLayout = table: 00000000173AE1A0
+   TheArchitectPack = nil
+   NotEnoughTurfs = nil
+@=[C]:-1 in (global) xpcall (C) <-1--1>
+@scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   fnenv = table: 000000001DE88150
+@scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   env = table: 000000001DE88150
+   mainfile = modworldgenmain.lua
+   safe = true
+   fn = function - ../mods/workshop-2334209327/modworldgenmain.lua:0
+   status = nil
+   r = nil
+@scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+   self =
+      modnames = table: 0000000016C88600
+      worldgen = false
+      failedmods = table: 00000000187E9190
+      currentlyloadingmod = workshop-2334209327
+      records = table: 0000000016C88880
+      enabledmods = table: 0000000016C88F10
+      loadedprefabs = table: 0000000016C88BA0
+      mods = table: 0000000016C887E0
+   modname = workshop-2334209327
+   initenv = table: 0000000052DA2570
+   env = table: 000000001DE88150
+   frontend_env = table: 000000001DE89AF0
+   loadmsg = Fontend-Loading mod: workshop-2334209327 (Heap of Foods (更多料理)) Version:1.8-b
+   oldpath = scripts\?.lua;scriptlibs\?.lua
+@scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+   self =
+      downloading_mods_count = 0
+      out_of_date_badge = Image - images/frontend.xml:circle.tex
+      parent = mods_root
+      last_server_modname = workshop-1699194522
+      currentmodname = workshop-1699194522
+      dependency_queue = table: 000000001E04E550
+      detaildesc = Text - 
+      last_mod_click_time = 714000
+      enabled = true
+      updateallenabled = false
+      shown = true
+      modsorderupdatetask = PERIODIC updatemodsorder: 0.066667
+      mods_scroll_list = TrueScrollList
+      tooltip = Text - 
+      workshopupdatetask = PERIODIC updateforworkshop: 60.000000
+      updateallbutton = BUTTON
+      focus_forward = MENU
+      modnames_server = table: 000000006D7B6CF0
+      name = ModsTab
+      optionwidgets_client = userdata: 000000005CE18028
+      slotnum = 100001
+      detaildesc_empty = Text - 你没有安装server 模组。可以从Steam 创意工坊下载模组。
+      optionwidgets_server = userdata: 000000005CE18088
+      detailtitle = Text - 
+      focus_flow = table: 00000000601DB0F0
+      modlin
+[00:11:53]: stack traceback:
+	scripts/util.lua:794 in () ? (Lua) <794-794>
+	=[C]:-1 in (global) assert (C) <-1--1>
+	scripts/tilemanager.lua:137 in (upvalue) GetTileID (Lua) <128-145>
+	scripts/tilemanager.lua:155 in (field) AddTile (Lua) <147-210>
+	scripts/modutil.lua:367 in (global) AddTile (Lua) <364-376>
+	../mods/workshop-2334209327/modworldgenmain.lua:21 in () ? (main) <0-0>
+	=[C]:-1 in (global) xpcall (C) <-1--1>
+	scripts/util.lua:794 in (global) RunInEnvironmentSafe (Lua) <792-795>
+	scripts/mods.lua:600 in (method) InitializeModMain (Lua) <582-614>
+	scripts/mods.lua:440 in (method) FrontendLoadMod (Lua) <408-445>
+	scripts/widgets/redux/modstab.lua:979 in (method) OnConfirmEnable (Lua) <971-1015>
+	scripts/widgets/redux/modstab.lua:1056 in (method) EnableCurrent (Lua) <1017-1061>
+	...
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (method) OnControl (Lua) <124-138>
+	scripts/widgets/widget.lua:130 in (field) OnControl (Lua) <124-138>
+	scripts/screens/redux/servercreationscreen.lua:788 in (method) OnControl (Lua) <787-820>
+	scripts/frontend.lua:428 in (method) OnControl (Lua) <412-489>
+	scripts/input.lua:166 in (method) OnControl (Lua) <163-170>	
+[00:11:53]: MOD ERROR: workshop-2334209327 (Heap of Foods (更多料理)): Mod: workshop-2334209327 (Heap of Foods (更多料理))	
+[00:11:54]: FrontendLoadMod	workshop-2791585903	
+[00:11:54]: Could not load mod_config_data/modconfiguration_workshop-2791585903	
+[00:11:54]: Fontend-Loading mod: workshop-2791585903 (Heap of Foods CN) Version:2025.05.25	
+[00:11:54]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modservercreationmain.lua	
+[00:11:54]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:54]: Mod: workshop-2791585903 (Heap of Foods CN)	Loading modworldgenmain.lua	
+[00:11:54]: Mod: workshop-2791585903 (Heap of Foods CN)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:55]: FrontendLoadMod	workshop-2512988342	
+[00:11:55]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:11:55]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:11:55]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:11:55]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:55]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:11:55]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:56]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:11:56]: [Workshop] ModQuery got 49 results
+[00:11:56]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:11:56]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:11:56]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:11:56]: [Workshop] ItemQuery finished downloading everything
+[00:11:57]: FrontendLoadMod	workshop-2208128427	
+[00:11:57]: loaded mod_config_data/modconfiguration_workshop-2208128427	
+[00:11:57]: Fontend-Loading mod: workshop-2208128427 (Loot Pump) Version:1.10	
+[00:11:57]: Mod: workshop-2208128427 (Loot Pump)	Loading modservercreationmain.lua	
+[00:11:57]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:57]: Mod: workshop-2208128427 (Loot Pump)	Loading modworldgenmain.lua	
+[00:11:57]: Mod: workshop-2208128427 (Loot Pump)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:11:59]: FrontendLoadMod	workshop-2963181191	
+[00:11:59]: loaded mod_config_data/modconfiguration_workshop-2963181191	
+[00:11:59]: Fontend-Loading mod: workshop-2963181191 (暴食灯具(Quagmire Lamp)) Version:0.0.4	
+[00:11:59]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modservercreationmain.lua	
+[00:11:59]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:11:59]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	Loading modworldgenmain.lua	
+[00:11:59]: Mod: workshop-2963181191 (暴食灯具(Quagmire Lamp))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:02]: FrontendLoadMod	workshop-2287303119	
+[00:12:02]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:12:02]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:12:02]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:12:02]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:12:02]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:12:02]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:06]: FrontendLoadMod	workshop-3196403592	
+[00:12:06]: loaded mod_config_data/modconfiguration_workshop-3196403592	
+[00:12:06]: Fontend-Loading mod: workshop-3196403592 (神话补丁) Version:0.8	
+[00:12:06]: Mod: workshop-3196403592 (神话补丁)	Loading modservercreationmain.lua	
+[00:12:06]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:12:06]: Mod: workshop-3196403592 (神话补丁)	Loading modworldgenmain.lua	
+[00:12:06]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:07]: FrontendLoadMod	workshop-3014738585	
+[00:12:07]: loaded mod_config_data/modconfiguration_workshop-3014738585	
+[00:12:07]: Fontend-Loading mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂)) Version:0.0.107	
+[00:12:07]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modservercreationmain.lua	
+[00:12:07]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:12:07]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modworldgenmain.lua	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2963181191	
+[00:12:11]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-3014738585	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2334209327	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-1991746508	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-3196403592	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2229630615	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2208128427	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:12:11]: Could not load mod_config_data/modconfiguration_workshop-2123617739	
+[00:12:11]: loaded mod_config_data/modconfiguration_workshop-1699194522	
+[00:12:11]: Could not load mod_config_data/modconfiguration_workshop-2791585903	
+[00:12:11]: [IPC] Signal 'DST_Master_Starting' created  #00000000000013D4
+[00:12:11]: [IPC] Clearing pending signals #00000000000013D4...
+[00:12:11]: [IPC] Registering handler for signal #00000000000013D4
+[00:12:11]: [IPC] Handle #00000000000013D4 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Master_WorldGen' created  #0000000000001364
+[00:12:11]: [IPC] Clearing pending signals #0000000000001364...
+[00:12:11]: [IPC] Registering handler for signal #0000000000001364
+[00:12:11]: [IPC] Handle #0000000000001364 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Master_Ready' created  #00000000000013A8
+[00:12:11]: [IPC] Clearing pending signals #00000000000013A8...
+[00:12:11]: [IPC] Registering handler for signal #00000000000013A8
+[00:12:11]: [IPC] Handle #00000000000013A8 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Master_ErrPort' created  #00000000000011F8
+[00:12:11]: [IPC] Clearing pending signals #00000000000011F8...
+[00:12:11]: [IPC] Registering handler for signal #00000000000011F8
+[00:12:11]: [IPC] Handle #00000000000011F8 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Master_ErrStartup' created  #0000000000001374
+[00:12:11]: [IPC] Clearing pending signals #0000000000001374...
+[00:12:11]: [IPC] Registering handler for signal #0000000000001374
+[00:12:11]: [IPC] Handle #0000000000001374 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Master_Kill' created  #00000000000011D4
+[00:12:11]: [IPC] Clearing pending signals #00000000000011D4...
+[00:12:11]: [IPC] Signal 'DST_Master_ShutdownNoSave' created  #0000000000001390
+[00:12:11]: [IPC] Clearing pending signals #0000000000001390...
+[00:12:11]: [IPC] Signal 'DST_Secondary_Starting' created  #000000000000138C
+[00:12:11]: [IPC] Clearing pending signals #000000000000138C...
+[00:12:11]: [IPC] Registering handler for signal #000000000000138C
+[00:12:11]: [IPC] Handle #000000000000138C added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Secondary_WorldGen' created  #00000000000013D0
+[00:12:11]: [IPC] Clearing pending signals #00000000000013D0...
+[00:12:11]: [IPC] Registering handler for signal #00000000000013D0
+[00:12:11]: [IPC] Handle #00000000000013D0 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Secondary_Ready' created  #000000000000137C
+[00:12:11]: [IPC] Clearing pending signals #000000000000137C...
+[00:12:11]: [IPC] Registering handler for signal #000000000000137C
+[00:12:11]: [IPC] Handle #000000000000137C added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Secondary_ErrPort' created  #000000000000136C
+[00:12:11]: [IPC] Clearing pending signals #000000000000136C...
+[00:12:11]: [IPC] Registering handler for signal #000000000000136C
+[00:12:11]: [IPC] Handle #000000000000136C added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Secondary_ErrStartup' created  #00000000000011C8
+[00:12:11]: [IPC] Clearing pending signals #00000000000011C8...
+[00:12:11]: [IPC] Registering handler for signal #00000000000011C8
+[00:12:11]: [IPC] Handle #00000000000011C8 added to the Eventhandles
+[00:12:11]: [IPC] Signal 'DST_Secondary_Kill' created  #000000000000129C
+[00:12:11]: [IPC] Clearing pending signals #000000000000129C...
+[00:12:11]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' created  #00000000000011D8
+[00:12:11]: [IPC] Clearing pending signals #00000000000011D8...
+[00:13:32]: [IPC] Received DST_Master Starting signal !
+[00:13:32]: [IPC] Received DST_Secondary Starting signal !
+[00:13:42]: [IPC] Received DST_Master WorldGen signal !
+[00:13:42]: [IPC] Received DST_Secondary WorldGen signal !
+[00:13:43]: [Error] Dedicated server process terminated prematurely.
+[00:13:43]: [IPC] Unregistering handler for signal #00000000000013D4
+[00:13:43]: [IPC] Unregistering handler for signal #0000000000001364
+[00:13:43]: [IPC] Unregistering handler for signal #00000000000013A8
+[00:13:43]: [IPC] Unregistering handler for signal #00000000000011F8
+[00:13:43]: [IPC] Unregistering handler for signal #0000000000001374
+[00:13:43]: [IPC] Sending signal... #000000000000129C
+[00:13:48]: [IPC] Unregistering handler for signal #000000000000138C
+[00:13:48]: [IPC] Unregistering handler for signal #00000000000013D0
+[00:13:48]: [IPC] Unregistering handler for signal #000000000000137C
+[00:13:48]: [IPC] Unregistering handler for signal #000000000000136C
+[00:13:48]: [IPC] Unregistering handler for signal #00000000000011C8
+[00:13:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:48]: [Workshop] ModQuery got 49 results
+[00:13:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:48]: [Workshop] ItemQuery finished downloading everything
+[00:13:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:48]: [Workshop] ModQuery got 49 results
+[00:13:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:48]: [Workshop] ItemQuery finished downloading everything
+[00:13:53]: [Workshop] CancelDownloads for all pending downloads
+[00:13:53]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:53]: [Workshop] ModQuery got 49 results
+[00:13:53]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:53]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:53]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:53]: [Workshop] ItemQuery finished downloading everything
+[00:13:53]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:53]: [Workshop] ModQuery got 49 results
+[00:13:53]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:53]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:53]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:53]: [Workshop] ItemQuery finished downloading everything
+[00:13:54]: Frontend-Unloading mod 'all'.	
+[00:13:56]: Getting top mod details...
+[00:13:56]: Frontend-Unloading mod 'all'.	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:13:56]: FrontendLoadMod	workshop-1207269058	
+[00:13:56]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:13:56]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:13:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:56]: FrontendLoadMod	workshop-2287303119	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:13:56]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:13:56]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:56]: FrontendLoadMod	workshop-3044756151	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:13:56]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:13:56]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:56]: FrontendLoadMod	workshop-661253977	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:13:56]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:13:56]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:56]: FrontendLoadMod	workshop-2512988342	
+[00:13:56]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:13:56]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:13:56]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:56]: FrontendLoadMod	workshop-2764346098	
+[00:13:56]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:13:56]: Fontend-Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:13:56]: Mod: workshop-2764346098 (BUFF计时器)	Loading modservercreationmain.lua	
+[00:13:56]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:56]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:13:56]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:57]: FrontendLoadMod	workshop-2510473186	
+[00:13:57]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:13:57]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:13:57]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:13:57]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:13:57]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:13:57]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:13:57]: GOT top mod details...50
+[00:13:57]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:57]: [Workshop] ModQuery got 49 results
+[00:13:57]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:57]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:57]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:57]: [Workshop] ItemQuery finished downloading everything
+[00:13:57]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:13:57]: [Workshop] ModQuery got 49 results
+[00:13:57]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:13:57]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:13:57]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:57]: [Workshop] ItemQuery finished downloading everything
+[00:14:01]: Frontend-Unloading mod 'all'.	
+[00:14:09]: Getting top mod details...
+[00:14:09]: Frontend-Unloading mod 'all'.	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:14:09]: FrontendLoadMod	workshop-2287303119	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:14:09]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:14:09]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:14:09]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:14:09]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:14:09]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:14:09]: FrontendLoadMod	workshop-2510473186	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:14:09]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:14:09]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:14:09]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:14:09]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:14:09]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:14:09]: FrontendLoadMod	workshop-3044756151	
+[00:14:09]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:14:09]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:14:09]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:14:09]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:14:09]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:14:09]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:14:10]: FrontendLoadMod	workshop-661253977	
+[00:14:10]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:14:10]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:14:10]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:14:10]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:14:10]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:14:10]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:14:10]: GOT top mod details...50
+[00:14:10]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:14:10]: [Workshop] ModQuery got 49 results
+[00:14:10]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:14:10]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:14:10]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:14:10]: [Workshop] ItemQuery finished downloading everything
+[00:14:10]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:14:10]: [Workshop] ModQuery got 49 results
+[00:14:10]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:14:10]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:14:10]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:14:10]: [Workshop] ItemQuery finished downloading everything
+[00:14:15]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:14:15]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:14:15]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:14:15]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:14:15]: [IPC] Clearing pending signals #00000000000013D4...
+[00:14:15]: [IPC] Registering handler for signal #00000000000013D4
+[00:14:15]: [IPC] Handle #00000000000013D4 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #0000000000001364...
+[00:14:15]: [IPC] Registering handler for signal #0000000000001364
+[00:14:15]: [IPC] Handle #0000000000001364 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #00000000000013A8...
+[00:14:15]: [IPC] Registering handler for signal #00000000000013A8
+[00:14:15]: [IPC] Handle #00000000000013A8 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #00000000000011F8...
+[00:14:15]: [IPC] Registering handler for signal #00000000000011F8
+[00:14:15]: [IPC] Handle #00000000000011F8 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #0000000000001374...
+[00:14:15]: [IPC] Registering handler for signal #0000000000001374
+[00:14:15]: [IPC] Handle #0000000000001374 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #00000000000011D4...
+[00:14:15]: [IPC] Clearing pending signals #0000000000001390...
+[00:14:15]: [IPC] Clearing pending signals #000000000000138C...
+[00:14:15]: [IPC] Registering handler for signal #000000000000138C
+[00:14:15]: [IPC] Handle #000000000000138C added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #00000000000013D0...
+[00:14:15]: [IPC] Registering handler for signal #00000000000013D0
+[00:14:15]: [IPC] Handle #00000000000013D0 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #000000000000137C...
+[00:14:15]: [IPC] Registering handler for signal #000000000000137C
+[00:14:15]: [IPC] Handle #000000000000137C added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #000000000000136C...
+[00:14:15]: [IPC] Registering handler for signal #000000000000136C
+[00:14:15]: [IPC] Handle #000000000000136C added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #00000000000011C8...
+[00:14:15]: [IPC] Registering handler for signal #00000000000011C8
+[00:14:15]: [IPC] Handle #00000000000011C8 added to the Eventhandles
+[00:14:15]: [IPC] Clearing pending signals #000000000000129C...
+[00:14:15]: [IPC] Clearing pending signals #00000000000011D8...
+[00:14:46]: [IPC] Received DST_Master Starting signal !
+[00:14:46]: [IPC] Received DST_Secondary Starting signal !
+[00:15:07]: [IPC] Received DST_Master Ready signal !
+[00:15:11]: [IPC] Received DST_Secondary Ready signal !
+[00:15:11]: [Connect] Init client connection to 127.0.0.1|10999
+[00:15:11]: [Connect] PendingConnection::Reset(true)
+[00:15:11]: [Workshop] CancelDownloads for all pending downloads
+[00:15:11]: [Connect] InternalInitClient <3447243649474340058>
+[00:15:11]: [Shard] Starting shard mode as player
+[00:15:11]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:15:11]: [Connect] Sending ping(s)...
+[00:15:11]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[00:15:11]: [Connect] Ping response from 127.0.0.1|10999
+[00:15:11]: [Connect] Joining server from ping response...
+[00:15:11]: Friends are currently playing in 0 games(s)!
+[00:15:11]: You belong to 0 clan(s)!
+[00:15:11]: [Connect] Got join server response from lua
+[00:15:11]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:15:11]: [Workshop] ModQuery got 49 results
+[00:15:11]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:15:11]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:15:11]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:15:11]: [Workshop] ItemQuery finished downloading everything
+[00:15:12]: [200] Account Communication Success (13)
+[00:15:12]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[00:15:12]: [Connect] DirectConnect to 127.0.0.1|10999
+[00:15:12]: Connection accepted to 127.0.0.1|10999 <6255339479677259692>
+[00:15:12]: Network external address discovered: 127.0.0.1|53327
+[00:15:12]: SendClientHandShakePacket to <6255339479677259692>
+[00:15:12]: DeserializeHandShakeServerListing
+[00:15:12]: Network tick rate: U=10(3), D=15
+[00:15:12]: Platform: 1
+[00:15:12]: Version: 677386
+[00:15:12]: [Steam] Game Connection initiated
+[00:15:12]: SendClientInventoryHandShakePacket to <6255339479677259692>
+[00:15:13]: Begin Session: 4C1F19A67EFFD6A5
+[00:15:13]: Done Downloading Client Object Data
+[00:15:13]: DownloadMods and temp disable	
+[00:15:13]: We now have the required mods, enable them for server	
+[00:15:13]: Temp Enabling workshop-2287303119	
+[00:15:13]: Temp Enabling workshop-3044756151	
+[00:15:13]: Temp Enabling workshop-2510473186	
+[00:15:13]: ModIndex:SetTempModConfigData	
+[00:15:13]: Setting temp mod config for mod 	workshop-2287303119	
+[00:15:13]: Setting temp mod config for mod 	workshop-3044756151	
+[00:15:13]: Setting temp mod config for mod 	workshop-2510473186	
+[00:15:13]: Mods are setup for server, save the mod index and proceed.	
+[00:15:13]: Downloading [0] From: server_temp
+[00:15:14]: 0 (40%) 1/1 server_temp/server_save 114000b / 284403b
+[00:15:14]: 0 (80%) 1/1 server_temp/server_save 228000b / 284403b
+[00:15:14]: 0 (100%) 1/1 server_temp/server_save 284403b / 284403b
+[00:15:14]: Download complete[0] Files: 1 Size: 284403
+[00:15:14]: Collecting garbage...
+[00:15:14]: lua_gc took 0.10 seconds
+[00:15:14]: ~ShardLuaProxy()
+[00:15:14]: ~cEventLeaderboardProxy()
+[00:15:14]: ~ItemServerLuaProxy()
+[00:15:14]: ~InventoryLuaProxy()
+[00:15:14]: ~NetworkLuaProxy()
+[00:15:14]: ~SimLuaProxy()
+[00:15:14]: Cancelling LuaQueryCallback handle [6]
+[00:15:14]: [Workshop] CancelDownloads for all pending downloads
+[00:15:14]: lua_close took 0.10 seconds
+[00:15:14]: ReleaseAll
+[00:15:14]: ReleaseAll Finished
+[00:15:14]: cGame::StartPlaying
+[00:15:14]: AppVersion::GetArchitecture() x64
+[00:15:14]: LOADING LUA
+[00:15:14]: DoLuaFile scripts/main.lua
+[00:15:14]: DoLuaFile loading buffer scripts/main.lua
+[00:15:14]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:15:16]:   taskgrouplist:	default	联机版	
+[00:15:16]:   taskgrouplist:	classic	经典	
+[00:15:16]:   taskgrouplist:	cave_default	地下	
+[00:15:16]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:15:16]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:15:16]: Running main.lua
+	
+[00:15:16]: loaded modindex	
+[00:15:16]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:15:16]: ModIndex: Beginning normal load sequence.
+	
+[00:15:16]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:15:16]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:15:16]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:15:16]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:15:16]: Could not load mod_config_data/modconfiguration_workshop-661253977_CLIENT	
+[00:15:16]: Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:15:16]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:15:16]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:15:16]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:15:16]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:15:16]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:15:16]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:15:16]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:15:16]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:15:16]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:15:16]: ShowMe version:	0.59.9.7	
+[00:15:16]: show_food_units	-1	-1	-1	
+[00:15:16]: show_uses	-1	-1	-1	
+[00:15:16]: Detected language for ShowMe: 	auto	zh	
+[00:15:16]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:15:16]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:15:16]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modmain.lua	
+[00:15:16]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:15:16]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:15:16]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:15:16]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:15:16]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:15:16]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:15:16]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:15:16]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:15:16]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:15:16]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:15:16]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:15:16]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:15:16]: LOADING LUA SUCCESS
+[00:15:16]: Registering Server mod namespace "showmeshint"
+[00:15:16]: Registering Server mod namespace "showme"
+[00:15:16]: PlayerDeaths loaded morgue	6732	
+[00:15:16]: PlayerHistory loaded player_history (v2) len:222	
+[00:15:16]: ServerPreferences loaded server_preferences	2	
+[00:15:16]: ConsoleScreenSettings loaded consolescreen	948	
+[00:15:16]: bloom_enabled	true	
+[00:15:16]: EnableShadeRenderer: 	true	
+[00:15:16]: OnFilesLoaded()	
+[00:15:16]: OnUpdatePurchaseStateComplete	
+[00:15:16]: Loading world: client_temp/server_save	
+[00:15:16]: Save file is at version 5.156	
+[00:15:16]: Klump load on boot started.	
+[00:15:16]: Klump files loaded: 	0	
+[00:15:17]: 	Unload FE	
+[00:15:17]: 	Unload FE done	
+[00:15:18]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:15:18]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:15:18]: Mod: workshop-661253977 ( Don't Drop Everything)	Registering prefabs	
+[00:15:18]: Mod: workshop-661253977 ( Don't Drop Everything)	  Registering default mod prefab	
+[00:15:18]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:15:18]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:15:18]: Mod: workshop-3044756151 (防卡两招_新)	Registering prefabs	
+[00:15:18]: Mod: workshop-3044756151 (防卡两招_新)	  Registering default mod prefab	
+[00:15:18]: 	LOAD BE	
+[00:15:29]: 	LOAD BE: done	
+[00:15:29]: OVERRIDE: setting	healthpenalty	to	always	
+[00:15:29]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:15:29]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:15:29]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:15:29]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:15:29]: Loading 19 new character(s)	
+[00:15:30]: Total 19 character(s) loaded	
+[00:15:30]: World generated on build 677072 with save version: 5.156, using seed: 	
+[00:15:30]: OVERRIDE: setting	ghostenabled	to	always	
+[00:15:30]: OVERRIDE: setting	resettime	to	none	
+[00:15:30]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:15:30]: OVERRIDE: setting	portalresurection	to	always	
+[00:15:30]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:15:30]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:15:30]: Reconstructing topology	
+[00:15:30]: 	...Sorting points	
+[00:15:30]: 	...Sorting edges	
+[00:15:30]: 	...Connecting nodes	
+[00:15:30]: 	...Validating connections	
+[00:15:30]: 	...Housekeeping	
+[00:15:30]: 	...Done!	
+[00:15:30]: Check for write access: TRUE
+[00:15:30]: Check for read access: TRUE
+[00:15:30]: Available disk space for save files: 30166 MB
+[00:15:30]: ModIndex: Load sequence finished successfully.	
+[00:15:30]: Reset() returning
+[00:15:43]: Attempting to send resume request
+[00:15:43]: ReceiveResumeNotification
+[00:15:43]: Deserializing tile data (425 x 425)
+[00:15:43]: Serializing user: session/4C1F19A67EFFD6A5/A7GODCI5GTBO/0000000001
+[00:16:04]: Server Autopaused	
+[00:18:00]: Server Unpaused	
+[00:18:10]: Server Autopaused	
+[00:18:25]: Server Unpaused	
+[00:18:34]: Server Autopaused	
+[00:18:35]: Server Unpaused	
+[00:18:51]: Server Autopaused	
+[00:18:57]: Server Unpaused	
+[00:19:52]: Server Autopaused	
+[00:19:57]: Server Unpaused	
+[00:20:34]: ERROR: Unsupported Storage Multi key BA4CCFD2
+[00:20:55]: Server Autopaused	
+[00:20:59]: Server Unpaused	
+[00:21:18]: Server Autopaused	
+[00:21:23]: Server Unpaused	
+[00:21:32]: Server Autopaused	
+[00:21:37]: Server Unpaused	
+[00:21:54]: Server Autopaused	
+[00:21:56]: Server Unpaused	
+[00:22:12]: Server Autopaused	
+[00:22:13]: Server Unpaused	
+[00:22:35]: Server Autopaused	
+[00:22:42]: Server Unpaused	
+[00:22:49]: Serializing user: session/4C1F19A67EFFD6A5/A7GODCI5GTBO/0000000001
+[00:23:15]: Server Autopaused	
+[00:23:18]: Server Unpaused	
+[00:26:09]: ERROR: Unsupported Storage Multi key 199B5539
+[00:26:09]: ERROR: Unsupported Storage Multi key 8779BB9
+[00:26:09]: ERROR: Unsupported Storage Multi key C4098B19
+[00:26:09]: ERROR: Unsupported Storage Multi key E7757139
+[00:27:52]: Server Autopaused	
+[00:27:54]: Server Unpaused	
+[00:28:38]: Server Autopaused	
+[00:28:42]: Server Unpaused	
+[00:29:19]: Server Autopaused	
+[00:29:20]: Server Unpaused	
+[00:29:41]: Server Autopaused	
+[00:29:42]: Server Unpaused	
+[00:30:01]: [200] Account Communication Success (6)
+[00:30:01]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:30:16]: Server Autopaused	
+[00:30:17]: Server Unpaused	
+[00:31:01]: Serializing user: session/4C1F19A67EFFD6A5/A7GODCI5GTBO/0000000001
+[00:34:15]: Server Autopaused	
+[00:34:17]: Server Unpaused	
+[00:36:13]: Server Autopaused	
+[00:36:16]: Server Unpaused	
+[00:36:58]: Server Autopaused	
+[00:37:00]: Server Unpaused	
+[00:37:03]: Server Autopaused	
+[00:37:06]: Server Unpaused	
+[00:37:48]: Server Autopaused	
+[00:37:49]: Server Unpaused	
+[00:39:06]: Server Autopaused	
+[00:39:06]: Server Unpaused	
+[00:39:12]: Serializing user: session/4C1F19A67EFFD6A5/A7GODCI5GTBO/0000000001
+[00:41:30]: Server Autopaused	
+[00:41:31]: Server Unpaused	
+[00:41:40]: Server Autopaused	
+[00:41:43]: Server Unpaused	
+[00:41:50]: Server Autopaused	
+[00:41:52]: Server Unpaused	
+[00:41:53]: Server Autopaused	
+[00:42:00]: DoRestart:	true	
+[00:42:00]: Server Unpaused	
+[00:42:01]: Serializing user: session/4C1F19A67EFFD6A5/A7GODCI5GTBO/0000000001
+[00:42:01]: [Steam] Game Connection terminated (2130706433|10999)
+[00:42:01]: [Shard] Stopping shard mode
+[00:42:01]: [Workshop] CancelDownloads for all pending downloads
+[00:42:01]: [IPC] Sending signal... #00000000000011D4
+[00:42:03]: [IPC] Unregistering handler for signal #00000000000013D4
+[00:42:03]: [IPC] Unregistering handler for signal #0000000000001364
+[00:42:03]: [IPC] Unregistering handler for signal #00000000000013A8
+[00:42:03]: [IPC] Unregistering handler for signal #00000000000011F8
+[00:42:03]: [IPC] Unregistering handler for signal #0000000000001374
+[00:42:03]: [IPC] Sending signal... #000000000000129C
+[00:42:04]: [IPC] Unregistering handler for signal #000000000000138C
+[00:42:04]: [IPC] Unregistering handler for signal #00000000000013D0
+[00:42:04]: [IPC] Unregistering handler for signal #000000000000137C
+[00:42:04]: [IPC] Unregistering handler for signal #000000000000136C
+[00:42:04]: [IPC] Unregistering handler for signal #00000000000011C8
+[00:42:04]: Collecting garbage...
+[00:42:04]: lua_gc took 0.08 seconds
+[00:42:04]: ~ShardLuaProxy()
+[00:42:04]: ~cEventLeaderboardProxy()
+[00:42:04]: ~ItemServerLuaProxy()
+[00:42:04]: ~InventoryLuaProxy()
+[00:42:04]: ~NetworkLuaProxy()
+[00:42:04]: ~SimLuaProxy()
+[00:42:04]: [Workshop] CancelDownloads for all pending downloads
+[00:42:04]: lua_close took 0.09 seconds
+[00:42:04]: ReleaseAll
+[00:42:04]: ReleaseAll Finished
+[00:42:04]: cGame::StartPlaying
+[00:42:04]: AppVersion::GetArchitecture() x64
+[00:42:04]: LOADING LUA
+[00:42:04]: DoLuaFile scripts/main.lua
+[00:42:04]: DoLuaFile loading buffer scripts/main.lua
+[00:42:04]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:42:06]:   taskgrouplist:	default	联机版	
+[00:42:06]:   taskgrouplist:	classic	经典	
+[00:42:06]:   taskgrouplist:	cave_default	地下	
+[00:42:06]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:42:06]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:42:06]: Running main.lua
+	
+[00:42:06]: unloading prefabs for mod workshop-2287303119 (Show Me (中文))	
+[00:42:06]: unloading prefabs for mod workshop-661253977 ( Don't Drop Everything)	
+[00:42:06]: unloading prefabs for mod workshop-2510473186 (Boss预测器)	
+[00:42:06]: unloading prefabs for mod workshop-3044756151 (防卡两招_新)	
+[00:42:06]: loaded modindex	
+[00:42:06]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:42:06]: ModIndex: Beginning normal load sequence.
+	
+[00:42:06]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:42:06]: LOADING LUA SUCCESS
+[00:42:06]: PlayerDeaths loaded morgue	6732	
+[00:42:06]: PlayerHistory loaded player_history (v2) len:222	
+[00:42:06]: ServerPreferences loaded server_preferences	2	
+[00:42:06]: ConsoleScreenSettings loaded consolescreen	948	
+[00:42:06]: bloom_enabled	true	
+[00:42:06]: EnableShadeRenderer: 	true	
+[00:42:06]: loaded shardsaveindex	
+[00:42:06]: OnFilesLoaded()	
+[00:42:06]: OnUpdatePurchaseStateComplete	
+[00:42:06]: Klump load on boot started.	
+[00:42:06]: Klump files loaded: 	0	
+[00:42:07]: 	Unload characters	
+[00:42:07]: 	Unload BE	
+[00:42:07]: 	Unload BE done	
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (shadowmeteor)
+[00:42:07]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:42:07]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:42:07]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:42:07]: Could not unload undefined prefab (moon_altar_break)
+[00:42:07]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:42:07]: Could not unload undefined prefab (burntground)
+[00:42:07]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:42:07]: Could not unload undefined prefab (construction_container)
+[00:42:07]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:42:07]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:42:07]: Could not unload undefined prefab (moon_altar_break)
+[00:42:07]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:42:07]: Could not unload undefined prefab (burntground)
+[00:42:07]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:42:07]: Could not unload undefined prefab (construction_container)
+[00:42:07]: Could not unload undefined prefab (ash)
+[00:42:07]: Could not unload undefined prefab (campfirefire)
+[00:42:07]: Could not unload undefined prefab (ash)
+[00:42:07]: Could not unload undefined prefab (campfirefire)
+[00:42:07]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (splash_ocean)
+[00:42:07]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med1)
+[00:42:07]: Could not unload undefined prefab (ocean_splash_med2)
+[00:42:07]: Could not unload undefined prefab (splash_ocean)
+[00:42:08]: 	Load FE	
+[00:42:09]: 	Load FE: done	
+[00:42:09]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:42:09]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:42:09]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:42:09]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=677386	
+[00:42:09]: Check for write access: TRUE
+[00:42:09]: Check for read access: TRUE
+[00:42:09]: Available disk space for save files: 28606 MB
+[00:42:09]: ModIndex: Load sequence finished successfully.	
+[00:42:09]: Reset() returning
+[00:42:09]: Do AutoLogin	
+[00:42:09]: [200] Account Communication Success (6)
+[00:42:09]: Received (KU_66iaM7Lu) from TokenPurpose
+[00:42:09]: [Steam] Auth Session Ticket requested...
+[00:42:09]: [MOTD] Done Loading.	
+[00:42:09]: There is no active event to get the status of.
+[00:42:09]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:1:1, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:1:1, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:1:1, 981702:0
+[00:42:09]: [Steam] Got Auth Session Ticket
+[00:42:10]: could not load pending_keyvalues_prod
+[00:42:11]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_cookbook_prod
+[00:42:11]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_skilltree_prod
+[00:42:11]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_scrapbook2_prod
+[00:42:11]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/keyvalue_scrapbook9_prod
+[00:42:11]: loaded inventory_cache_prod
+[00:42:11]: using inventory state token from cached file
+[00:42:13]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:42:13]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:42:13]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:13]: [Workshop] ModQuery got 49 results
+[00:42:13]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:13]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:13]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:13]: [Workshop] ItemQuery finished downloading everything
+[00:42:29]: Getting top mod details...
+[00:42:29]: Frontend-Unloading mod 'all'.	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:42:29]: FrontendLoadMod	workshop-2287303119	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:42:29]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:42:29]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:42:29]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:42:29]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:42:29]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:42:29]: FrontendLoadMod	workshop-2510473186	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:42:29]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:42:29]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:42:29]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:42:29]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:42:29]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:42:29]: FrontendLoadMod	workshop-3044756151	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:42:29]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:42:29]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:42:29]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:42:29]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:42:29]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:42:29]: FrontendLoadMod	workshop-661253977	
+[00:42:29]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:42:29]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:42:29]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:42:29]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:42:29]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:42:29]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:42:29]: GOT top mod details...50
+[00:42:29]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:29]: [Workshop] ModQuery got 49 results
+[00:42:29]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:29]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:29]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:29]: [Workshop] ItemQuery finished downloading everything
+[00:42:30]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:30]: [Workshop] ModQuery got 49 results
+[00:42:30]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:30]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:30]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:30]: [Workshop] ItemQuery finished downloading everything
+[00:42:35]: FrontendLoadMod	workshop-1207269058	
+[00:42:35]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:42:35]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:42:35]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:42:35]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:42:35]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:42:35]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:42:42]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:42:42]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:42:42]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:42:42]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:42:42]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:42:42]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:42]: [Workshop] ModQuery got 49 results
+[00:42:42]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:42]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:42]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:42]: [Workshop] ItemQuery finished downloading everything
+[00:42:42]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:42]: [Workshop] ModQuery got 49 results
+[00:42:42]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:42]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:42]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:42]: [Workshop] ItemQuery finished downloading everything
+[00:42:42]: Frontend-Unloading mod 'all'.	
+[00:42:44]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:42:44]: [Workshop] ModQuery got 49 results
+[00:42:44]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:42:44]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:42:44]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:42:44]: [Workshop] ItemQuery finished downloading everything
+[00:42:48]: [Workshop] CancelDownloads for all pending downloads
+[00:42:48]: Collecting garbage...
+[00:42:48]: lua_gc took 0.08 seconds
+[00:42:48]: ~ShardLuaProxy()
+[00:42:48]: ~cEventLeaderboardProxy()
+[00:42:48]: ~ItemServerLuaProxy()
+[00:42:48]: ~InventoryLuaProxy()
+[00:42:48]: ~NetworkLuaProxy()
+[00:42:48]: ~SimLuaProxy()
+[00:42:48]: [Workshop] CancelDownloads for all pending downloads
+[00:42:48]: lua_close took 0.08 seconds
+[00:42:48]: [Workshop] CancelDownloads for all pending downloads
+[00:42:48]: [Steam] Auth ticket cancelled
+[00:42:48]:  Manager - ORPHANED UNKNOWN RESOURCES:
+[00:42:48]: anim/hound_ice_ocean.zip - 2
+[00:42:48]: anim/worm_boss_segment.zip - 5
+[00:42:48]: anim/structure_collapse_fx.zip - 3
+[00:42:48]: anim/hound_hedge_ocean.zip - 2
+[00:42:48]: anim/oceanfishing_bobber_sporty_build.zip - 4
+[00:42:48]: anim/costume_king_body.zip - 2
+[00:42:48]: anim/splash_ocean.zip - 2
+[00:42:48]: anim/gems.zip - 7
+[00:42:48]: anim/charlie_lectern.zip - 2
+[00:42:48]: anim/worm_boss.zip - 5
+[00:42:48]: anim/playbill.zip - 2
+[00:42:48]: anim/blueprint_sketch.zip - 2
+[00:42:48]: anim/oceanfishingbobber_goose_build.zip - 4
+[00:42:48]: anim/charlie_seat.zip - 2
+[00:42:48]: anim/costume_mirror_body.zip - 2
+[00:42:48]: anim/statue_ruins_small.zip - 5
+[00:42:48]: anim/oceanfishing_bobber_ball_build.zip - 4
+[00:42:48]: anim/costume_fool_body.zip - 2
+[00:42:48]: anim/statue_ruins.zip - 5
+[00:42:48]: anim/statue_ruins_small_gem.zip - 5
+[00:42:48]: anim/oceanfishingbobber_robin_build.zip - 4
+[00:42:48]: anim/splash_water_drop.zip - 7
+[00:42:48]: anim/oceanfishingbobber_robin_winter_build.zip - 4
+[00:42:48]: anim/hound_basic.zip - 2
+[00:42:48]: anim/costume_doll_body.zip - 2
+[00:42:48]: anim/nightmarefuel.zip - 2
+[00:42:48]: anim/yotb_post_ribbons.zip - 2
+[00:42:48]: anim/hound_hedge_action_water.zip - 2
+[00:42:48]: anim/oceanfishing_bobber_ball.zip - 25
+[00:42:48]: anim/oceanfishingbobber_crow_build.zip - 4
+[00:42:48]: anim/yotb_spotlight.zip - 2
+[00:42:48]: anim/hound_mutated.zip - 2
+[00:42:48]: anim/oceanfishingbobber_canary_build.zip - 4
+[00:42:48]: anim/costume_tree_body.zip - 2
+[00:42:48]: anim/yotb_post_rug.zip - 2
+[00:42:48]: anim/die.zip - 2
+[00:42:48]: anim/hedgehound_bush.zip - 2
+[00:42:48]: anim/hat_mask_doll.zip - 2
+[00:42:48]: anim/worm_boss_segment_2_build.zip - 5
+[00:42:48]: anim/hound_hedge_action.zip - 2
+[00:42:48]: anim/charlie_heckler2.zip - 2
+[00:42:48]: anim/winter_ornaments2024.zip - 2
+[00:42:48]: anim/costume_blacksmith_body.zip - 2
+[00:42:48]: anim/statue_ruins_gem.zip - 5
+[00:42:48]: anim/thulecite.zip - 2
+[00:42:48]: anim/statue_ruins_fx.zip - 2
+[00:42:48]: anim/hound_ocean.zip - 2
+[00:42:48]: anim/oceanfishingbobber_malbatross_build.zip - 4
+[00:42:48]: anim/hound_red_ocean.zip - 2
+[00:42:48]: anim/oceanfishing_hook.zip - 2
+[00:42:48]: anim/costume_queen_body.zip - 2
+[00:42:48]: anim/hound_basic_water.zip - 2
+[00:42:48]: anim/sewing_mannequin.zip - 2
+[00:42:48]: anim/marble.zip - 2
+[00:42:48]: anim/charlie_stage.zip - 3
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:42:48]:  Manager - ORPHANED UNKNOWN RESOURCES:
+[00:42:48]: anim/statue_ruins_small_gem.zip:statue_ruins_small_gem--atlas-0.tex - 2
+[00:42:48]: anim/worm_boss_segment_2_build.zip:worm_boss_segment_2_build--atlas-0.tex - 2
+[00:42:48]: anim/thulecite.zip:thulecite--atlas-0.tex - 2
+[00:42:48]: anim/winter_ornaments2024.zip:winter_ornaments2024--atlas-0.tex - 2
+[00:42:48]: anim/hedgehound_bush.zip:hedgehound_bush--atlas-0.tex - 2
+[00:42:48]: anim/charlie_lectern.zip:charlie_lectern--atlas-0.tex - 2
+[00:42:48]: anim/gems.zip:gems--atlas-0.tex - 2
+[00:42:48]: anim/yotb_post_rug.zip:yotb_post_rug--atlas-1.tex - 2
+[00:42:48]: anim/charlie_heckler2.zip:charlie_heckler2--atlas-0.tex - 2
+[00:42:48]: anim/worm_boss_segment.zip:worm_boss_segment--atlas-0.tex - 2
+[00:42:48]: anim/hound_ice_ocean.zip:hound_ice_ocean--atlas-0.tex - 2
+[00:42:48]: anim/costume_queen_body.zip:costume_queen_body--atlas-1.tex - 2
+[00:42:48]: anim/hound_hedge_ocean.zip:hound_hedge_ocean--atlas-0.tex - 2
+[00:42:48]: anim/statue_ruins.zip:statue_ruins--atlas-0.tex - 2
+[00:42:48]: anim/structure_collapse_fx.zip:structure_collapse_fx--atlas-0.tex - 2
+[00:42:48]: anim/hat_mask_doll.zip:hat_mask_doll--atlas-0.tex - 2
+[00:42:48]: anim/costume_fool_body.zip:costume_fool_body--atlas-0.tex - 2
+[00:42:48]: anim/charlie_stage.zip:charlie_stage--atlas-0.tex - 2
+[00:42:48]: anim/worm_boss.zip:worm_boss--atlas-0.tex - 2
+[00:42:48]: anim/costume_mirror_body.zip:costume_mirror_body--atlas-0.tex - 2
+[00:42:48]: anim/yotb_post_ribbons.zip:yotb_post_ribbons--atlas-0.tex - 2
+[00:42:48]: anim/hound_basic_water.zip:hound_basic_water--atlas-0.tex - 2
+[00:42:48]: anim/nightmarefuel.zip:nightmarefuel--atlas-0.tex - 2
+[00:42:48]: anim/statue_ruins_fx.zip:statue_ruins_fx--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishingbobber_robin_winter_build.zip:oceanfishingbobber_robin_winter_build--atlas-0.tex - 2
+[00:42:48]: anim/hound_ocean.zip:hound_ocean--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishingbobber_malbatross_build.zip:oceanfishingbobber_malbatross_build--atlas-0.tex - 2
+[00:42:48]: anim/costume_king_body.zip:costume_king_body--atlas-0.tex - 2
+[00:42:48]: anim/costume_tree_body.zip:costume_tree_body--atlas-0.tex - 2
+[00:42:48]: anim/charlie_stage.zip:charlie_stage--atlas-1.tex - 2
+[00:42:48]: anim/oceanfishingbobber_robin_build.zip:oceanfishingbobber_robin_build--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishing_hook.zip:oceanfishing_hook--atlas-0.tex - 2
+[00:42:48]: anim/yotb_spotlight.zip:yotb_spotlight--atlas-0.tex - 2
+[00:42:48]: anim/statue_ruins_gem.zip:statue_ruins_gem--atlas-0.tex - 2
+[00:42:48]: anim/splash_water_drop.zip:splash_water_drop--atlas-0.tex - 2
+[00:42:48]: anim/splash_ocean.zip:splash_ocean--atlas-0.tex - 2
+[00:42:48]: anim/marble.zip:marble--atlas-0.tex - 2
+[00:42:48]: anim/sewing_mannequin.zip:sewing_mannequin--atlas-0.tex - 2
+[00:42:48]: anim/hound_mutated.zip:hound_mutated--atlas-0.tex - 2
+[00:42:48]: anim/hound_red_ocean.zip:hound_red_ocean--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishingbobber_goose_build.zip:oceanfishingbobber_goose_build--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishing_bobber_sporty_build.zip:oceanfishing_bobber_sporty_build--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishing_bobber_ball_build.zip:oceanfishing_bobber_ball_build--atlas-0.tex - 2
+[00:42:48]: anim/charlie_seat.zip:charlie_seat--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishingbobber_crow_build.zip:oceanfishingbobber_crow_build--atlas-0.tex - 2
+[00:42:48]: anim/costume_doll_body.zip:costume_doll_body--atlas-0.tex - 2
+[00:42:48]: anim/costume_tree_body.zip:costume_tree_body--atlas-1.tex - 2
+[00:42:48]: anim/costume_blacksmith_body.zip:costume_blacksmith_body--atlas-0.tex - 2
+[00:42:48]: anim/playbill.zip:playbill--atlas-0.tex - 2
+[00:42:48]: anim/blueprint_sketch.zip:blueprint_sketch--atlas-0.tex - 2
+[00:42:48]: anim/oceanfishingbobber_canary_build.zip:oceanfishingbobber_canary_build--atlas-0.tex - 2
+[00:42:48]: anim/yotb_post_rug.zip:yotb_post_rug--atlas-0.tex - 2
+[00:42:48]: anim/die.zip:die--atlas-0.tex - 2
+[00:42:48]: anim/statue_ruins_small.zip:statue_ruins_small--atlas-0.tex - 2
+[00:42:48]: anim/costume_queen_body.zip:costume_queen_body--atlas-0.tex - 2
+[00:42:48]: CurlRequestManager::ClientThread::Main() complete
+[00:42:48]: HttpClient2 discarded 0 callbacks.
+[00:42:48]: Shutting down

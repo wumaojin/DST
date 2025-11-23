@@ -1,0 +1,11 @@
+[00:00:53]: [Join Announcement] 吴茂进
+[00:05:37]: [Join Announcement] 巴巴爸222
+[00:06:01]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[00:08:07]: [Join Announcement] 梁志超的爷爷
+[01:00:22]: [Leave Announcement] 巴巴爸222
+[01:04:07]: [Join Announcement] 巴巴爸222
+[01:14:38]: [Death Announcement] 吴茂进 死于： 恐怖尖喙。他变成了可怕的鬼魂！
+[01:16:28]: [Resurrect Announcement] 吴茂进 复活自： 绚丽之门.
+[01:20:50]: [Leave Announcement] 梁志超的爷爷
+[01:44:07]: [Death Announcement] 巴巴爸222 死于： 黑暗。他变成了可怕的鬼魂！
+[02:25:47]: [Leave Announcement] 巴巴爸222

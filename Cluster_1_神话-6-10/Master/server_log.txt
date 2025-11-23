@@ -1,0 +1,686 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 88%
+	Available Physical Memory: 1849m/16235m
+	Available Page File: 1822m/27165m
+	Available Virtual Memory: 4006m/4095m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 14m
+	Working Set Size: 14m
+	Quota Peak Page Pool Usage: 165k
+	Quota Page Pool Usage: 165k
+	Quota Peak Non Paged Pool Usage:16k
+	Quota Non Paged Pool Usage: 15k
+	Page File Usage: 3m
+	Peak Page File Usage: 3m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/Cluster_1/Master/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 682257
+[00:00:00]: Current time: Sat Sep 06 17:14:54 2025
+
+[00:00:00]: Don't Starve Together: 682257 WIN32
+[00:00:00]: Build Date: 10481
+[00:00:00]: Mode: 32-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: -cluster Cluster_1 -console -shard Master 
+[00:00:00]: [WARNING] -console has been deprecated: Use the [MISC] / console_enabled setting instead.
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: ....Done
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (203240)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:3.86
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: [Steam] SteamGameServer_Init(10999, 27016)
+[00:00:00]: [Steam] SteamGameServer_Init success
+[00:00:00]: [Connect] PendingConnection::Reset(true)
+[00:00:00]: Platform: 1
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Network tick rate: U=15(2), D=0
+[00:00:00]: Authorized application E:\SteamLibrary\steamapps\common\Don't Starve Together Dedicated Server\bin\dontstarve_dedicated_server_nullrenderer.exe is enabled in the firewall.
+[00:00:00]: WindowsFirewall - Application already authorized
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/Cluster_1/blocklist.txt (Failure)
+[00:00:00]: THREAD - started 'StreamInput' (202256)
+[00:00:00]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/Cluster_1/adminlist.txt (Failure)
+[00:00:00]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/Cluster_1/whitelist.txt (Failure)
+[00:00:00]: Token retrieved from: APP:Klei//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: Token retrieved from: APP:Klei//DoNotStarveTogether/Cluster_1/cluster_token.txt
+[00:00:00]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26200
+    architecture              64 位
+    platformSpecific          SP 0.0
+  CPU                       
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    clockSpeed                2688
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverDate                20231206000000.000000-000
+    megsOfRam                 4095
+    refreshRate               30
+    videoModeDescription      3840 x 2160 x 4294967296 种颜色
+    driverVersion             31.0.15.4633
+
+[00:00:00]: cGame::InitializeOnMainThread
+[00:00:00]: Renderer initialize: Okay
+[00:00:00]: AnimManager initialize: Okay
+[00:00:00]: Buffers initialize: Okay
+[00:00:00]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:00]: GameSpecific initialize: Okay
+[00:00:00]: cGame::StartPlaying
+[00:00:00]: AppVersion::GetArchitecture() x32
+[00:00:00]: LOADING LUA
+[00:00:00]: DoLuaFile scripts/main.lua
+[00:00:00]: DoLuaFile loading buffer scripts/main.lua
+[00:00:00]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:02]:   taskgrouplist:	default	联机版	
+[00:00:02]:   taskgrouplist:	classic	经典	
+[00:00:02]:   taskgrouplist:	cave_default	地下	
+[00:00:02]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:02]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:02]: Running main.lua
+	
+[00:00:02]: could not load modsettings: ../mods/modsettings.lua	
+[00:00:02]: Warning: You may want to try reinstalling the game if you need access to forcing mods on.	
+[00:00:02]: loaded modindex	
+[00:00:02]: WARNING: icon paths for mod workshop-2764346098 (BUFF计时器) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:02]: ModIndex: Beginning normal load sequence for dedicated server.
+	
+[00:00:02]: SUCCESS: Loaded modoverrides.lua	
+[00:00:02]: modoverrides.lua enabling workshop-2287303119	
+[00:00:02]: modoverrides.lua enabling workshop-661253977	
+[00:00:02]: modoverrides.lua enabling workshop-1207269058	
+[00:00:02]: modoverrides.lua enabling workshop-2512988342	
+[00:00:02]: modoverrides.lua enabling workshop-2510473186	
+[00:00:02]: modoverrides.lua enabling workshop-1699194522	
+[00:00:02]: modoverrides.lua enabling workshop-3014738585	
+[00:00:02]: modoverrides.lua enabling workshop-1991746508	
+[00:00:02]: modoverrides.lua enabling workshop-3044756151	
+[00:00:02]: modoverrides.lua enabling workshop-3196403592	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1207269058	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1699194522	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1991746508	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2287303119	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2510473186	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2512988342	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3014738585	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3044756151	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-3196403592	
+[00:00:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-661253977	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-1207269058_CLIENT	
+[00:00:02]: Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-1699194522_CLIENT	
+[00:00:02]: Loading mod: workshop-1699194522 ([DST] 神话人物) Version:10.1	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-1991746508_CLIENT	
+[00:00:02]: Loading mod: workshop-1991746508 ([DST] 神话书说) Version:9.10.27.3	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-2287303119_CLIENT	
+[00:00:02]: Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-2510473186_CLIENT	
+[00:00:02]: Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-2512988342_CLIENT	
+[00:00:02]: Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-3014738585_CLIENT	
+[00:00:02]: Loading mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂)) Version:0.0.64	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-3044756151_CLIENT	
+[00:00:02]: Loading mod: workshop-3044756151 (防卡两招_新) Version:1.17	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-3196403592_CLIENT	
+[00:00:02]: Loading mod: workshop-3196403592 (神话补丁) Version:0.6	
+[00:00:02]: Could not load mod_config_data/modconfiguration_workshop-661253977_CLIENT	
+[00:00:02]: Loading mod: workshop-661253977 Version: (No modinfo.lua, using defaults... )	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-2287303119	
+[00:00:02]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:02]: Overriding mod workshop-2287303119's option  with value 0	
+[00:00:02]: Overriding mod workshop-2287303119's option chestR with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option food_style with value 0	
+[00:00:02]: Overriding mod workshop-2287303119's option display_hp with value 1	
+[00:00:02]: Overriding mod workshop-2287303119's option food_order with value 0	
+[00:00:02]: Overriding mod workshop-2287303119's option chestG with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option Show_range with value false	
+[00:00:02]: Overriding mod workshop-2287303119's option show_planar_resist with value true	
+[00:00:02]: Overriding mod workshop-2287303119's option T_crop with value true	
+[00:00:02]: Overriding mod workshop-2287303119's option item_info_mod with value 0	
+[00:00:02]: Overriding mod workshop-2287303119's option show_uses with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option food_estimation with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option Show_naughtiness with value false	
+[00:00:02]: Overriding mod workshop-2287303119's option show_fueled with value 3	
+[00:00:02]: Overriding mod workshop-2287303119's option show_fuel with value true	
+[00:00:02]: Overriding mod workshop-2287303119's option show_buddle_item with value 1	
+[00:00:02]: Overriding mod workshop-2287303119's option chestB with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option show_food_units with value -1	
+[00:00:02]: Overriding mod workshop-2287303119's option lang with value auto	
+[00:00:02]: Overriding mod workshop-2287303119's option show_nutrients with value 1	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-661253977	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-1207269058	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-2512988342	
+[00:00:02]: Overriding mod workshop-2512988342's option widgetalign with value lefttop	
+[00:00:02]: Overriding mod workshop-2512988342's option fontsize with value 17	
+[00:00:02]: Overriding mod workshop-2512988342's option houndposX with value 80	
+[00:00:02]: Overriding mod workshop-2512988342's option widgetwidth with value 80	
+[00:00:02]: Overriding mod workshop-2512988342's option widgetheight with value 80	
+[00:00:02]: Overriding mod workshop-2512988342's option null with value 0	
+[00:00:02]: Overriding mod workshop-2512988342's option houndposY with value 80	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-2510473186	
+[00:00:02]: Overriding mod workshop-2510473186's option crabking_spawner with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option antlion with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option lunar_rift with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option bearger with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option shadow_rift with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:02]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:02]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:02]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:02]: Overriding mod workshop-2510473186's option null with value 0	
+[00:00:02]: Overriding mod workshop-2510473186's option atrium_gate_destable with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option atrium_gate_cooldown with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option nightmare_werepig with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option fontsize with value 17	
+[00:00:02]: Overriding mod workshop-2510473186's option beequeenhive with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option widgetpadding with value 30	
+[00:00:02]: Overriding mod workshop-2510473186's option houndenable with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option widgetalign with value lefttop	
+[00:00:02]: Overriding mod workshop-2510473186's option prioritytype with value leasttimefirst	
+[00:00:02]: Overriding mod workshop-2510473186's option widget_xPos with value 100	
+[00:00:02]: Overriding mod workshop-2510473186's option scrappy_werepig with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option toadstool with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option riftenable with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option malbatross with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option showname with value false	
+[00:00:02]: Overriding mod workshop-2510473186's option depthworm with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option deerclops with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option widget_yPos with value 100	
+[00:00:02]: Overriding mod workshop-2510473186's option widgetwidth with value 80	
+[00:00:02]: Overriding mod workshop-2510473186's option widgetheight with value 80	
+[00:00:02]: Overriding mod workshop-2510473186's option dragonfly_spawner with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option klaus with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option hound with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option bossenable with value true	
+[00:00:02]: Overriding mod workshop-2510473186's option fruitfly with value false	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-1699194522	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-3014738585	
+[00:00:02]: Overriding mod workshop-3014738585's option ColorfulDeerOpen with value true	
+[00:00:02]: Overriding mod workshop-3014738585's option plant_flameorchid_huolongguo with value 20	
+[00:00:02]: Overriding mod workshop-3014738585's option plant_rabbit_notbutterfly with value true	
+[00:00:02]: Overriding mod workshop-3014738585's option plant_rabbit_myth_ziranhuixiang with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option plant_rabbi_notBird with value true	
+[00:00:02]: Overriding mod workshop-3014738585's option jiuxuan_bihu with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option plant_flameorchid_stting with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option statue_jiuxuan_content with value 2	
+[00:00:02]: Overriding mod workshop-3014738585's option Title with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option Title with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option nvwa_content with value 2	
+[00:00:02]: Overriding mod workshop-3014738585's option nvwa_bihu with value 	
+[00:00:02]: Overriding mod workshop-3014738585's option boss_bull_demon_king_myth_cd_time with value 20	
+[00:00:02]: Overriding mod workshop-3014738585's option Language with value zhcn	
+[00:00:02]: Overriding mod workshop-3014738585's option boss_bull_demon_king_myth_cd with value 	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-1991746508	
+[00:00:02]: Overriding mod workshop-1991746508's option Language with value A	
+[00:00:02]: Overriding mod workshop-1991746508's option ShowBuff with value true	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-3044756151	
+[00:00:02]: Overriding mod workshop-3044756151's option beefalo with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option log with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option axe with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option earmuffshat with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option flint with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option silk with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option feather with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option pickaxe with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option houndstooth with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option rottenegg with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option trade with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option CLEANDAYS with value 15	
+[00:00:02]: Overriding mod workshop-3044756151's option lang with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option bugnet with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option manrabbit_tail with value 20	
+[00:00:02]: Overriding mod workshop-3044756151's option test_mode with value false	
+[00:00:02]: Overriding mod workshop-3044756151's option spoiled_fish with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option spear with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option rock_petrified_tree with value 150	
+[00:00:02]: Overriding mod workshop-3044756151's option frog with value 20	
+[00:00:02]: Overriding mod workshop-3044756151's option compass with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option guano with value 1	
+[00:00:02]: Overriding mod workshop-3044756151's option seeds with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option sketch with value 1	
+[00:00:02]: Overriding mod workshop-3044756151's option birdtrap with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option pocket_scale with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option stack_fireflies with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option deer with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option marsh_tree with value 100	
+[00:00:02]: Overriding mod workshop-3044756151's option festival with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option driftwood_log with value 130	
+[00:00:02]: Overriding mod workshop-3044756151's option razor with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option firehound with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option cutgrass with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option spoiled_food with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option blueprint with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option twiggytree with value 150	
+[00:00:02]: Overriding mod workshop-3044756151's option twigs with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option fishingrod with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option bee with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option glommerfuel with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option hammer with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option winterhat with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option hound with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option ANNOUNCE_MODE with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option oceanfishingrod with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option trap with value 30	
+[00:00:02]: Overriding mod workshop-3044756151's option rocky with value 20	
+[00:00:02]: Overriding mod workshop-3044756151's option torch with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option tacklesketch with value 1	
+[00:00:02]: Overriding mod workshop-3044756151's option mosquitosack with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option stack_scanning_range with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option stack with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option spidergland with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option clean with value true	
+[00:00:02]: Overriding mod workshop-3044756151's option spiderden with value 40	
+[00:00:02]: Overriding mod workshop-3044756151's option spider with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option slurtleslime with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option slurtle with value 5	
+[00:00:02]: Overriding mod workshop-3044756151's option nitre with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option skeleton_player with value 20	
+[00:00:02]: Overriding mod workshop-3044756151's option pinecone with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option shovel with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option rocks with value 50	
+[00:00:02]: Overriding mod workshop-3044756151's option burntground with value 5	
+[00:00:02]: Overriding mod workshop-3044756151's option flies with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option poop with value 5	
+[00:00:02]: Overriding mod workshop-3044756151's option pitchfork with value 3	
+[00:00:02]: Overriding mod workshop-3044756151's option stinger with value 2	
+[00:00:02]: Overriding mod workshop-3044756151's option heatrock with value 10	
+[00:00:02]: Overriding mod workshop-3044756151's option evergreen_sparse with value 150	
+[00:00:02]: applying configuration_options from modoverrides.lua to mod workshop-3196403592	
+[00:00:02]: Overriding mod workshop-3196403592's option monkeykingnochangewonkey with value true	
+[00:00:02]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:00:02]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:02]: Mod: workshop-2287303119 (Show Me (中文))	Loading modmain.lua	
+[00:00:02]: ShowMe version:	0.59.9.7	
+[00:00:02]: show_food_units	-1	-1	-1	
+[00:00:02]: show_uses	-1	-1	-1	
+[00:00:02]: Detected language for ShowMe: 	auto	zh	
+[00:00:02]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:00:02]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:02]: Mod: workshop-2510473186 (Boss预测器)	Loading modmain.lua	
+[00:00:02]: import: ../mods/workshop-2510473186/main/bosscmd.lua	
+[00:00:02]: import: ../mods/workshop-2510473186/main/tables/bosses.lua	
+[00:00:02]: import: ../mods/workshop-2510473186/main/strings.lua	
+[00:00:02]: Translator:LoadPOFile - loading file: ../mods/workshop-2510473186/modlanguages/chinese_s.po	
+[00:00:02]: import: ../mods/workshop-2510473186/main/altercmd.lua	
+[00:00:03]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:00:03]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:03]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modmain.lua	
+[00:00:03]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modworldgenmain.lua	
+[00:00:03]: Mod: workshop-1991746508 ([DST] 神话书说)	Loading modmain.lua	
+[00:00:04]: RegisterInventoryItemAtlas: Image 'gourd.tex' is already registered to atlas 'images/monkey_king_item.xml'	
+[00:00:04]: RegisterInventoryItemAtlas: Image 'vegetarian_food.tex' is already registered to atlas 'images/monkey_king_item.xml'	
+[00:00:04]: RegisterInventoryItemAtlas: Image 'peach_wine.tex' is already registered to atlas 'images/monkey_king_item.xml'	
+[00:00:04]: upvaluehelper loaded	
+[00:00:04]: Warning: function AddRecipeTab in modmain is deprecated.	
+[00:00:04]: Mod: workshop-661253977	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-661253977	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-661253977	Loading modmain.lua	
+[00:00:04]: Mod: workshop-661253977	  Mod had no modmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-3196403592 (神话补丁)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-3196403592 (神话补丁)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: workshop-3196403592 (神话补丁)	Loading modmain.lua	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-1207269058	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-2510473186	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-3014738585	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-2287303119	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-661253977	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-1991746508	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-3196403592	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-3044756151	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-2512988342	
+[00:00:04]: ModIndex:GetModsToLoad inserting modname, 	workshop-1699194522	
+[00:00:04]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modworldgenmain.lua	
+[00:00:04]: Mod: workshop-3014738585 (神话：傲来神仙境(第一章：花枝叶茂))	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/assets_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/languages/zhcn.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/new_techtree_moonbox_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/wiki/myth_wikipage.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/wiki/myth_wiki.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/all_prefab_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/link_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/skinapi_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/skin_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/addSkin_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/action_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/ui_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/main/rpc_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/containers_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/crop_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/regen_spower_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/all_turf_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/postInit_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/hook/player_hook_myth.lua	
+[00:00:04]: modimport: ../mods/workshop-3014738585/scripts/addRecipe_myth.lua	
+[00:00:05]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-3044756151 (防卡两招_新)	Loading modmain.lua	
+[00:00:05]: modimport: ../mods/workshop-3044756151/scripts/trade.lua	
+[00:00:05]: modimport: ../mods/workshop-3044756151/scripts/stack.lua	
+[00:00:05]: modimport: ../mods/workshop-3044756151/scripts/clean.lua	
+[00:00:05]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modworldgenmain.lua	
+[00:00:05]: Mod: workshop-1699194522 ([DST] 神话人物)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:05]: Mod: workshop-1699194522 ([DST] 神话人物)	Loading modmain.lua	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	myth_lotus_flower	
+[00:00:11]: Warning: function AddRecipeTab in modmain is deprecated.	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	bone_blade	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	bone_whip	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	bone_wand	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_skeleton	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_heart	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_armorlight	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_armorbone	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_armorblood	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_armorstorage	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	wb_armorgreed	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	bone_mirror	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pigsy_sleepbed	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	pigsy_hat	
+[00:00:11]: Warning: function AddRecipeTab in modmain is deprecated.	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_workup	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_insomnia	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_fireimmune	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_iceimmune	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_iceshield	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_nocure	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_weakattack	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_weakdefense	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_nolove	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	song_m_sweetdream	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_takeiteasy	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_becomestar	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_charged	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_improvehealth	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_lifeelixir	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_coldeye	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	powder_m_hypnoticherb	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	yt_rabbithole	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	yt_moonbutterfly	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	myth_bamboo_basket	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	guitar_jadehare	
+[00:00:11]: Warning: function AddRecipeTab in modmain is deprecated.	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	myth_yama_statue1	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	myth_higanbana_item	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	myth_cqf	
+[00:00:11]: Warning: function AddRecipeTab in modmain is deprecated.	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_silk	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_spidereggsack	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_net	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_pitfall	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_stinger	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_poisonstinger	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_beemine	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_poisonbeemine	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_armor	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_silkcocoon	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	hua_internet_node_item	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	hua_internet_node_sea_item	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	hua_fake_spider_shoe	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_feisheng	
+[00:00:11]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	madameweb_detoxify	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:11]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modmain.lua	
+[00:00:11]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:13]: LOADING LUA SUCCESS
+[00:00:13]: Registering Server mod namespace "sanjuban_myth"
+[00:00:13]: Registering Server mod namespace "bbshop_m"
+[00:00:13]: Registering Server mod namespace "showme"
+[00:00:13]: Registering Server mod namespace "wb_mirror"
+[00:00:13]: Registering Server mod namespace "mythskin"
+[00:00:13]: Registering Server mod namespace "hua_internet"
+[00:00:13]: Registering Server mod namespace "skyhound"
+[00:00:13]: Registering Server mod namespace "workshop-1207269058"
+[00:00:13]: Registering Server mod namespace "myth_theme"
+[00:00:13]: Registering Server mod namespace "myth_transform"
+[00:00:13]: Registering Server mod namespace "xuanhetower_myth"
+[00:00:13]: Registering Server mod namespace "showmeshint"
+[00:00:13]: Registering Server mod namespace "yangjian"
+[00:00:13]: Registering Server mod namespace "commissioner_book"
+[00:00:13]: Registering Client mod namespace "xuanhetower_myth"
+[00:00:13]: Registering Client mod namespace "yangjian_fly_map"
+[00:00:13]: Registering Client mod namespace "commissioner_book_rpc"
+[00:00:13]: Registering Client mod namespace "wb_mirror_clientdprc"
+[00:00:13]: Registering Client mod namespace "bbshop_m"
+[00:00:13]: Registering Shard mod namespace "myth_saveinfo"
+[00:00:13]: Registering Shard mod namespace "commissioner_book_respawn"
+[00:00:13]: PlayerDeaths could not load morgue	
+[00:00:13]: PlayerHistory could not load player_history	
+[00:00:13]: ServerPreferences could not load server_preferences	
+[00:00:13]: ConsoleScreenSettings could not load consolescreen	
+[00:00:13]: bloom_enabled	true	
+[00:00:13]: OnFilesLoaded()	
+[00:00:13]: OnUpdatePurchaseStateComplete	
+[00:00:13]: Klump load on boot started.	
+[00:00:13]: Klump files loaded: 	0	
+[00:00:19]: Mod: workshop-2287303119 (Show Me (中文))	Registering prefabs	
+[00:00:19]: Mod: workshop-2287303119 (Show Me (中文))	  Registering default mod prefab	
+[00:00:19]: Mod: workshop-2510473186 (Boss预测器)	Registering prefabs	
+[00:00:19]: Mod: workshop-2510473186 (Boss预测器)	  Registering default mod prefab	
+[00:00:19]: Mod: workshop-2512988342 (Hounds attack predictor)	Registering prefabs	
+[00:00:19]: Mod: workshop-2512988342 (Hounds attack predictor)	  Registering default mod prefab	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	Registering prefabs	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/mk_items	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    mk_hualing	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    mk_longpi	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    mk_huoyuan	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_itemskin_prefabs	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    mk_battle_flag_golden	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    alchmy_fur_ruins	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_qzh	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_food_table_stone	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_f	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_gxy	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_zsz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo_item_decolored	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_yhy	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_e	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    mk_battle_flag_item_golden	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_star	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_bamboo_decolored	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_tiger	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_bear	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_std	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_food_table_star	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_b	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_golden	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern_ground_wood	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    alchmy_fur_copper	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_bamboo_item_decolored	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_ryx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_bigstone	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_d	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_crh	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_h	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stool_stone	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_bgz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_g	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_llt	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_c	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_blz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    redlantern_myth_i	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo_decolored	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/bananafan	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    bananafan	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_fx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_fx_peachleaf	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_fx_peachflower	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/purple_gourd	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    purple_gourd	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    purple_gourd_re	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    purple_gourd_re2	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    purple_gourd_re3	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    purple_gourd_re4	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_door_exit	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_door_exit	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_door_exit_1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_door_exit_2	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_door_exit_3	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_house	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_house1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_door_enter	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_door_enter	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_floor	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_floor	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_floor_1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wallpaper	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wallpaper_1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_stonedoor	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals_in	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals1_in	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals_ghg	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals_ghg_in	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals_bamboom	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall_decals_bamboom_in	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_housewall	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_wall	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_zodiac	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zodiac_1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zodiac_2	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zodiac_3	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_xingyue	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_xing	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_yue	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_interiors	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_bed	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_gz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_gh	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_gh_small	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_pf	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_xl	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_zz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_physics_samll	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_physics_middle	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_physics_big	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/book_fly_myth	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    book_fly_myth	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_light	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_dengfire	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_dengfire	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_smalllight	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_smalllight	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_banana_tree	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_banana_tree	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_banana_burnt	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_banana_stump	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_banana_leaf	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_banana_tree_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_bundle	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_bundle_unwrap	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_bundle	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_bundlewrap	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_zongzi	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zongzi1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zongzi2	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zongzi_item1	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_zongzi_item2	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/bananafan_big	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    bananafan_big	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    banana_tornado	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_flyskill	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    flyerfx_wheel_fx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    flyerfx_yama_fx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    flyerfx_yutu_fx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_mk	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_nz	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_wb	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_pg	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_yj	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_yt	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_flyskill_ya	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_ghg	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_ghg	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_ghg_tile	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_interiors_ghg	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_lu	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_light	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_flower	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_pf	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_smoke	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_he_right	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_he_left	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_he_right_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_lu_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_groundlight_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_he_left_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_interiors_ghg_flower_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_chang_e	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_chang_e	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_chang_e_furniture	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_redlantern	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlanternlight	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlanternbody	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlanternlight_ground	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlanternlight_ground_light	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_redlantern_ground	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern_ground	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern_ground_right	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern_ground_right_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redlantern_ground_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_ruyi	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_ruyi	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_fence	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_fence	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_bamboo	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_fence_item	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_bamboo_item	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo_anim	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo_item	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_gate_bamboo_item_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_fence_item_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    fence_bamboo_item_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_bbn	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_bbn	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_bbn_container	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_mooncake	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_mooncake_nuts	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_mooncake_lotus	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_mooncake_ice	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_ghg_snow	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_ghg_snow	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_yylp	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_yylp	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_yylp_fx	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_yylp_icon	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_goldfrog	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_goldfrog	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_coin	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_coin	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_treasure_bowl	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_treasure_bowl	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_cash_tree	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_cash_tree_ground	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_cash_tree	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_cash_tree_sparkle	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_cash_tree_ground_placer	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_redpouch	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_redpouch	
+[00:00:19]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_goldnugget_ingot	
+[00:00:20]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_goldnugget_ingot	
+[00:00:20]: Mod: workshop-1991746508 ([DST] 神话书说)	    myth_goldnugget_ingot_fx	
+[00:00:20]: Mod: workshop-1991746508 ([DST] 神话书说)	  Registering prefab file: prefabs/myth_small_goldfrog	

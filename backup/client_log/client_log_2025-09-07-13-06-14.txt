@@ -1,0 +1,572 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 74%
+	Available Physical Memory: 4074m/16235m
+	Available Page File: 5528m/33638m
+	Available Virtual Memory: 134213453m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 36m
+	Working Set Size: 36m
+	Quota Peak Page Pool Usage: 260k
+	Quota Page Pool Usage: 257k
+	Quota Peak Non Paged Pool Usage:19k
+	Quota Non Paged Pool Usage: 18k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 682257
+[00:00:00]: Current time: Sat Sep 06 18:43:43 2025
+
+[00:00:00]: Don't Starve Together: 682257 WIN32_STEAM
+[00:00:00]: Build Date: 3490
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:01]: Steam AppBuildID: 19504765
+[00:00:01]: ....Done
+[00:00:01]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1221916075/ 
+[00:00:01]: Fixing DPI
+[00:00:01]: ...Done
+[00:00:01]: THREAD - started 'GAClient' (206660)
+[00:00:01]: CurlRequestManager::ClientThread::Main()
+[00:00:01]: ProfileIndex:1.36
+[00:00:01]: Mounting file system databundles/klump.zip successful.
+[00:00:01]: Mounting file system databundles/shaders.zip successful.
+[00:00:01]: Mounting file system databundles/fonts.zip successful.
+[00:00:01]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:01]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:01]: Mounting file system databundles/images.zip successful.
+[00:00:01]: Mounting file system databundles/scripts.zip successful.
+[00:00:01]: THREAD - started 'IC' (175516)
+[00:00:01]: Texture Streaming: ENABLED
+[00:00:01]: Small Textures: DISABLED
+[00:00:01]: Threaded Renderer: ENABLED
+[00:00:01]: THREAD - started 'RenderThread' (208340)
+[00:00:01]: THREAD - started 'SimUpdateThread' (27912)
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: [Warning] Authorized application D:\Steam\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is not setup in the firewall.
+[00:00:01]: [Warning] Add failed: 0x80070005
+[00:00:01]: THREAD - started 'StreamInput' (137508)
+[00:00:01]: loaded ping_cache
+[00:00:01]: Offline user ID: OU_76561199182181803
+[00:00:01]: Cached userid loaded:
+[00:00:01]: SteamID: 76561199182181803
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 家庭中文版
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                2688
+    name                      11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+    manufacturer              GenuineIntel
+    numCores                  6
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 16384
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      3840 x 2160 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3050 Ti Laptop GPU
+    driverVersion             31.0.15.4633
+    driverDate                20231206000000.000000-000
+    refreshRate               30
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (200992)
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (196328)
+[00:00:01]: WindowManager::Initialize
+[00:00:01]: CreateWindow: Requesting 1920,1009 - 5/6/5 - -1/-1/-1 - 0
+[00:00:01]: CreateEGLContext: 12 configs found
+[00:00:01]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:01]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:01]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:01]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:01]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:01]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:01]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:01]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:01]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:01]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:01]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:01]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:01]: RestoreWindowPosition
+[00:00:01]:    Saved Client Pos (0 x 23)
+[00:00:01]:    Adjusted Window Pos (-8 x -8)
+[00:00:01]: EnsureWindowOnScreen
+[00:00:01]:    All good.
+[00:00:02]: GLInfo
+[00:00:02]: ~~~~~~
+[00:00:02]: GL_VENDOR: Google Inc.
+[00:00:02]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+[00:00:02]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:02]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:02]: OpenGL extensions (19, 19):
+[00:00:02]: GL_ANGLE_depth_texture
+[00:00:02]: GL_ANGLE_framebuffer_blit
+[00:00:02]: GL_ANGLE_framebuffer_multisample
+[00:00:02]: GL_ANGLE_instanced_arrays
+[00:00:02]: GL_ANGLE_pack_reverse_row_order
+[00:00:02]: GL_ANGLE_texture_compression_dxt3
+[00:00:02]: GL_ANGLE_texture_compression_dxt5
+[00:00:02]: GL_ANGLE_texture_usage
+[00:00:02]: GL_ANGLE_translated_shader_source
+[00:00:02]: GL_EXT_read_format_bgra
+[00:00:02]: GL_EXT_robustness
+[00:00:02]: GL_EXT_texture_compression_dxt1
+[00:00:02]: GL_EXT_texture_format_BGRA8888
+[00:00:02]: GL_EXT_texture_storage
+[00:00:02]: GL_OES_get_program_binary
+[00:00:02]: GL_OES_packed_depth_stencil
+[00:00:02]: GL_OES_rgb8_rgba8
+[00:00:02]: GL_OES_standard_derivatives
+[00:00:02]: GL_OES_texture_npot
+[00:00:02]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:02]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:02]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:02]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:02]: GL_MAX_VARYING_VECTORS = 10
+[00:00:02]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:02]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:02]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:02]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:02]: THREAD - started 'WindowsInputManager' (163936)
+[00:00:02]: 4 compressed texture formats
+[00:00:02]: texture format 0x83f0
+[00:00:02]: texture format 0x83f1
+[00:00:02]: texture format 0x83f2
+[00:00:02]: texture format 0x83f3
+[00:00:02]: Renderer initialize: Okay
+[00:00:02]: AnimManager initialize: Okay
+[00:00:02]: Buffers initialize: Okay
+[00:00:02]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:02]: GameSpecific initialize: Okay
+[00:00:02]: cGame::StartPlaying
+[00:00:02]: AppVersion::GetArchitecture() x64
+[00:00:02]: LOADING LUA
+[00:00:02]: DoLuaFile scripts/main.lua
+[00:00:02]: DoLuaFile loading buffer scripts/main.lua
+[00:00:03]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:04]:   taskgrouplist:	default	联机版	
+[00:00:04]:   taskgrouplist:	classic	经典	
+[00:00:04]:   taskgrouplist:	cave_default	地下	
+[00:00:04]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:04]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:04]: Running main.lua
+	
+[00:00:04]: loaded modindex	
+[00:00:04]: WARNING: icon paths for mod Final_WMJ_LHX_Mod_Complete (吴茂进 与 连昊星) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:04]: ModIndex: Beginning normal load sequence.
+	
+[00:00:04]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:07]: LOADING LUA SUCCESS
+[00:00:07]: PlayerDeaths loaded morgue	6732	
+[00:00:07]: PlayerHistory loaded player_history (v2) len:222	
+[00:00:07]: ServerPreferences loaded server_preferences	2	
+[00:00:07]: ConsoleScreenSettings loaded consolescreen	948	
+[00:00:07]: bloom_enabled	true	
+[00:00:07]: EnableShadeRenderer: 	true	
+[00:00:07]: loaded shardsaveindex	
+[00:00:07]: OnFilesLoaded()	
+[00:00:07]: OnUpdatePurchaseStateComplete	
+[00:00:07]: Klump load on boot started.	
+[00:00:07]: Klump files loaded: 	0	
+[00:00:09]: 	Load FE	
+[00:00:10]: 	Load FE: done	
+[00:00:10]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/blocklist.txt (Failure)
+[00:00:10]: THREAD - started 'FilesExistAsyncThread' (205776)
+[00:00:10]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1221916075/client_save/adminlist.txt (Failure)
+[00:00:10]: FilesExistAsyncThread started (27242 files)...
+[00:00:10]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1221916075/client_save/whitelist.txt (Failure)
+[00:00:10]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=682257	
+[00:00:10]: Check for write access: TRUE
+[00:00:10]: Check for read access: TRUE
+[00:00:10]: Available disk space for save files: 13701 MB
+[00:00:10]: ModIndex: Load sequence finished successfully.	
+[00:00:10]: Reset() returning
+[00:00:10]: Do AutoLogin	
+[00:00:10]: [Steam] Auth Session Ticket requested...
+[00:00:10]: [Steam] Got Auth Session Ticket
+[00:00:10]: [MOTD] Done Loading.	
+[00:00:12]: ... FilesExistAsyncThread complete
+[00:00:12]: [200] Account Communication Success (3)
+[00:00:12]: Logging in as KU_66iaM7Lu
+[00:00:13]: There is no active event to get the status of.
+[00:00:13]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:1:1, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:1:1, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:1:1, 981702:0
+[00:00:14]: could not load pending_keyvalues_prod
+[00:00:14]: loaded inventory_cache_prod
+[00:00:14]: using inventory state token from cached file
+[00:00:16]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod
+[00:00:16]: saved APP:Klei//DoNotStarveTogether/1221916075/client_save/inventory_cache_prod_sig
+[00:00:17]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:00:17]: [Workshop] ModQuery got 49 results
+[00:00:17]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:00:17]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:00:17]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:17]: [Workshop] ItemQuery finished downloading everything
+[00:01:02]: Getting display mode: Querying display 1 [of 1]
+[00:01:02]: 	\: 1920, 1080, 165
+[00:02:11]: Small Textures: DISABLED
+[00:02:11]: EnableShadeRenderer: 	true	
+[00:02:12]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:12]: [Workshop] ModQuery got 49 results
+[00:02:12]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:12]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:12]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:12]: [Workshop] ItemQuery finished downloading everything
+[00:02:14]: Getting display mode: Querying display 1 [of 1]
+[00:02:14]: 	\: 1920, 1080, 165
+[00:02:41]: Small Textures: DISABLED
+[00:02:41]: EnableShadeRenderer: 	true	
+[00:02:42]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:42]: [Workshop] ModQuery got 49 results
+[00:02:42]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:42]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:42]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:42]: [Workshop] ItemQuery finished downloading everything
+[00:02:49]: Getting top mod details...
+[00:02:49]: Frontend-Unloading mod 'all'.	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:02:49]: FrontendLoadMod	workshop-1207269058	
+[00:02:49]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:02:49]: Fontend-Loading mod: workshop-1207269058 ( Simple Health Bar DST) Version:2.16	
+[00:02:49]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-1207269058 ( Simple Health Bar DST)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-1207269058 ( Simple Health Bar DST)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-2510473186	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:02:49]: Fontend-Loading mod: workshop-2510473186 (Boss预测器) Version:2.3.12	
+[00:02:49]: Mod: workshop-2510473186 (Boss预测器)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-2510473186 (Boss预测器)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-2510473186 (Boss预测器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-2287303119	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:02:49]: Fontend-Loading mod: workshop-2287303119 (Show Me (中文)) Version:0.59.9.7	
+[00:02:49]: Mod: workshop-2287303119 (Show Me (中文))	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-2287303119 (Show Me (中文))	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-2287303119 (Show Me (中文))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-3044756151	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:02:49]: Fontend-Loading mod: workshop-3044756151 (防卡两招_新) Version:1.18	
+[00:02:49]: Mod: workshop-3044756151 (防卡两招_新)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-3044756151 (防卡两招_新)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-3044756151 (防卡两招_新)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-661253977	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:02:49]: Fontend-Loading mod: workshop-661253977 ( Don't Drop Everything) Version:11:15 2020-08-10	
+[00:02:49]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-661253977 ( Don't Drop Everything)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-661253977 ( Don't Drop Everything)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-2512988342	
+[00:02:49]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:02:49]: Fontend-Loading mod: workshop-2512988342 (Hounds attack predictor) Version:1.1.0	
+[00:02:49]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-2512988342 (Hounds attack predictor)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-2512988342 (Hounds attack predictor)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:49]: FrontendLoadMod	workshop-2764346098	
+[00:02:49]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:02:49]: Fontend-Loading mod: workshop-2764346098 (BUFF计时器) Version:1.4.1	
+[00:02:49]: Mod: workshop-2764346098 (BUFF计时器)	Loading modservercreationmain.lua	
+[00:02:49]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modservercreationmain.lua. Skipping.	
+[00:02:49]: Mod: workshop-2764346098 (BUFF计时器)	Loading modworldgenmain.lua	
+[00:02:49]: Mod: workshop-2764346098 (BUFF计时器)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:50]: GOT top mod details...50
+[00:02:50]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:50]: [Workshop] ModQuery got 49 results
+[00:02:50]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:50]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:50]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:50]: [Workshop] ItemQuery finished downloading everything
+[00:02:50]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:02:50]: [Workshop] ModQuery got 49 results
+[00:02:50]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:02:50]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:02:50]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:50]: [Workshop] ItemQuery finished downloading everything
+[00:02:56]: Could not load mod_config_data/modconfiguration_workshop-1207269058	
+[00:02:56]: loaded mod_config_data/modconfiguration_workshop-2510473186	
+[00:02:56]: loaded mod_config_data/modconfiguration_workshop-2287303119	
+[00:02:56]: loaded mod_config_data/modconfiguration_workshop-3044756151	
+[00:02:56]: loaded mod_config_data/modconfiguration_workshop-661253977	
+[00:02:56]: loaded mod_config_data/modconfiguration_workshop-2512988342	
+[00:02:56]: Could not load mod_config_data/modconfiguration_workshop-2764346098	
+[00:02:56]: [IPC] Signal 'DST_Master_Starting' created  #0000000000000D98
+[00:02:56]: [IPC] Clearing pending signals #0000000000000D98...
+[00:02:56]: [IPC] Registering handler for signal #0000000000000D98
+[00:02:56]: [IPC] Handle #0000000000000D98 added to the Eventhandles
+[00:02:56]: [IPC] Signal 'DST_Master_WorldGen' created  #0000000000000334
+[00:02:56]: [IPC] Clearing pending signals #0000000000000334...
+[00:02:56]: [IPC] Registering handler for signal #0000000000000334
+[00:02:56]: [IPC] Handle #0000000000000334 added to the Eventhandles
+[00:02:56]: [IPC] Signal 'DST_Master_Ready' created  #0000000000000C04
+[00:02:56]: [IPC] Clearing pending signals #0000000000000C04...
+[00:02:56]: [IPC] Registering handler for signal #0000000000000C04
+[00:02:56]: [IPC] Handle #0000000000000C04 added to the Eventhandles
+[00:02:56]: [IPC] Signal 'DST_Master_ErrPort' created  #0000000000000E70
+[00:02:56]: [IPC] Clearing pending signals #0000000000000E70...
+[00:02:56]: [IPC] Registering handler for signal #0000000000000E70
+[00:02:56]: [IPC] Handle #0000000000000E70 added to the Eventhandles
+[00:02:56]: [IPC] Signal 'DST_Master_ErrStartup' created  #0000000000000D90
+[00:02:56]: [IPC] Clearing pending signals #0000000000000D90...
+[00:02:56]: [IPC] Registering handler for signal #0000000000000D90
+[00:02:56]: [IPC] Handle #0000000000000D90 added to the Eventhandles
+[00:02:56]: [IPC] Signal 'DST_Master_Kill' created  #0000000000000D9C
+[00:02:56]: [IPC] Clearing pending signals #0000000000000D9C...
+[00:02:56]: [IPC] Signal 'DST_Master_ShutdownNoSave' created  #0000000000000458
+[00:02:56]: [IPC] Clearing pending signals #0000000000000458...
+[00:02:57]: [IPC] Signal 'DST_Secondary_Starting' created  #00000000000006A8
+[00:02:57]: [IPC] Clearing pending signals #00000000000006A8...
+[00:02:57]: [IPC] Registering handler for signal #00000000000006A8
+[00:02:57]: [IPC] Handle #00000000000006A8 added to the Eventhandles
+[00:02:57]: [IPC] Signal 'DST_Secondary_WorldGen' created  #0000000000000438
+[00:02:57]: [IPC] Clearing pending signals #0000000000000438...
+[00:02:57]: [IPC] Registering handler for signal #0000000000000438
+[00:02:57]: [IPC] Handle #0000000000000438 added to the Eventhandles
+[00:02:57]: [IPC] Signal 'DST_Secondary_Ready' created  #0000000000000FC8
+[00:02:57]: [IPC] Clearing pending signals #0000000000000FC8...
+[00:02:57]: [IPC] Registering handler for signal #0000000000000FC8
+[00:02:57]: [IPC] Handle #0000000000000FC8 added to the Eventhandles
+[00:02:57]: [IPC] Signal 'DST_Secondary_ErrPort' created  #0000000000000FD0
+[00:02:57]: [IPC] Clearing pending signals #0000000000000FD0...
+[00:02:57]: [IPC] Registering handler for signal #0000000000000FD0
+[00:02:57]: [IPC] Handle #0000000000000FD0 added to the Eventhandles
+[00:02:57]: [IPC] Signal 'DST_Secondary_ErrStartup' created  #0000000000000FE0
+[00:02:57]: [IPC] Clearing pending signals #0000000000000FE0...
+[00:02:57]: [IPC] Registering handler for signal #0000000000000FE0
+[00:02:57]: [IPC] Handle #0000000000000FE0 added to the Eventhandles
+[00:02:57]: [IPC] Signal 'DST_Secondary_Kill' created  #0000000000000FF8
+[00:02:57]: [IPC] Clearing pending signals #0000000000000FF8...
+[00:02:57]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' created  #0000000000000FAC
+[00:02:57]: [IPC] Clearing pending signals #0000000000000FAC...
+[00:03:06]: [IPC] Received DST_Master Starting signal !
+[00:03:06]: [IPC] Received DST_Secondary Starting signal !
+[00:03:34]: [IPC] Received DST_Master Ready signal !
+[00:03:34]: [IPC] Received error signal
+[00:03:34]: [IPC] Sending signal... #0000000000000D9C
+[00:03:42]: [IPC] Unregistering handler for signal #0000000000000D98
+[00:03:42]: [IPC] Unregistering handler for signal #0000000000000334
+[00:03:42]: [IPC] Unregistering handler for signal #0000000000000C04
+[00:03:42]: [IPC] Unregistering handler for signal #0000000000000E70
+[00:03:42]: [IPC] Unregistering handler for signal #0000000000000D90
+[00:03:42]: [IPC] Sending signal... #0000000000000FF8
+[00:03:48]: [IPC] Unregistering handler for signal #00000000000006A8
+[00:03:48]: [IPC] Unregistering handler for signal #0000000000000438
+[00:03:48]: [IPC] Unregistering handler for signal #0000000000000FC8
+[00:03:48]: [IPC] Unregistering handler for signal #0000000000000FD0
+[00:03:48]: [IPC] Unregistering handler for signal #0000000000000FE0
+[00:03:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:03:48]: [Workshop] ModQuery got 49 results
+[00:03:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:03:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:03:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:48]: [Workshop] ItemQuery finished downloading everything
+[00:03:48]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:03:48]: [Workshop] ModQuery got 49 results
+[00:03:48]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:03:48]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:03:48]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:48]: [Workshop] ItemQuery finished downloading everything
+[00:04:03]: [Workshop] CancelDownloads for all pending downloads
+[00:04:03]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:03]: [Workshop] ModQuery got 49 results
+[00:04:03]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:03]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:03]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:03]: [Workshop] ItemQuery finished downloading everything
+[00:04:03]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:03]: [Workshop] ModQuery got 49 results
+[00:04:03]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:03]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:03]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:03]: [Workshop] ItemQuery finished downloading everything
+[00:04:05]: Frontend-Unloading mod 'all'.	
+[00:04:14]: Getting top mod details...
+[00:04:14]: Frontend-Unloading mod 'all'.	
+[00:04:15]: GOT top mod details...50
+[00:04:15]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:15]: [Workshop] ModQuery got 49 results
+[00:04:15]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:15]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:15]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:15]: [Workshop] ItemQuery finished downloading everything
+[00:04:15]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:04:15]: [Workshop] ModQuery got 49 results
+[00:04:15]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:04:15]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:04:15]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:04:15]: [Workshop] ItemQuery finished downloading everything
+[00:04:27]: [IPC] Clearing pending signals #0000000000000D98...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000D98
+[00:04:27]: [IPC] Handle #0000000000000D98 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000334...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000334
+[00:04:27]: [IPC] Handle #0000000000000334 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000C04...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000C04
+[00:04:27]: [IPC] Handle #0000000000000C04 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000E70...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000E70
+[00:04:27]: [IPC] Handle #0000000000000E70 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000D90...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000D90
+[00:04:27]: [IPC] Handle #0000000000000D90 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000D9C...
+[00:04:27]: [IPC] Clearing pending signals #0000000000000458...
+[00:04:27]: [IPC] Clearing pending signals #00000000000006A8...
+[00:04:27]: [IPC] Registering handler for signal #00000000000006A8
+[00:04:27]: [IPC] Handle #00000000000006A8 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000438...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000438
+[00:04:27]: [IPC] Handle #0000000000000438 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000FC8...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000FC8
+[00:04:27]: [IPC] Handle #0000000000000FC8 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000FD0...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000FD0
+[00:04:27]: [IPC] Handle #0000000000000FD0 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000FE0...
+[00:04:27]: [IPC] Registering handler for signal #0000000000000FE0
+[00:04:27]: [IPC] Handle #0000000000000FE0 added to the Eventhandles
+[00:04:27]: [IPC] Clearing pending signals #0000000000000FF8...
+[00:04:27]: [IPC] Clearing pending signals #0000000000000FAC...
+[00:04:39]: [IPC] Received DST_Master Starting signal !
+[00:04:39]: [IPC] Received DST_Secondary Starting signal !
+[00:04:43]: [IPC] Received DST_Master WorldGen signal !
+[00:04:43]: [IPC] Received DST_Secondary WorldGen signal !
+[00:05:08]: [IPC] Received DST_Master Ready signal !
+[00:05:08]: [IPC] Received error signal
+[00:05:08]: [IPC] Sending signal... #0000000000000D9C
+[00:05:14]: [IPC] Unregistering handler for signal #0000000000000D98
+[00:05:14]: [IPC] Unregistering handler for signal #0000000000000334
+[00:05:14]: [IPC] Unregistering handler for signal #0000000000000C04
+[00:05:14]: [IPC] Unregistering handler for signal #0000000000000E70
+[00:05:14]: [IPC] Unregistering handler for signal #0000000000000D90
+[00:05:14]: [IPC] Sending signal... #0000000000000FF8
+[00:05:20]: [IPC] Unregistering handler for signal #00000000000006A8
+[00:05:20]: [IPC] Unregistering handler for signal #0000000000000438
+[00:05:20]: [IPC] Unregistering handler for signal #0000000000000FC8
+[00:05:20]: [IPC] Unregistering handler for signal #0000000000000FD0
+[00:05:20]: [IPC] Unregistering handler for signal #0000000000000FE0
+[00:05:20]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:20]: [Workshop] ModQuery got 49 results
+[00:05:20]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:20]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:20]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:20]: [Workshop] ItemQuery finished downloading everything
+[00:05:20]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:20]: [Workshop] ModQuery got 49 results
+[00:05:20]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:20]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:20]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:20]: [Workshop] ItemQuery finished downloading everything
+[00:05:25]: [Workshop] CancelDownloads for all pending downloads
+[00:05:25]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:25]: [Workshop] ModQuery got 49 results
+[00:05:25]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:25]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:25]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:25]: [Workshop] ItemQuery finished downloading everything
+[00:05:25]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:05:25]: [Workshop] ModQuery got 49 results
+[00:05:25]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:05:25]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:05:25]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:05:25]: [Workshop] ItemQuery finished downloading everything
+[00:05:46]: [IPC] Clearing pending signals #0000000000000D98...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000D98
+[00:05:46]: [IPC] Handle #0000000000000D98 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000334...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000334
+[00:05:46]: [IPC] Handle #0000000000000334 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000C04...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000C04
+[00:05:46]: [IPC] Handle #0000000000000C04 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000E70...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000E70
+[00:05:46]: [IPC] Handle #0000000000000E70 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000D90...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000D90
+[00:05:46]: [IPC] Handle #0000000000000D90 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000D9C...
+[00:05:46]: [IPC] Clearing pending signals #0000000000000458...
+[00:05:46]: [IPC] Clearing pending signals #00000000000006A8...
+[00:05:46]: [IPC] Registering handler for signal #00000000000006A8
+[00:05:46]: [IPC] Handle #00000000000006A8 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000438...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000438
+[00:05:46]: [IPC] Handle #0000000000000438 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000FC8...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000FC8
+[00:05:46]: [IPC] Handle #0000000000000FC8 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000FD0...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000FD0
+[00:05:46]: [IPC] Handle #0000000000000FD0 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000FE0...
+[00:05:46]: [IPC] Registering handler for signal #0000000000000FE0
+[00:05:46]: [IPC] Handle #0000000000000FE0 added to the Eventhandles
+[00:05:46]: [IPC] Clearing pending signals #0000000000000FF8...
+[00:05:46]: [IPC] Clearing pending signals #0000000000000FAC...
+[00:05:57]: [IPC] Received DST_Master Starting signal !
+[00:05:58]: [IPC] Received DST_Secondary Starting signal !
+[00:06:20]: [IPC] Received DST_Master Ready signal !
+[00:06:20]: [IPC] Received error signal
+[00:06:20]: [IPC] Sending signal... #0000000000000D9C
+[00:06:27]: [IPC] Unregistering handler for signal #0000000000000D98
+[00:06:27]: [IPC] Unregistering handler for signal #0000000000000334
+[00:06:27]: [IPC] Unregistering handler for signal #0000000000000C04
+[00:06:27]: [IPC] Unregistering handler for signal #0000000000000E70
+[00:06:27]: [IPC] Unregistering handler for signal #0000000000000D90
+[00:06:27]: [IPC] Sending signal... #0000000000000FF8
+[00:06:38]: [IPC] Unregistering handler for signal #00000000000006A8
+[00:06:38]: [IPC] Unregistering handler for signal #0000000000000438
+[00:06:38]: [IPC] Unregistering handler for signal #0000000000000FC8
+[00:06:38]: [IPC] Unregistering handler for signal #0000000000000FD0
+[00:06:38]: [IPC] Unregistering handler for signal #0000000000000FE0
+[00:06:38]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:06:38]: [Workshop] ModQuery got 49 results
+[00:06:38]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:06:38]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:06:38]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:06:38]: [Workshop] ItemQuery finished downloading everything
+[00:06:38]: [Workshop] ItemQuery got this many results: 49, matching: 49
+[00:06:38]: [Workshop] ModQuery got 49 results
+[00:06:38]: [Workshop] ModQuery skipping bad result: 9, ID: 2577742416
+[00:06:38]: [Workshop] ModQuery queued to download IDs: 3435352667 3312240794 3312119002 3285340146 3196403592 3195311977 3115280970 3092318346 3070509424 3044756151 3025319554 3021493977 3021050190 3018652965 3014738585 2963181191 2901979304 2893528325 2886753796 2805318787 2795087108 2791585903 2785634357 2771698903 2764346098 2751937554 2521851770 2512988342 2510473186 2438350724 2334209327 2287303119 2229630615 2208128427 2189004162 2123617739 2039181790 1991746508 1780226102 1699194522 1467214795 1392778117 1378549454 1207269058 1185229307 816239659 661253977 367546858
+[00:06:38]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:06:38]: [Workshop] ItemQuery finished downloading everything
+[00:07:19]: [Workshop] CancelDownloads for all pending downloads
+[00:07:19]: Collecting garbage...
+[00:07:19]: lua_gc took 0.09 seconds
+[00:07:19]: ~ShardLuaProxy()
+[00:07:19]: ~cEventLeaderboardProxy()
+[00:07:19]: ~ItemServerLuaProxy()
+[00:07:19]: ~InventoryLuaProxy()
+[00:07:19]: ~NetworkLuaProxy()
+[00:07:19]: ~SimLuaProxy()
+[00:07:19]: [Workshop] CancelDownloads for all pending downloads
+[00:07:19]: lua_close took 0.11 seconds
+[00:07:19]: [Workshop] CancelDownloads for all pending downloads
+[00:07:19]: [Steam] Auth ticket cancelled
+[00:07:19]: CurlRequestManager::ClientThread::Main() complete
+[00:07:19]: HttpClient2 discarded 0 callbacks.
+[00:07:19]: Shutting down

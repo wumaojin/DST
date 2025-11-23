@@ -1,0 +1,52 @@
+[00:02:25]: [Join Announcement] jmw
+[00:03:59]: [Join Announcement] 巴巴爸222
+[00:15:22]: [Death Announcement] jmw 死于： 黑暗。他变成了可怕的鬼魂！
+[00:19:17]: [Resurrect Announcement] jmw 复活自： 绚丽之门.
+[00:19:19]: [Skin Announcement] 巴巴爸222 legs_wortox_ice
+[00:19:29]: [Skin Announcement] jmw legs_wilson_yule
+[01:31:52]: [Skin Announcement] 巴巴爸222 legs_checkered_pleats_tan_grass
+[01:33:35]: [Skin Announcement] jmw hand_wes_gladiator
+[01:43:50]: [Leave Announcement] jmw
+[01:59:54]: [Join Announcement] jmw
+[02:01:54]: [Announcement] 本房间将于 5 秒后清理！
+[02:01:59]: [Announcement] 清理中...
+[02:01:59]: [Announcement] 清理了   鸟粪(guano)   29   28   1
+[02:01:59]: [Announcement] 清理了   蛞蝓龟黏液(slurtleslime)   6   4   2
+[02:01:59]: [Announcement] 清理了   骷髅(skeleton_player)   22   2   20
+[02:01:59]: [Announcement] 清理了   锤子(hammer)   4   1   3
+[02:01:59]: [Announcement] 清理了   石头(rocks)   82   32   50
+[02:01:59]: [Announcement] 清理了   MISSING NAME(flies)   47   37   10
+[02:01:59]: [Announcement] 清理了   燧石(flint)   66   16   50
+[02:01:59]: [Announcement] 清理了   蜘蛛丝(silk)   17   7   10
+[02:01:59]: [Announcement] 清理了   蜘蛛腺(spidergland)   11   1   10
+[02:01:59]: [Announcement] 清理了   腐烂物(spoiled_food)   12   10   2
+[02:01:59]: [Announcement] 清理了   多枝树(twiggytree)   168   18   150
+[02:01:59]: [Announcement] 清理了   火炬(torch)   4   1   3
+[02:01:59]: [Announcement] 清理了   石虾(rocky)   21   1   20
+[02:01:59]: [Announcement] 清理了   粪肥(poop)   10   5   5
+[02:01:59]: [Announcement] 清理了   烂电线(trinket_6)   4   2   2
+[02:02:07]: [Announcement] 本房间将于 5 秒后清理！
+[02:02:12]: [Announcement] 清理中...
+[02:02:12]: [Announcement] 清理了   石化树(rock_petrified_tree)   155   5   150
+[02:02:12]: [Announcement] 清理了   鸟粪(guano)   2   1   1
+[02:02:12]: [Announcement] 清理了   蜜蜂(bee)   38   28   10
+[02:02:12]: [Announcement] 清理了   MISSING NAME(flies)   32   22   10
+[02:02:12]: [Announcement] 清理了   皮弗娄牛(beefalo)   51   1   50
+[02:02:12]: [Announcement] 清理了   燧石(flint)   62   12   50
+[02:02:12]: [Announcement] 清理了   腐烂鸟蛋(rottenegg)   3   1   2
+[02:02:12]: [Announcement] 清理了   种子(seeds)   18   15   3
+[02:02:12]: [Announcement] 清理了   蜘蛛腺(spidergland)   11   1   10
+[02:02:12]: [Announcement] 清理了   多枝树(twiggytree)   415   265   150
+[02:02:12]: [Announcement] 清理了   树枝(twigs)   64   14   50
+[02:02:12]: [Announcement] 清理了   粪肥(poop)   21   16   5
+[02:02:12]: [Announcement] 清理了   MISSING NAME(burntground)   127   122   5
+[02:02:12]: [Announcement] 清理了   臃肿常青树(evergreen_sparse)   339   189   150
+[02:17:04]: [Leave Announcement] jmw
+[02:37:20]: [Skin Announcement] 巴巴爸222 legs_walter_ice
+[02:40:51]: [Join Announcement] jmw
+[03:39:42]: [Death Announcement] jmw 死于： 树精守卫。他变成了可怕的鬼魂！
+[03:39:50]: [Vote Announcement] rollback passed
+[03:43:34]: [Say] (KU_66iaM7Lu) jmw: a
+[04:05:41]: [Vote Announcement] rollback passed
+[04:07:45]: [Leave Announcement] jmw
+[04:07:50]: [Leave Announcement] 巴巴爸222
