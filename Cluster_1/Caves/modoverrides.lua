@@ -1,5 +1,4 @@
 return {
-  ["workshop-1207269058"]={ configuration_options={  }, enabled=true },
   ["workshop-2287303119"]={
     configuration_options={
       [""]=0,
@@ -150,8 +149,6 @@ return {
     },
     enabled=true 
   },
-  ["workshop-661253977"]={
-    configuration_options={ amudiao=true, baodiao=1, kong=0, nillots=0, rendiao=2, zbdiao=true },
-    enabled=true 
-  } 
+  ["workshop-2438350724"]={ configuration_options={  }, enabled=true },
+  ["workshop-3769523601"]={ configuration_options={ rendiao=0, baodiao=0, zbdiao=false, amudiao=false }, enabled=true },
 }

@@ -1,7 +1,0 @@
-[00:02:12]: [Join Announcement] jmw
-[00:02:38]: [Join Announcement] 巴巴爸222
-[00:29:49]: [Vote Announcement] rollback passed
-[00:44:26]: [Leave Announcement] 巴巴爸222
-[00:47:58]: [Join Announcement] 巴巴爸222
-[00:48:45]: [Leave Announcement] 巴巴爸222
-[00:49:25]: [Leave Announcement] jmw

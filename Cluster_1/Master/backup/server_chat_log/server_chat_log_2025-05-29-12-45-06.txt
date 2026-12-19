@@ -1,7 +1,0 @@
-[00:02:45]: [Join Announcement] 巴巴爸222
-[00:02:48]: [Join Announcement] jmw
-[00:39:18]: [Death Announcement] 巴巴爸222 死于： 红色猎犬。他变成了可怕的鬼魂！
-[00:39:31]: [Vote Announcement] rollback passed
-[00:54:35]: [Leave Announcement] jmw
-[01:02:21]: [Skin Announcement] 巴巴爸222 feet_sneakers_red_auburn
-[01:04:15]: [Leave Announcement] 巴巴爸222

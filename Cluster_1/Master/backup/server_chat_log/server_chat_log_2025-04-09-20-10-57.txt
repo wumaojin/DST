@@ -1,6 +1,0 @@
-[00:01:40]: [Join Announcement] jmw
-[00:02:16]: [Join Announcement] 巴巴爸222
-[00:14:16]: [Death Announcement] 巴巴爸222 死于： 蜘蛛。他变成了可怕的鬼魂！
-[00:14:39]: [Vote Announcement] rollback passed
-[00:39:15]: [Leave Announcement] jmw
-[00:39:15]: [Leave Announcement] 巴巴爸222

@@ -1,6 +1,5 @@
 KLEI     1 return {
   enabled_mods={
-    ["workshop-1207269058"]={ configuration_options={  }, enabled=true },
     ["workshop-2287303119"]={
       configuration_options={
         [""]=0,
@@ -26,6 +25,7 @@ KLEI     1 return {
       },
       enabled=true 
     },
+    ["workshop-2438350724"]={ configuration_options={  }, enabled=true },
     ["workshop-2510473186"]={
       configuration_options={
         antlion=true,
@@ -151,8 +151,8 @@ KLEI     1 return {
       },
       enabled=true 
     },
-    ["workshop-661253977"]={
-      configuration_options={ amudiao=true, baodiao=1, kong=0, nillots=0, rendiao=2, zbdiao=true },
+    ["workshop-3769523601"]={
+      configuration_options={ amudiao=false, baodiao=0, rendiao=0, zbdiao=false },
       enabled=true 
     } 
   },

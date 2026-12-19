@@ -1,5 +1,0 @@
-[00:02:13]: [Join Announcement] jmw
-[00:02:16]: [Join Announcement] 巴巴爸222
-[00:09:19]: [Skin Announcement] jmw legs_wolfgang_ice
-[00:21:58]: [Death Announcement] jmw 死于： 洞穴蠕虫。他变成了可怕的鬼魂！
-[00:23:46]: [Resurrect Announcement] jmw 复活自： 天体传送门.
